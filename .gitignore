@@ -1,0 +1,24 @@
+# data and generated artefacts
+dataset/
+features/
+data/
+dados/
+material/
+material_textos/
+material_v2/
+*.zip
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# app cache / fitted model (the final model.joblib is committed separately when ready)
+base_app/cache/
+base_app/model.joblib
+
+# os
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+# ECAC project - Music Emotion Recognition
+# Python 3.12 recommended (base app is pinned to these versions).
+# Install PyTorch CPU first on Windows:
+#   py -3.12 -m venv .venv
+#   .venv\Scripts\python -m pip install --upgrade pip
+#   .venv\Scripts\python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   .venv\Scripts\python -m pip install -r requirements.txt
+
+# --- base app pins ---
+streamlit==1.67.0
+pandas==3.1.1
+scikit-learn==1.9.1
+joblib==1.6.0
+numpy==2.5.5
+
+# --- pretrained extractors ---
+torch>=2.1
+torchvision>=0.16
+torchlibrosa==0.1.0
+librosa>=0.10
+sentence-transformers>=2.6
+huggingface_hub>=0.20
+soundfile>=0.12
+soxr>=0.3
+pillow>=9.0
+tqdm>=4.60
+
+# --- analysis and report ---
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+scikit-image>=0.22
+imbalanced-learn>=0.12
+vaderSentiment>=3.3
+jupyter>=1.0
+nbconvert>=7.0
+ipykernel>=6.0
+pytest>=8.0

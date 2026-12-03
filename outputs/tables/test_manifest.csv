@@ -1,0 +1,410 @@
+song_id,lyric_id,Artist,Title,quadrant,split,has_audio,has_lyrics,has_cover,row_index
+MT0009263768,MT0009263768,George Strait,Four Down and Twelve Across,Q3,test,True,True,True,1
+MT0030214520,MT0030214520,Gorilla Biscuits,Forgotten,Q2,test,True,True,True,2
+MT0009005900,MT0009005900,Merle Haggard ,I Made the Prison Band,Q1,test,True,True,True,4
+MT0000092637,MT0000092637,Ella Fitzgerald,Cryin' Mood,Q3,test,True,True,True,6
+MT0000638634,MT0000638634,Lenny Kravitz,Heaven Help,Q4,test,True,True,True,15
+MT0004400843,MT0004400843,"Cure, The",Want,Q3,test,True,True,True,18
+MT0008953247,MT0008953247,Bruce Springsteen,MY HOMETOWN,Q3,test,True,True,True,20
+MT0014953592,MT0014953592,DMX ,Life Be My Song,Q2,test,True,True,True,21
+MT0028698324,MT0028698324,Linda Ronstadt,"Simple Man, Simple Dream",Q3,test,True,True,True,23
+A153-130,L043-130,Irene Cara,What a Feeling,Q1,test,True,True,True,24
+MT0000091781,MT0000091781,Marianne Faithfull,Love in the Afternoon,Q3,test,True,True,True,29
+MT0008891523,MT0008891523,Bee Gees,Too Much Heaven,Q1,test,True,True,True,30
+MT0001638394,MT0001638394,Natalie Cole,"His Eyes, Her Eyes",Q4,test,True,True,True,31
+MT0014974957,MT0014974957,Slayer,Consfearacy,Q2,test,True,True,True,36
+MT0007401605,MT0007401605,Lamb of God,As the Palaces Burn,Q2,test,True,True,True,37
+MT0008046899,MT0008046899,Toby Keith,Whiskey Girl,Q1,test,True,True,True,38
+MT0011391187,MT0011391187,Albert Collins,"Cold, Cold Feeling",Q3,test,True,True,True,44
+MT0000685324,MT0000685324,k.d. lang,LOVE IS LIKE A CIGARETTE,Q3,test,True,True,True,46
+MT0010100279,MT0010100279,The Beatles,Lovely Rita,Q1,test,True,True,True,51
+MT0002366291,MT0002366291,Madonna,Deeper and Deeper [Shep's Fierce Deeper Dub],Q1,test,True,True,True,53
+MT0011924930,MT0011924930,Mariah Carey,All I Want for Christmas Is You,Q1,test,True,True,True,58
+MT0007412399,MT0007412399,Sade,Sally,Q3,test,True,True,True,59
+MT0004506984,MT0004506984,Bee Gees,Night Fever,Q1,test,True,True,True,63
+MT0001385947,MT0001385947,RANDY TRAVIS,"Look Heart, No Hands",Q3,test,True,True,True,64
+MT0015599764,MT0015599764,2XL,Mama of Mine,Q3,test,True,True,True,65
+MT0001153847,MT0001153847,Elvis Presley,A Little Less Conversation,Q1,test,True,True,True,66
+MT0004444570,MT0004444570,Prince ,U Got the Look,Q1,test,True,True,True,67
+MT0002142155,MT0002142155,Ella Fitzgerald,The Man That Got Away,Q3,test,True,True,True,68
+MT0014693814,MT0014693814,Rosanne Cash,House on the Lake,Q3,test,True,True,True,69
+MT0006773580,MT0006773580,Cryptopsy,Adeste Infidelis,Q2,test,True,True,True,72
+MT0005409948,MT0005409948,Talib Kweli,Certified Samurai,Q2,test,True,True,False,73
+MT0004896738,MT0004896738,Janet Jackson,Whoops Now,Q1,test,True,True,True,77
+MT0009495284,MT0009495284,Neil Diamond,One More Bite of the Apple,Q3,test,True,True,True,78
+MT0002390941,MT0002390941,Bob Dylan,Disease of Conceit,Q3,test,True,True,True,79
+MT0002672499,MT0002672499,The Isley Brothers,Twist and Shout,Q1,test,True,True,True,83
+MT0000688312,MT0000688312,The Stranglers,Skin Deep,Q3,test,True,True,True,86
+MT0013924254,MT0013924254,The Kinks,A House in the Country (Remastered),Q1,test,True,True,True,92
+MT0027072382,MT0027072382,Madonna,Express Yourself,Q1,test,True,True,True,93
+MT0000082188,MT0000082188,Elvis Costello,Ive Been Wrong Before,Q3,test,True,True,True,99
+MT0008690776,MT0008690776,bob dylan,Not Dark Yet,Q3,test,True,True,True,102
+MT0004683099,MT0004683099,Chic,We Are Family,Q1,test,True,True,True,113
+MT0000059269,MT0000059269,Gene Autry,Mexicali Rose,Q3,test,True,True,True,119
+MT0001523435,MT0001523435,Billie Holiday,I Gotta Right to Sing the Blues,Q3,test,True,True,True,120
+MT0008969183,MT0008969183,New Order,Sub-Culture,Q3,test,True,True,True,124
+MT0003440957,MT0003440957,T. REX,Telegram Sam,Q1,test,True,True,True,127
+MT0035316286,MT0035316286,Porter Wagoner,Brother Harold Dee,Q3,test,True,True,True,129
+MT0006919273,MT0006919273,Vern Gosdin,The Garden,Q3,test,True,True,True,132
+MT0002239079,MT0002239079,DMX,Ruff Ryders' Anthem,Q2,test,True,True,True,133
+MT0006400514,MT0006400514,Leonard Cohen,The Butcher,Q3,test,True,True,True,137
+MT0000875199,MT0000875199,R.E.M.,Sad Professor,Q3,test,True,True,True,140
+MT0006431184,MT0006431184,bob dylan,Talkin' New York,Q1,test,True,True,True,145
+MT0004692456,MT0004692456,Madonna,Deeper and Deeper,Q1,test,True,True,True,149
+MT0004489039,MT0004489039,bob dylan,North Country Blues,Q3,test,True,True,True,154
+MT0003117846,MT0003117846,Anthrax,Anti-Social,Q2,test,True,True,True,156
+MT0034136847,MT0034136847,Big Joe Williams,Sloppy Drunk Blues,Q3,test,True,True,True,157
+MT0031996897,MT0031996897,Rose Tattoo,Rock 'N' Roll Outlaw - Remastered,Q1,test,True,True,True,158
+MT0004910983,MT0004910983,The Moody Blues,Melancholy Man,Q3,test,True,True,True,167
+MT0006196650,MT0006196650,Van Morrison ,A Town Called Paradise,Q1,test,True,True,True,171
+MT0011739779,MT0011739779,Tom Jones,Love Me Tonight,Q1,test,True,True,True,185
+MT0012811141,MT0012811141,Conway Twitty,I Can't Stop Loving You,Q3,test,True,True,True,186
+MT0003352308,MT0003352308,Motï¿½rhead,Dead and Gone,Q3,test,True,True,True,191
+MT0002351905,MT0002351905,Garth Brooks,Ain't Going Down (Til the Sun Comes Up),Q1,test,True,True,True,192
+MT0008211502,MT0008211502,T. REX,Laser Love,Q1,test,True,True,True,195
+MT0000753074,MT0000753074,Louis Armstrong,"Swing Low, Sweet Chariot",Q4,test,True,True,True,198
+MT0003402994,MT0003402994,Christina Aguilera,Dirrty,Q1,test,True,True,True,200
+MT0012521149,MT0012521149,Marvin Gaye,Stubborn Kind of Fellow [Single Version (Mono)],Q1,test,True,True,True,203
+MT0000540286,MT0000540286,Louis Armstrong,Put 'Em Down Blues,Q1,test,True,True,True,205
+MT0006522591,MT0006522591,Bruce Springsteen,My City of Ruins,Q3,test,True,True,True,206
+MT0001369981,MT0001369981,Billie Holiday,"Lover Man (Oh, Where Can You Be)",Q3,test,True,True,True,209
+MT0009619048,MT0009619048,H.I.M.,Gone with the Sin,Q3,test,True,True,True,211
+MT0001372070,MT0001372070,Roger Miller,When Two Worlds Collide,Q3,test,True,True,True,213
+MT0014703649,MT0014703649,2Pac,Heartz of Men,Q2,test,True,True,True,215
+MT0002225477,MT0002225477,Mobb Deep,Survival of the Fittest,Q2,test,True,True,True,216
+MT0000534539,MT0000534539,Anthony Newley,Who Can I Turn To (When Nobody Needs Me),Q3,test,True,True,True,217
+MT0002714093,MT0002714093,Reba McEntire,She Can't Save Him,Q3,test,True,True,False,218
+MT0007057303,MT0007057303,Mariah Carey,It's Like That [Main Version],Q1,test,True,True,True,219
+MT0007410187,MT0007410187,The Ink Spots,I Wish I Could Say the Same,Q3,test,True,True,True,221
+MT0004772896,MT0004772896,Vince Gill,These Broken Hearts (Remastered),Q3,test,True,True,True,222
+MT0000603187,MT0000603187,Peter Gabriel,I Grieve,Q3,test,True,True,True,227
+MT0014439055,MT0014439055,Static-X,My Damnation,Q2,test,True,True,True,231
+MT0002532237,MT0002532237,Spike Jones,Big Bad Bill [Live],Q1,test,True,True,True,232
+MT0010290775,MT0010290775,bob dylan,Do You Hear What I Hear?,Q4,test,True,True,True,249
+MT0028617657,MT0028617657,Barbra Streisand,Don't Rain on My Parade,Q1,test,True,True,True,254
+MT0001509615,MT0001509615,Paul Simon,Night Games,Q3,test,True,True,True,255
+MT0000105492,MT0000105492,Whitney Houston,Oh Yes,Q1,test,True,True,True,259
+MT0007859380,MT0007859380,Bobby McFerrin,Drive My Car,Q1,test,True,True,True,260
+MT0000293345,MT0000293345,Queensrï¿½che,I Will Remember,Q3,test,True,True,True,263
+MT0001202986,MT0001202986,Elvis Presley,One-Sided Love Affair,Q1,test,True,True,True,265
+MT0028081047,MT0028081047,Venom,Black Metal,Q2,test,True,True,True,266
+MT0001277283,MT0001277283,Alice in Chains,Brother,Q3,test,True,True,True,267
+MT0003025373,MT0003025373,Jocelyn Brown,Always There,Q1,test,True,True,True,270
+MT0000310204,MT0000310204,Marvin Gaye,Joy (Remastered),Q1,test,True,True,True,272
+MT0015026293,MT0015026293,The Chipmunks,o christmas tree (o tannenbaum),Q4,test,True,True,True,273
+MT0007766156,MT0007766156,Rachelle Ferrell,Moody's Mood for Love,Q4,test,True,True,False,275
+MT0001934726,MT0001934726,Jimmy  Reed,You Got Me Crying,Q3,test,True,True,True,288
+MT0000456939,MT0000456939,Blindside,Come to Rest,Q2,test,True,True,True,291
+A077-122,L127-122,Kool & the Gang,Celebration,Q1,test,True,True,True,292
+MT0007433643,MT0007433643,Otis Redding,(Sittin' On) The Dock of the Bay,Q4,test,True,True,True,295
+MT0010392442,MT0010392442,Billie Holiday,"What a Night, What a Moon, What a Girl",Q1,test,True,True,True,297
+MT0001673884,MT0001673884,Jon Hendricks,Since I Fell for You,Q3,test,True,True,True,302
+MT0000091401,MT0000091401,Carl Perkins,Pink Pedal Pushers,Q1,test,True,True,True,305
+MT0002060109,MT0002060109,k.d. lang,I Dream of Spring,Q3,test,True,True,True,306
+MT0003542756,MT0003542756,Ella Fitzgerald,You Turned the Tables on Me,Q3,test,True,True,True,310
+MT0028577920,MT0028577920,Split Enz,Charlie,Q3,test,True,True,True,311
+MT0005001966,MT0005001966,Dead Can Dance,Don't Fade Away,Q3,test,True,True,True,317
+MT0011503204,MT0011503204,Jennifer Lopez,Love Don't Cost a Thing,Q1,test,True,True,True,318
+MT0005155949,MT0005155949,Carmen McRae,How I Wish (Ask Me Now),Q3,test,True,True,True,325
+MT0000119987,MT0000119987,Fergie,Glamorous,Q1,test,True,True,True,327
+MT0008029439,MT0008029439,Toby Keith,I Love This Bar,Q1,test,True,True,True,329
+MT0032332758,MT0032332758,Monrose,Push Up on Me,Q1,test,True,True,True,336
+MT0001594582,MT0001594582,Maria Muldaur,I'll Be Your Baby Tonight,Q4,test,True,True,True,337
+MT0000044741,MT0000044741,Little Walter,Last Night,Q3,test,True,True,True,340
+MT0000714708,MT0000714708,Madonna,Music,Q1,test,True,True,True,342
+MT0007644103,MT0007644103,Al Green,I Can't Stop,Q1,test,True,True,True,349
+MT0001189913,MT0001189913,Kay Kyser,"(I Got Spurs That) Jingle, Jangle, Jingle",Q1,test,True,True,True,353
+MT0003420996,MT0003420996,Roberta Flack,Ballad of the Sad Young Men,Q3,test,True,True,True,357
+MT0000853072,MT0000853072,Tom Waits,More Than Rain,Q3,test,True,True,True,359
+MT0007659703,MT0007659703,The Exploited,Beat the Bastards,Q2,test,True,True,True,360
+MT0005387539,MT0005387539,DDT,Overripe,Q2,test,True,True,True,363
+MT0001194164,MT0001194164,Bob Dylan,What Good Am I?,Q3,test,True,True,True,364
+MT0001032211,MT0001032211,The Fall,Frenz,Q4,test,True,True,True,366
+MT0010753520,MT0010753520,Black Sabbath,Changes,Q3,test,True,True,True,373
+A103-99,L153-99,Lisa Marie Presley,Idiot,Q2,test,True,True,True,375
+MT0009188643,MT0009188643,Steel Pulse,Dudes,Q1,test,True,True,True,376
+MT0026898936,MT0026898936,Sloppy Seconds,Janie Is a Nazi,Q2,test,True,True,True,381
+MT0010611876,MT0010611876,Stevie Wonder,"Signed, Sealed, Delivered I'm Yours",Q1,test,True,True,True,384
+A137-153,L027-153,Katie Melua,"Thank You, Stars",Q4,test,True,True,True,386
+MT0010375510,MT0010375510,Gregory Isaacs,Let off Supm,Q3,test,True,True,True,390
+MT0008999898,MT0008999898,Lead Belly,"Death Letter Blues, Pt. 2",Q3,test,True,True,True,393
+MT0002014752,MT0002014752,Norah Jones,Nightingale,Q4,test,True,True,True,395
+MT0011922905,MT0011922905,Paul Simon,St. Judy's Comet,Q4,test,True,True,True,397
+MT0030484925,MT0030484925,Van Morrison,I've Been Working,Q1,test,True,True,True,400
+MT0001661022,MT0001661022,les brown,The Christmas Song,Q4,test,True,True,True,405
+MT0006171393,MT0006171393,Laurie Anderson,Walking and Falling,Q3,test,True,True,True,409
+MT0001104467,MT0001104467,Rosanne Cash,Blue Moon With Heartache,Q3,test,True,True,True,410
+MT0005752234,MT0005752234,Tracy Byrd,The Truth About Men,Q1,test,True,True,True,412
+MT0002485672,MT0002485672,Fennesz,Transit,Q3,test,True,True,True,413
+A004,L054,johnny cash,I'm So Lonesome I Could Cry,Q3,test,True,True,True,417
+MT0000670865,MT0000670865,Page France,So Sweetly Around Me,Q4,test,True,True,True,420
+MT0012030545,MT0012030545,Ice Cube,The Nigga Ya Love to Hate,Q2,test,True,True,True,422
+MT0000315392,MT0000315392,Michael Franks ,When You Smiled At Me,Q3,test,True,True,True,424
+MT0001757676,MT0001757676,Spike Jones,Barstool Cowboy from Old Barstow,Q1,test,True,True,True,436
+MT0012844418,MT0012844418,Conway Twitty,I Wonder What She'll Think About Me Leaving,Q3,test,True,True,True,442
+MT0005625762,MT0005625762,Big Tymers,Intro,Q1,test,True,True,True,448
+MT0000277633,MT0000277633,Bruce Springsteen,The Promise,Q3,test,True,True,True,449
+MT0000185601,MT0000185601,OutKast,Hey Ya!,Q1,test,True,True,True,457
+MT0030160582,MT0030160582,The Last Poets,This Is Madness,Q2,test,True,True,True,459
+MT0003362542,MT0003362542,Fabolous,What Should I Do,Q3,test,True,True,True,462
+MT0000252574,MT0000252574,Rod Stewart,What Am I Gonna Do (I'm So in Love With You),Q1,test,True,True,True,471
+MT0012639323,MT0012639323,The Kinks,Plastic Man,Q1,test,True,True,True,472
+MT0003570082,MT0003570082,Bunny Lee,Wet Dream,Q1,test,True,True,False,473
+MT0028241237,MT0028241237,Madonna,Like a Virgin,Q1,test,True,True,True,477
+MT0015511866,MT0015511866,Steven Curtis Chapman,Lord of the Dance,Q1,test,True,True,True,478
+MT0003965796,MT0003965796,Gloria  Estefan,Rhythm Is Gonna Get You,Q1,test,True,True,True,480
+MT0004087145,MT0004087145,Despised Icon,Quarantine,Q2,test,True,True,True,482
+MT0000441552,MT0000441552,Gatsbys American Dream,Station 5: The Pearl,Q2,test,True,True,True,487
+MT0028813196,MT0028813196,Lyfe Jennings,More Than a Girl,Q4,test,True,True,True,491
+MT0000315363,MT0000315363,Chuck Berry,Nadine,Q1,test,True,True,True,497
+MT0000027422,MT0000027422,Genesis,Uncertain Weather,Q3,test,True,True,True,498
+MT0000103874,MT0000103874,The Oak Ridge Boys,Love Song,Q1,test,True,True,True,505
+MT0026999750,MT0026999750,Elton John,Wrap Her Up,Q1,test,True,True,True,509
+MT0012334245,MT0012334245,Daryl Hall & John Oates,Private Eyes,Q1,test,True,True,True,511
+MT0012438211,MT0012438211,Venom,Warhead,Q2,test,True,True,True,513
+MT0006188933,MT0006188933,bob dylan,Bob Dylan's Blues,Q1,test,True,True,True,515
+MT0013161246,MT0013161246,The Sir Douglas Quintet + 2,I'm Glad for Your Sake (But I'm Sorry for Mine),Q3,test,True,True,False,517
+MT0010065680,MT0010065680,Flo Rida,Sugar,Q1,test,True,True,True,519
+MT0000175597,MT0000175597,Leonard Cohen,Joan of Arc,Q3,test,True,True,True,520
+MT0000040773,MT0000040773,The Andrews Sisters,Beer Barrel Polka,Q1,test,True,True,True,522
+MT0004943985,MT0004943985,The Beach Boys,Do You Remember?,Q1,test,True,True,True,523
+MT0011741035,MT0011741035,New Order,Procession,Q3,test,True,True,True,526
+MT0013751364,MT0013751364,N.W.A,Gangsta Gangsta,Q2,test,True,True,True,530
+MT0004287283,MT0004287283,Jimmy  Reed,Slow Walking Mama,Q3,test,True,True,True,531
+MT0002595792,MT0002595792,Spike Jones,The Sheik of Araby,Q1,test,True,True,True,532
+MT0000789330,MT0000789330,Mastodon,Megalodon,Q2,test,True,True,True,540
+MT0013350034,MT0013350034,Fred Astaire,Steppin' Out With My Baby,Q1,test,True,True,True,545
+MT0011869625,MT0011869625,The Modern Lovers,Abominable Snowman in the Market,Q1,test,True,True,False,547
+MT0000095414,MT0000095414,Nelly Furtado,Onde Estas,Q3,test,True,True,True,548
+MT0010261588,MT0010261588,The Beatles,All Together Now,Q1,test,True,True,True,571
+MT0001810607,MT0001810607,Ziggy Marley,Long Winter,Q3,test,True,True,False,577
+MT0003343422,MT0003343422,Ella Fitzgerald,It Never Entered My Mind,Q3,test,True,True,True,584
+MT0014804830,MT0014804830,The Comsat Angels,Now I Know,Q3,test,True,True,True,588
+MT0010739708,MT0010739708,Len Cariou,The Barber and His Wife,Q3,test,True,True,True,591
+MT0003272904,MT0003272904,Brooks & Dunn,That Ain't No Way to Go,Q3,test,True,True,True,592
+MT0002177145,MT0002177145,Paul McCartney,Getting Closer,Q1,test,True,True,True,593
+MT0007136180,MT0007136180,Weird Al Yankovic,Spam,Q1,test,True,True,True,600
+MT0018651126,MT0018651126,Lila Downs,Skeleton,Q1,test,True,True,True,603
+MT0000151451,MT0000151451,The Pogues,Love You 'Till the End,Q4,test,True,True,True,608
+MT0011928183,MT0011928183,Elvis Presley,Paralyzed,Q1,test,True,True,True,609
+MT0004609722,MT0004609722,Charlie Poole & the North Carolina Ramblers,There'll Come a Time,Q3,test,True,True,True,614
+MT0013795989,MT0013795989,beastie boys,Triple Trouble,Q1,test,True,True,True,617
+MT0000446304,MT0000446304,Michael Franks,Why Spring Ain't Here,Q3,test,True,True,True,618
+MT0007013069,MT0007013069,Sparks,Pulling Rabbits Out of a Hat,Q1,test,True,True,True,620
+MT0008734186,MT0008734186,Slayer,Darkness of Christ,Q2,test,True,True,True,623
+MT0001634305,MT0001634305,Sonic Youth,JC,Q3,test,True,True,True,624
+MT0026985012,MT0026985012,Ice Cube,AmeriKKKa's Most Wanted,Q2,test,True,True,True,627
+MT0000268576,MT0000268576,Eric Clapton,River of Tears,Q3,test,True,True,True,629
+MT0000255724,MT0000255724,Danny Elfman,Signal Fire,Q3,test,True,True,False,633
+MT0005265641,MT0005265641,Beenie Man,DUDE,Q1,test,True,True,True,635
+MT0035332835,MT0035332835,Disincarnate,In Sufferance,Q2,test,True,True,True,636
+MT0011808566,MT0011808566,Bruce Springsteen,Glory Days,Q1,test,True,True,True,642
+MT0008972801,MT0008972801,Shakira,Animal City,Q1,test,True,True,True,644
+A025,L075,DMX,Bring Your Whole Crew,Q2,test,True,True,True,646
+MT0009010830,MT0009010830,Shakira,Hey You,Q1,test,True,True,True,661
+MT0033958450,MT0033958450,The Beach Boys,Little Saint Nick's Drive In,Q1,test,True,True,True,667
+A019,L069,The Beach Boys,California Girls,Q1,test,True,True,True,668
+MT0004240748,MT0004240748,Slapshot,Tear Down the Walls,Q2,test,True,True,True,669
+MT0000570966,MT0000570966,Lou Reed,Baby Face,Q3,test,True,True,True,671
+MT0017971951,MT0017971951,Janet Jackson ,Feedback,Q1,test,True,True,True,672
+MT0005963165,MT0005963165,Depeche Mode,Love in Itself 2,Q3,test,True,True,True,675
+MT0001453285,MT0001453285,Marvin Gaye,I Won't Cry Anymore,Q3,test,True,True,True,676
+A146-118,L036-118,The Beatles,Twist and Shout,Q1,test,True,True,True,679
+MT0000185453,MT0000185453,Ella Fitzgerald,Once I Loved,Q3,test,True,True,True,680
+MT0004963809,MT0004963809,The Jam,English Rose,Q4,test,True,True,True,684
+MT0005656534,MT0005656534,Nat King Cole,The Christmas Song,Q4,test,True,True,True,688
+MT0001521543,MT0001521543,Elmore James,Shake Your Moneymaker,Q1,test,True,True,True,689
+MT0006410285,MT0006410285,Peter Tosh,No Sympathy,Q3,test,True,True,True,693
+MT0000721873,MT0000721873,Mariah Carey,Emotions,Q1,test,True,True,True,696
+MT0002602057,MT0002602057,JFA,American Buttfuckers,Q2,test,True,True,True,698
+A094-110,L144-110,Chic,Good Times,Q1,test,True,True,True,704
+MT0033226848,MT0033226848,Sneaker Pimps,Empathy,Q3,test,True,True,True,710
+MT0028627699,MT0028627699,Marvin Gaye,I'll Be Doggone [Juke Box Single Version (Stereo)],Q1,test,True,True,True,712
+MT0007886392,MT0007886392,Bobby McFerrin,Simple Pleasures,Q1,test,True,True,True,722
+MT0000992846,MT0000992846,Barenaked Ladies,Shoe Box,Q1,test,True,True,True,726
+MT0010751134,MT0010751134,Emmylou Harris,Sleepless Nights,Q3,test,True,True,True,728
+MT0007556029,MT0007556029,Harry Belafonte,"Hallelujah, I Love Her So",Q4,test,True,True,True,729
+MT0000688115,MT0000688115,Barbra Streisand,I Never Meant to Hurt You,Q3,test,True,True,True,737
+MT0013906090,MT0013906090,The Kinks,Party Line,Q1,test,True,True,True,739
+MT0034574251,MT0034574251,Richard Thompson,God Loves a Drunk,Q3,test,True,True,True,740
+MT0003044417,MT0003044417,Paul McCartney,Just Because,Q1,test,True,True,True,750
+MT0005241287,MT0005241287,Megadeth,Promises,Q2,test,True,True,True,752
+MT0006039798,MT0006039798,Reba McEntire,Can't Even Get the Blues No More,Q3,test,True,True,True,756
+MT0003175531,MT0003175531,David Bowie,Rosalyn,Q1,test,True,True,True,772
+MT0012014382,MT0012014382,George Michael,Freedom,Q1,test,True,True,True,774
+MT0000875520,MT0000875520,Led Zeppelin,Dancing Days,Q1,test,True,True,True,775
+A062-170,L112-170,Iron Maiden,Aces High,Q2,test,True,True,True,781
+MT0011999773,MT0011999773,Janet Jackson ,You Want This,Q1,test,True,True,True,784
+MT0009169626,MT0009169626,Simon Joyner,You Don't Know Me,Q3,test,True,True,True,788
+MT0000851865,MT0000851865,bing crosby,I'm an Old Cowhand (From the Rio Grande),Q1,test,True,True,True,793
+MT0009206381,MT0009206381,Bee Gees,Love You Inside Out,Q1,test,True,True,True,794
+MT0001980613,MT0001980613,Jonathan Edwards,Wheels,Q4,test,True,True,True,795
+MT0000192982,MT0000192982,johnny cash,Long Black Veil,Q3,test,True,True,True,797
+MT0008863436,MT0008863436,mastodon,Crystal Skull,Q2,test,True,True,True,799
+MT0000766316,MT0000766316,Gene Vincent,Woman Love,Q1,test,True,True,True,805
+MT0000747666,MT0000747666,Diana Ross,One More Chance,Q3,test,True,True,True,806
+MT0011916674,MT0011916674,The Nitty Gritty Dirt Band,Grand Ole Opry Song,Q1,test,True,True,True,807
+MT0010883435,MT0010883435,Marvin Gaye,Keep Gettin' It On,Q1,test,True,True,True,812
+MT0000764951,MT0000764951,Billie Holiday,Where Is the Sun?,Q3,test,True,True,True,816
+MT0014118699,MT0014118699,The Mills Brothers,You Always Hur the One You Love,Q3,test,True,True,True,818
+MT0009174874,MT0009174874,Megadeth,Recipe for Hate...Warhorse,Q2,test,True,True,True,823
+MT0005115042,MT0005115042,Jimmy  Reed,I Was So Wrong,Q3,test,True,True,True,824
+MT0003663435,MT0003663435,Eric Clapton,I've Got a Rock 'N' Roll Heart,Q1,test,True,True,True,826
+MT0000950090,MT0000950090,Annie Lennox,The Saddest Song I've Got,Q3,test,True,True,True,827
+MT0001298241,MT0001298241,Lou Reed,Modern Dance,Q3,test,True,True,True,830
+MT0010310899,MT0010310899,Slayer,Public Display Of Dismemberment,Q2,test,True,True,True,831
+MT0027535695,MT0027535695,Dolly Parton,Baby I'm Burnin',Q1,test,True,True,True,833
+MT0005404111,MT0005404111,John Hiatt,Memphis in the Meantime,Q1,test,True,True,True,839
+MT0003791678,MT0003791678,Electric Light Orchestra,Mr. Blue Sky,Q1,test,True,True,True,841
+MT0001518335,MT0001518335,Trisha Yearwood,A Lover Is Forever,Q3,test,True,True,True,844
+MT0001109401,MT0001109401,Morcheeba,Moog Island,Q4,test,True,True,True,849
+MT0013236693,MT0013236693,Meat Loaf,You Took the Words Right Out of My Mouth (Hot Summer Night),Q1,test,True,True,True,851
+MT0010617945,MT0010617945,Elton John,Jack Rabbit,Q1,test,True,True,True,852
+A003,L053,Stevie Wonder,Lately,Q3,test,True,True,True,853
+MT0008279825,MT0008279825,Trace Adkins,Help Me Understand,Q3,test,True,True,True,854
+MT0002538335,MT0002538335,Beenie Man,Red Red,Q1,test,True,True,True,855
+MT0002675791,MT0002675791,Elvis Presley,Welcome to My World,Q4,test,True,True,True,857
+MT0026727455,MT0026727455,Nicole Scherzinger,Supa Hypnotic,Q1,test,True,True,True,860
+MT0011909571,MT0011909571,The Beatles,When I Get Home [Live],Q1,test,True,True,True,861
+MT0000225806,MT0000225806,Elvis Presley,I Need Your Love Tonight,Q1,test,True,True,True,863
+MT0000245808,MT0000245808,Ray Charles,"What'd I Say, Pt. 1",Q1,test,True,True,True,867
+MT0002479795,MT0002479795,RZA,Fury in My Eyes/Revenge,Q2,test,True,True,False,874
+MT0003280103,MT0003280103,John Gorka,I Know,Q4,test,True,True,True,875
+MT0013201347,MT0013201347,Chuck Berry,Almost Grown,Q1,test,True,True,True,876
+MT0005262725,MT0005262725,Tom Waits,The Briar and the Rose,Q3,test,True,True,True,880
+MT0026905937,MT0026905937,T.G. Sheppard,Faking Love,Q3,test,True,True,True,887
+MT0009220462,MT0009220462,Charlie Poole & the North Carolina Ramblers,Mother's Last Farewell Kiss,Q3,test,True,True,True,889
+MT0000151529,MT0000151529,Merle Haggard ,Pancho and Lefty,Q3,test,True,True,True,890
+MT0003354468,MT0003354468,Alan Jackson,A  Holly Jolly Christmas,Q4,test,True,True,True,891
+MT0003144898,MT0003144898,Scissor Sisters,Everybody Wants the Same Thing,Q1,test,True,True,True,896
+MT0002034238,MT0002034238,Joss Stone,Fell in Love With a Boy,Q1,test,True,True,True,900
+MT0012035583,MT0012035583,Brooks & Dunn,Neon Moon,Q3,test,True,True,True,902
+MT0010487366,MT0010487366,Slayer,Spiritual Law,Q2,test,True,True,True,910
+MT0000475876,MT0000475876,jennifer lopez,Get Right,Q1,test,True,True,True,913
+MT0007390015,MT0007390015,Al Green,Not Tonight,Q1,test,True,True,True,920
+MT0001646256,MT0001646256,David Sylvian,Laughter & Forgetting,Q3,test,True,True,True,925
+MT0000119701,MT0000119701,Bing Crosby,Too Marvelous for Words,Q4,test,True,True,True,928
+MT0009360971,MT0009360971,Megadeth,Black Curtains,Q2,test,True,True,True,929
+MT0008120072,MT0008120072,Jimmy Reed,I Told You Baby (Remastered),Q3,test,True,True,True,932
+MT0011861922,MT0011861922,james brown,Good Good Lovin',Q1,test,True,True,True,933
+MT0002962258,MT0002962258,Beastie Boys,Body Movin',Q1,test,True,True,True,940
+MT0000299291,MT0000299291,Client,Heartland,Q3,test,True,True,True,941
+MT0014665667,MT0014665667,The Jordanaires,Blue Christmas,Q3,test,True,True,True,956
+MT0000124779,MT0000124779,PJ Harvey,This Mess We're In,Q3,test,True,True,True,975
+A011,L061,The Beatles,P.S. I Love You,Q1,test,True,True,True,976
+MT0031693432,MT0031693432,Ida Cox,Death Letter Blues,Q3,test,True,True,True,981
+MT0015665796,MT0015665796,Hank  Williams,"I'm So Lonesome, I Could Cry",Q3,test,True,True,True,998
+MT0006397809,MT0006397809,Don Carlos,Oh Girl,Q3,test,True,True,True,1001
+MT0005033429,MT0005033429,The Kinks,Animal Farm,Q1,test,True,True,True,1002
+MT0006159067,MT0006159067,Floyd Jones,On the Road Again,Q3,test,True,True,True,1003
+MT0010305995,MT0010305995,bob dylan,O' Come All Ye Faithful (Adeste Fideles),Q4,test,True,True,True,1005
+MT0011821215,MT0011821215,Glen Campbell,Sunflower,Q1,test,True,True,True,1010
+MT0001335920,MT0001335920,The Allman Brothers Band,Long Time Gone,Q1,test,True,True,True,1013
+MT0003300388,MT0003300388,Louis Armstrong,Stormy Weather [Index0:breakdown/index1:complete Alternative Take,Q3,test,True,True,False,1019
+MT0026795261,MT0026795261,Buddy Guy,She Suits Me to a Tee,Q1,test,True,True,True,1020
+MT0010203716,MT0010203716,Matisyahu,On Nature,Q4,test,True,True,True,1022
+MT0009741521,MT0009741521,Sara Evans,Silent Night,Q4,test,True,True,True,1025
+MT0028798040,MT0028798040,Megadeth,Good Mourning/Black Friday,Q2,test,True,True,False,1026
+MT0006929157,MT0006929157,Jay-Z,Success,Q2,test,True,True,True,1027
+MT0003131435,MT0003131435,Luther Vandross,I Can't Wait No Longer (Let's Do This),Q1,test,True,True,True,1030
+MT0009521580,MT0009521580,Los Lonely Boys,Forgiven,Q3,test,True,True,True,1031
+MT0011800641,MT0011800641,Willie Nelson,Fire and Rain,Q3,test,True,True,True,1032
+MT0011558921,MT0011558921,The Rolling Stones,Around and Around (Remastered),Q1,test,True,True,True,1034
+MT0001972380,MT0001972380,Dead Can Dance,I Can See Now,Q3,test,True,True,True,1038
+MT0008963540,MT0008963540,Toby Keith,Upstairs Downtown,Q3,test,True,True,True,1039
+MT0010085729,MT0010085729,Baby Bash,Lemon Drop,Q1,test,True,True,True,1040
+MT0000043184,MT0000043184,Dolly Parton,God Won't Get You,Q3,test,True,True,True,1042
+MT0002760912,MT0002760912,Baxter,Television,Q3,test,True,True,True,1044
+MT0006164654,MT0006164654,Richard & Mimi Fariï¿½a,"Reno, Nevada",Q4,test,True,True,False,1047
+MT0009378909,MT0009378909,Aretha Franklin,Eight Days On the Road,Q1,test,True,True,True,1053
+MT0001305550,MT0001305550,Bee Gees,Until,Q3,test,True,True,True,1056
+A028,L078,Godsmack,I Fucking Hate You,Q2,test,True,True,True,1058
+MT0006640142,MT0006640142,Sizzla,Wrath,Q2,test,True,True,True,1064
+MT0010741386,MT0010741386,Emmylou Harris,Too Far Gone,Q3,test,True,True,True,1077
+MT0001265984,MT0001265984,Elton John,American Triangle,Q3,test,True,True,True,1078
+MT0013219857,MT0013219857,Ida Cox,Lawdy Lawdy Blues,Q3,test,True,True,False,1080
+MT0011398970,MT0011398970,The Belafonte Folk Singers,"Abraham, Martin and John",Q3,test,True,True,False,1084
+MT0016770768,MT0016770768,Led Zeppelin,Bron-Y-Aur Stomp,Q1,test,True,True,True,1087
+MT0009075362,MT0009075362,Mariah Carey,Thank God I Found You,Q4,test,True,True,True,1089
+MT0012930833,MT0012930833,Eminem,Soldier,Q2,test,True,True,True,1092
+MT0000515256,MT0000515256,Ella Fitzgerald,I'm Making Believe,Q3,test,True,True,True,1093
+MT0000901959,MT0000901959,Common,Pops Rap III...All My Children,Q4,test,True,True,True,1097
+MT0011937271,MT0011937271,Ella Fitzgerald,Lush Life,Q3,test,True,True,True,1103
+MT0010674530,MT0010674530,DIDO,Here with Me ,Q3,test,True,True,True,1112
+MT0034125967,MT0034125967,Roger Miller,Lou's Got the Flu,Q1,test,True,True,True,1115
+MT0003390733,MT0003390733,Cherrelle,I Didn't Mean to Turn You On,Q1,test,True,True,True,1116
+MT0008147388,MT0008147388,Slayer,War Zone,Q2,test,True,True,True,1117
+MT0006540794,MT0006540794,Hank Ballard, Look at Little Sister,Q1,test,True,True,True,1118
+MT0001779167,MT0001779167,Ozzy Osbourne,Gets Me Through,Q2,test,True,True,True,1119
+MT0028172888,MT0028172888,Disharmonic Orchestra,Mind Seduction,Q2,test,True,True,True,1120
+MT0007186714,MT0007186714,Don Gibson,Two of Us Together,Q4,test,True,True,True,1122
+MT0002903697,MT0002903697,Jimmy Buffett,Blue Heaven Rendezvous,Q4,test,True,True,True,1125
+MT0012030591,MT0012030591,Diana Ross,Upside Down,Q1,test,True,True,True,1131
+A001,L051,Louis Armstrong,What a Wonderful World,Q4,test,True,True,True,1134
+MT0004263301,MT0004263301,Vince Gill,If It Weren't For Him,Q3,test,True,True,True,1135
+MT0034988131,MT0034988131,Junior Walker & the All-Stars,How Sweet It Is (To Be Loved by You),Q1,test,True,True,True,1140
+MT0004711079,MT0004711079,Dave Barbour & the Brazilians,Maï¿½ana (Is Soon Enough for Me),Q1,test,True,True,False,1141
+MT0014948707,MT0014948707,Big Stan,I Run S***,Q2,test,True,True,False,1143
+A080-92,L130-92,Alesana,"Congratulations, I Hate You - Remastered",Q2,test,True,True,True,1145
+MT0008493270,MT0008493270,Laurie Anderson,O Superman (For Massenet),Q3,test,True,True,True,1149
+MT0001193202,MT0001193202,Megadeth,Elysian Fields,Q2,test,True,True,True,1150
+MT0003863509,MT0003863509,Johnny Paycheck,It Won't Be Long (And I'll Be Hating You),Q3,test,True,True,True,1153
+A005,L055,Prince ,U GOT THE LOOK,Q1,test,True,True,True,1160
+MT0001058887,MT0001058887,Smokey Robinson,My Girl,Q4,test,True,True,True,1163
+MT0004588191,MT0004588191,Chuck Berry,I'm Talking About You,Q1,test,True,True,True,1166
+MT0032892262,MT0032892262,Rihanna,Let Me,Q1,test,True,True,True,1168
+MT0011594970,MT0011594970,Ella Fitzgerald,Don't Explain,Q3,test,True,True,False,1173
+MT0009153900,MT0009153900,Bee Gees,Fanny (Be Tender With My Love),Q1,test,True,True,True,1178
+MT0011095825,MT0011095825,Cabaret Voltaire,In the Shadows,Q3,test,True,True,True,1182
+MT0005592810,MT0005592810,Teddy Pendergrass,Come Go with Me,Q1,test,True,True,True,1185
+MT0001608499,MT0001608499,marilyn manson,Count to Six and Die (The Vacuum of Infinite Space Encompassing),Q3,test,True,True,True,1186
+MT0013186132,MT0013186132,Chuck Berry,No Money Down,Q1,test,True,True,True,1188
+MT0002371970,MT0002371970,Joanna Newsom,"""En Gallop""",Q4,test,True,True,True,1189
+MT0004485367,MT0004485367,Neil Diamond,Create Me,Q3,test,True,True,True,1194
+MT0000031210,MT0000031210,Billie Holiday,Without Your Love,Q3,test,True,True,True,1195
+MT0001321861,MT0001321861,Young Jeezy,I Luv It,Q2,test,True,True,True,1197
+MT0007067293,MT0007067293,Erasure,Amateur Hour,Q1,test,True,True,True,1199
+MT0000518591,MT0000518591,Donna Summer,This Time I Know It's for Real,Q1,test,True,True,True,1214
+MT0013280170,MT0013280170,BIG BILL BROONZY,"Black, Brown and White",Q4,test,True,True,True,1215
+MT0009904717,MT0009904717,Keyshia Cole,Please Don't Stop - Remastered,Q1,test,True,True,True,1222
+MT0014664637,MT0014664637,Jimmy Buffett,Fruitcakes,Q1,test,True,True,True,1225
+MT0004692317,MT0004692317,Bee Gees,More Than a Woman,Q1,test,True,True,True,1230
+MT0001891260,MT0001891260,Tom Waits,Looks Like I'm up Shit Creek Again,Q3,test,True,True,True,1231
+MT0005478759,MT0005478759,Enrique Iglesias,Bailamos,Q1,test,True,True,True,1238
+MT0010368848,MT0010368848,Jimmy Buffett,The Handiest Frenchman in the Caribbean,Q1,test,True,True,True,1241
+MT0001583214,MT0001583214,Seether,Fmlyhm,Q2,test,True,True,True,1246
+MT0012005920,MT0012005920,Dolly Parton,Great Balls of Fire,Q1,test,True,True,True,1247
+MT0001137053,MT0001137053,Joe Jackson,Lullaby,Q3,test,True,True,True,1248
+MT0000889229,MT0000889229,Elvis Costello,Everybodys Crying Mercy,Q3,test,True,True,True,1250
+MT0000526867,MT0000526867,The Cure,the big hand,Q3,test,True,True,True,1251
+MT0018029465,MT0018029465,Miley Cyrus,see you again,Q1,test,True,True,True,1252
+MT0001193971,MT0001193971,Travis Tritt,No Vacation from the Blues,Q3,test,True,True,True,1253
+MT0007147603,MT0007147603,Buddy Guy,Messin' with the Kid,Q1,test,True,True,True,1256
+MT0001195535,MT0001195535,Willie Nelson,I've  Loved You All Over the World,Q4,test,True,True,True,1257
+MT0009495280,MT0009495280,Neil Diamond,If I Don't See You Again,Q3,test,True,True,True,1258
+MT0014845647,MT0014845647,Ministry,Gangree,Q2,test,True,True,False,1260
+MT0029065626,MT0029065626,Elton John,Hercules,Q1,test,True,True,True,1264
+MT0015028144,MT0015028144,Stacie Orrico, So Simple,Q1,test,True,True,True,1266
+MT0009368615,MT0009368615,Doug Sahm,Wasted Days and Wasted Nights,Q3,test,True,True,True,1268
+MT0001972829,MT0001972829,Bonnie Raitt,The Bed I Made,Q3,test,True,True,True,1271
+MT0004028719,MT0004028719,GRANDMASTER FLASH,White Lines (Don't Don't Do It),Q2,test,True,True,True,1272
+MT0009213083,MT0009213083,Akon,Bananza (Belly Dancer),Q1,test,True,True,True,1276
+MT0020034314,MT0020034314,Killswitch Engage,Reckoning,Q2,test,True,True,True,1282
+MT0000214287,MT0000214287,Merle Haggard,High on a Hilltop,Q3,test,True,True,True,1288
+MT0007730975,MT0007730975,Air,Don't Be Light,Q3,test,True,True,True,1294
+MT0012988776,MT0012988776,CONWAY TWITTY,How Much More Can She Stand,Q3,test,True,True,True,1298
+MT0009117202,MT0009117202,Buddah,Real Nillaz,Q2,test,True,True,False,1301
+MT0018450519,MT0018450519,Lloyd,Sex Education,Q1,test,True,True,True,1303
+MT0011862487,MT0011862487,Asleep at the Wheel,Trouble in Mind,Q4,test,True,True,True,1314
+MT0009300582,MT0009300582,Bjï¿½rk,Hunter,Q3,test,True,True,False,1319
+MT0008813309,MT0008813309,The Isley Brothers,I Turned You On,Q1,test,True,True,True,1322
+MT0009233872,MT0009233872,Barenaked  Ladies,"If I Had $1,000,000",Q1,test,True,True,True,1325
+MT0004850406,MT0004850406,George Strait,Cowboys Like Us,Q4,test,True,True,True,1326
+MT0006514225,MT0006514225,Bruce Springsteen,The Rising - Remastered,Q1,test,True,True,True,1327
+MT0034694413,MT0034694413,Jerry's Kids,New World,Q2,test,True,True,True,1329
+MT0012863101,MT0012863101,Billy Joel,You're Only Human (Second Wind),Q1,test,True,True,True,1333
+MT0011961925,MT0011961925,RANDY TRAVIS,1982 ,Q3,test,True,True,True,1336
+MT0000128573,MT0000128573,Bing Crosby,Here Comes Santa Claus (Remastered),Q1,test,True,True,True,1338
+MT0012862507,MT0012862507,Willie Nelson,I Guess I've Come to Live Here in Your Eyes,Q4,test,True,True,True,1340
+MT0001062700,MT0001062700,Linda Ronstadt,I Go to Pieces,Q3,test,True,True,True,1341
+MT0002634024,MT0002634024,Ken Boothe,Is It Because I'm Black?,Q3,test,True,True,True,1342
