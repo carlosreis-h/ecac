@@ -169,3 +169,24 @@ Corta por esta ordem, sem quebrar os mínimos do brief:
 8. Monitoring: opcional; não é pedido em 16.
 
 **Nunca cortes:** test lock, exclusão de leakage, nested CV, mesma grelha, macro F1, grelha 12, tabela 14.1, 10 músicas da app, execução limpa.
+
+---
+
+## 7. Estado da montagem (3/12, 04:30 UTC)
+
+Já está feito:
+- `projeto/dataset/` extraído na árvore correta (`build/` + `dataset/`).
+- `projeto/base_app/` com `ecac_extractors` copiado.
+- `src/make_manifest.py` corrido: **1323 únicas, 914 treino / 409 teste**, 25 grupos A1, cobertura de media.
+- `docs/LEAKAGE_SUSPECTS.md` datado antes de qualquer associação.
+- `docs/DECISION_LOG.md`, `docs/FABLE_OPUS.md`, este plano.
+- `src/evaluation.py` e `src/grid.py` com nested CV, grelha kNN, bootstrap, Wilson; smoke test em dados sintéticos.
+- `src/checks.py` com test lock; `checks.py` passa.
+- Git inicializado e commit `631f9f8`.
+
+Em curso:
+- `projeto/.venv` em Python 3.12: instalação de torch CPU + requirements.
+
+Próximo:
+- `python -m ecac_extractors check` e `extract --media dataset/dataset --out features`.
+- Abrir `notebooks/01_dados.ipynb` e começar as secções 1–3.
