@@ -41,18 +41,22 @@ DOCUMENTATION = [
     ("composition", "aspect_ratio", "width / height of the original file (a proportion, not a size)", "neither"),
     ("content", "skin_rate", "share of pixels in the skin-tone range (a person proxy)", "valence"),
     ("content", "bright_region_rate", "share of pixels above 0.85 brightness", "neither"),
+    ("availability", "has_cover", "1 when a cover image exists for the song, 0 otherwise (109 songs have none)", "neither"),
 ]
 
 
 def _empty() -> dict:
-    keys = {
+    # A list, not a set: the column order must be the same in every run and in the app.
+    keys = [
         "hue_mean", "hue_std", "sat_mean", "sat_std", "val_mean", "val_std",
         "colourfulness", "hue_entropy",
         "glcm_contrast", "glcm_homogeneity", "glcm_asm", "glcm_entropy", "lbp_entropy",
         "edge_density", "centre_edge_ratio", "horizontal_symmetry", "vertical_symmetry",
         "aspect_ratio", "skin_rate", "bright_region_rate",
-    }
-    return {key: float("nan") for key in keys}
+    ]
+    out = {key: float("nan") for key in keys}
+    out["has_cover"] = 0.0          # the absence is kept as a value (Lecture 3, rule 6)
+    return out
 
 
 def cover_features(path) -> dict:
@@ -130,6 +134,7 @@ def cover_features(path) -> dict:
         )
         out["skin_rate"] = float(skin.mean())
         out["bright_region_rate"] = float((grey > 0.85).mean())
+        out["has_cover"] = 1.0
 
         return out
     except Exception:

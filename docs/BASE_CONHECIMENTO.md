@@ -179,10 +179,10 @@ matriz de dispersão · bar chart ordenado de associação com o alvo.
 ### 4. Cleaning
 
 #### 4.1 Duplicados
-- **4.1.1** `df.duplicated()` exatos. **Já medido: 25 linhas exatamente duplicadas** em
-  `metadata.csv` (25 `Audio_Song` repetidos), e são exatamente as **25 linhas que sobram**
-  entre 1348 e 1323. Ou seja: o join com `av_values.csv` **também remove os duplicados** —
-  é preciso dizer isto e não tratar as duas coisas como uma só.
+- **4.1.1** `df.duplicated()` exatos. **Já medido: 25 pares = 50 linhas exatamente duplicadas**
+  em `metadata.csv` (`duplicated(keep=False)` = 50; `duplicated()` = 25), e são exatamente as
+  **25 linhas que sobram** entre 1348 e 1323. Ou seja: o join com `av_values.csv` **também
+  remove os duplicados** — é preciso dizer isto e não tratar as duas coisas como uma só.
 - **4.1.2** Comparar **quatro evidências**: (a) IDs (`Audio_Song`, `Lyric_Song`, `AllMusic Id`),
   (b) `Artist` + `Title` normalizados, (c) **hash da letra**, (d) **hash/estatísticas do áudio**.
   Ver se concordam. Quem estabelece "mesma gravação"? Só a combinação.
@@ -304,7 +304,18 @@ métodos, estabilidade sob reamostragem, inspeção do topo.
 curvas de escolha de `eps` e de `k` · k-means e DBSCAN lado a lado nas mesmas 2D ·
 o registo de 4.4.4 · os 4 exemplos de 4.4.6.
 
-#### 4.5 Media
+### 4.5 Media
+**Cobertura medida (`src/make_manifest.py`):**
+| media | treino | teste |
+|---|---|---|
+| áudio `.mp3` | 914 / 914 | 409 / 409 |
+| letra `.txt` | 914 / 914 | 409 / 409 |
+| capa `.jpg` | **825 / 914** | **389 / 409** |
+
+- **109 músicas sem capa** (89 treino + 20 teste) → **qualquer representação de capa tem de
+  lidar com ausência**, e 16.5 tem de dizer o que faz.
+- Áudio e letra estão completos: não há desculpa para imputar media.
+
 - Capas: **largura × altura** (scatter), repetidas (perceptual hash), em falta, dimensões.
 - Áudio: distribuição de estatísticas (duração, sample rate, canais, clipping, silêncio).
 - Letras: ficheiros vazios, encoding, tamanho.

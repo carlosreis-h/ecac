@@ -46,11 +46,12 @@ DOCUMENTATION = [
 
 def _empty() -> dict:
     """The same keys for every song, all NaN, when the file is missing or unreadable."""
-    keys = {"rms_mean", "rms_std", "rms_p90", "centroid_mean", "centroid_std",
+    # A list, not a set: the column order must be the same in every run and in the app.
+    keys = ["rms_mean", "rms_std", "rms_p90", "centroid_mean", "centroid_std",
             "rolloff_mean", "flatness_mean", "onset_rate", "tempo_bpm",
-            "chroma_std", "chroma_entropy", "f0_mean", "f0_std", "f0_range"}
-    keys |= {f"mfcc_{i:02d}_mean" for i in range(1, N_MFCC + 1)}
-    keys |= {f"mfcc_{i:02d}_std" for i in range(2, N_MFCC + 1)}
+            "chroma_std", "chroma_entropy", "f0_mean", "f0_std", "f0_range"]
+    keys += [f"mfcc_{i:02d}_mean" for i in range(1, N_MFCC + 1)]
+    keys += [f"mfcc_{i:02d}_std" for i in range(2, N_MFCC + 1)]
     return {key: float("nan") for key in keys}
 
 

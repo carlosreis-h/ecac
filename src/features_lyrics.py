@@ -36,7 +36,7 @@ DOCUMENTATION = [
     ("semantics", "vader_compound, vader_pos, vader_neg, vader_neu", "VADER sentiment of the whole lyric", "valence"),
     ("semantics", "positive_word_rate, negative_word_rate", "share of tokens in a documented positive / negative word list", "valence"),
     ("semantics", "high_arousal_rate, low_arousal_rate", "share of tokens in a documented high / low arousal word list", "arousal"),
-    ("semantics", "lex_valence_mean, lex_arousal_mean", "optional: Warriner norms, only when data/warriner.csv is present", "both"),
+    ("semantics", "lex_valence_mean, lex_arousal_mean", "mean Warriner et al. (2013) valence / arousal of the tokens found in the norms (data/warriner.csv, 1-9 scale)", "both"),
 ]
 
 # Transparent keyword lists, written down here so the reader can audit them.
@@ -119,14 +119,15 @@ def _load_lexicon() -> dict:
 
 
 def _empty() -> dict:
-    keys = {
+    # A list, not a set: the column order must be the same in every run and in the app.
+    keys = [
         "n_words", "n_unique_words", "type_token_ratio", "mean_word_length", "long_word_rate",
         "function_word_rate", "punctuation_rate", "uppercase_rate", "exclamation_rate",
         "n_lines", "n_stanzas", "mean_line_words", "repeated_line_rate", "title_in_lyrics",
         "vader_compound", "vader_pos", "vader_neg", "vader_neu",
         "positive_word_rate", "negative_word_rate", "high_arousal_rate", "low_arousal_rate",
         "lex_valence_mean", "lex_arousal_mean",
-    }
+    ]
     return {key: float("nan") for key in keys}
 
 

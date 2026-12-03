@@ -65,8 +65,19 @@ def build(domain: str, manifest: pd.DataFrame) -> pd.DataFrame:
     return frame[columns]
 
 
-def main(domains: list[str], force: bool) -> None:
+def _songs() -> pd.DataFrame:
+    """The 1323 songs of the manifest, then the songs restored for the ceiling of Section 13."""
     manifest = pd.read_csv(TABLES_OUT / "manifest.csv")
+    restored_path = TABLES_OUT / "restored_manifest.csv"
+    if restored_path.is_file():
+        manifest = pd.concat([manifest, pd.read_csv(restored_path)], ignore_index=True)
+    if manifest["song_id"].duplicated().any():
+        raise ValueError("a song id appears twice across manifest.csv and restored_manifest.csv")
+    return manifest
+
+
+def main(domains: list[str], force: bool) -> None:
+    manifest = _songs()
 
     cleaned_path = TABLES_OUT / "clean_metadata.csv"
     if not cleaned_path.is_file():

@@ -11,6 +11,8 @@ Outputs (in outputs/tables/):
 - duplicates_by_audio_song.csv rows sharing Audio_Song
 - media_coverage.csv           audio / lyrics / cover present per song
 - media_coverage_summary.csv   counts by split
+- restored_manifest.csv        songs of merge_original removed by the subsampling,
+                               used only for the ceiling condition of Section 13
 """
 
 from __future__ import annotations
@@ -24,14 +26,42 @@ from config import (
     COVERS_DIR,
     LYRICS_DIR,
     METADATA_CSV,
+    ORIGINAL_METADATA_CSV,
     QUADRANTS,
     TABLES_OUT,
     TEST_CSV,
 )
 
+MANIFEST_COLUMNS = {
+    "Audio_Song": "song_id",
+    "Lyric_Song": "lyric_id",
+    "Quadrant": "quadrant",
+}
+
 
 def _stems(folder: Path, suffix: str) -> set[str]:
     return {p.stem for p in folder.rglob(f"*{suffix}") if p.is_file()}
+
+
+def restored_songs(kept_ids: set[str], test_ids: set[str], audio: set[str], lyrics: set[str], covers: set[str]) -> pd.DataFrame:
+    """Songs of the published table that the subsampling removed (IMBALANCE.md).
+
+    They feed the ceiling of Section 13 only, and only the training part of each
+    fold. A song listed in the test partition is never restored: nothing is
+    restored into the test partition (brief, Section 13).
+    """
+    original = pd.read_csv(ORIGINAL_METADATA_CSV)
+    original = original.drop_duplicates(subset=["Audio_Song"], keep="first")
+    ids = original["Audio_Song"].astype(str)
+    restored = original.loc[~ids.isin(kept_ids) & ~ids.isin(test_ids)].copy()
+    restored["split"] = "restored"
+    restored["has_audio"] = restored["Audio_Song"].astype(str).isin(audio)
+    restored["has_lyrics"] = restored["Lyric_Song"].astype(str).isin(lyrics)
+    restored["has_cover"] = restored["Audio_Song"].astype(str).isin(covers)
+    restored["row_index"] = -1
+    columns = ["Audio_Song", "Lyric_Song", "Artist", "Title", "Quadrant", "split",
+               "has_audio", "has_lyrics", "has_cover", "row_index"]
+    return restored[columns].rename(columns=MANIFEST_COLUMNS)
 
 
 def main() -> None:
@@ -109,6 +139,12 @@ def main() -> None:
     print(pd.crosstab(manifest["quadrant"], manifest["split"]).to_string())
     print("\nmedia coverage by split:")
     print(coverage.to_string())
+    restored = restored_songs(set(songs["Audio_Song"].astype(str)), test_ids, audio, lyrics, covers)
+    restored.to_csv(TABLES_OUT / "restored_manifest.csv", index=False)
+    print("\nrestored for the ceiling (Section 13), training folds only:")
+    print(restored["quadrant"].value_counts().reindex(QUADRANTS, fill_value=0).to_string())
+    print(restored[["has_audio", "has_lyrics", "has_cover"]].sum().to_string())
+
     print(f"\nwrote {TABLES_OUT}")
 
 

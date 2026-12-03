@@ -1,5 +1,7 @@
 # Plano de entrega — ECAC / Music Emotion Recognition
 
+> **Substituído por [PLANO_FINAL.md](PLANO_FINAL.md)** (v2.0, 3 dez 2026, 18:00). Este documento fica apenas como histórico: o cronograma abaixo começava às 04:30 de 3/12 e já não corresponde ao estado do projeto.
+
 **Entrega:** sábado, 5 de dezembro de 2026, 23:59 (Inforestudante).
 **Grupo:** 3 pessoas.
 **Equipa:** A — Dados & Qualidade · B — Features & Representações · C — Avaliação, Modelo & App.
