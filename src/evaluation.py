@@ -181,6 +181,24 @@ def wilson_interval(successes: int, n: int, z: float = 1.96) -> tuple[float, flo
     return float(centre - half), float(centre + half)
 
 
+def build_artist_groups(artists, splits=None) -> np.ndarray:
+    """Canonical artist key: lower case, punctuation removed, whitespace collapsed.
+
+    Two spellings of the same artist must land in the same GroupKFold group
+    (Section 4.1.5). The canonical key is used for grouping only; `Artist` is
+    never a feature.
+    """
+    import re as _re
+
+    def canon(value) -> str:
+        text = str(value).lower()
+        text = _re.sub(r"[^a-z0-9 ]", "", text)
+        text = _re.sub(r"\s+", " ", text).strip()
+        return text or "__unknown__"
+
+    return np.array([canon(value) for value in artists], dtype=object)
+
+
 def assert_test_lock(manifest: pd.DataFrame, test_ids: Iterable[str]) -> None:
     """Fail loudly if a test song ever appears in the training rows."""
     test_ids = set(map(str, test_ids))

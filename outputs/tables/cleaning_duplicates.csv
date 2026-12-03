@@ -1,0 +1,2 @@
+rule,rows_removed,groups,note
+exact duplicate row,25,25,"A1: identical identifiers, all columns equal"

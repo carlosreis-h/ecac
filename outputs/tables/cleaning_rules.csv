@@ -1,0 +1,20 @@
+rule,column,values_caught,action,note
+sentinel: Duration <= 0,Duration,109,set to NaN,86 zeros + 24 negative
+sentinel: Duration == 9999,Duration,11,set to NaN,C3
+unit: 0 < Duration < 30 is minutes,Duration,25,multiply by 60,C2
+unit: Duration > 13590 is milliseconds,Duration,60,divide by 1000,C1
+range: Duration > published max,Duration,1,flag only,H3; published max 1359 s
+parse: Year -> year,Year,1032,derived column,"kept, parsed"
+parse: ActualYear -> actual_year,ActualYear,991,derived column,"kept, parsed"
+parse: LowestYear -> lowest_year,LowestYear,768,derived column,"kept, parsed"
+impossible: ActualYear in the future,ActualYear,15,set to NaN,C4
+impossible: ActualYear before 1947,ActualYear,12,set to NaN,H5 + sentinels
+impossible pair: ActualYear < LowestYear,"ActualYear,LowestYear",37,flag only; both values ordinary alone,C6 (40 injected) + natural cases
+impossible: Relevance > published max,Relevance,1,set to NaN,H4; max 1.5019
+inconsistent: tag/weight list length,MoodsAllWeights,11,flag only,C7
+inconsistent: tag/weight list length,GenreWeights,12,flag only,C7
+inconsistent: tag/weight list length,ThemeWeights,11,flag only,C7
+inconsistent: tag/weight list length,StyleWeights,11,flag only,C7
+sentinel: AllMusic Id == not_found,AllMusic Id,4,set to NaN,natural
+derive: num_Genres from Genres,num_Genres,1313,replace with rebuilt,99.3% missing as read
+derive: num_MoodsAll from MoodsAll,num_MoodsAll,1313,replace with rebuilt,99.3% missing; still leaks
