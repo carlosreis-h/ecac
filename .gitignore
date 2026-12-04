@@ -1,7 +1,9 @@
 # data and generated artefacts
 dataset/
 features/
-data/
+data/*
+!data/README.md
+!data/warriner.csv
 dados/
 material/
 material_textos/
@@ -15,10 +17,11 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# app cache / fitted model (the final model.joblib is committed separately when ready)
+# app cache (the fitted model.joblib is delivered)
 base_app/cache/
-base_app/model.joblib
 
 # os
 .DS_Store
 Thumbs.db
+outputs/executed/
+outputs/tables/experiments_log.lock

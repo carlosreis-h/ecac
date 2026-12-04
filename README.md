@@ -1,90 +1,85 @@
-# ECAC — Music Emotion Recognition (MERGE)
+# Music emotion recognition on MERGE — Feature Engineering for Machine Learning
 
-Projeto de **Feature Engineering for Machine Learning**.
-Entrega: **sábado, 5 de dezembro de 2026, 23:59**, no Inforestudante.
+Predicting the emotion quadrant of a song (Russell's valence–arousal plane) from its
+audio, lyrics, album cover and metadata, with k nearest neighbours as the fixed
+classifier.
 
-O classificador do estudo é **kNN**. O trabalho é preparar os dados, construir e comparar
-representações, selecionar/transformar features, avaliar com um protocolo honesto e integrar
-a pipeline final na aplicação.
+The report is the four notebooks, delivered with their outputs. Each answer is under
+the number of its question, below the code that produces its evidence.
 
-## Estrutura
+| notebook | sections of the brief |
+|---|---|
+| `notebooks/01_data.ipynb` | 1 The dataset · 2 Data understanding · 3 Exploratory analysis · 4 Cleaning · 5 Class distribution · 6 Evaluation of the cleaning |
+| `notebooks/02_protocol.ipynb` | 7 The classifier · 8 Validation protocol (Experiment 1) · 9 Effect of the preprocessing (Experiment 2) |
+| `notebooks/03_representations.ipynb` | 10 Representations · 11 Selection and transformation · 12 Representation against treatment (Experiments 3 and 4) — **the grid of 12** |
+| `notebooks/04_final.ipynb` | 13 Class balancing (Experiment 5) · 14 Final model and test — **the table of 14.1** · 15 Interpretation · 16 Deployment |
+
+## Reproducing everything
+
+Python 3.12 (the results were produced with 3.12.7 on Windows 11, CPU only).
+
+```powershell
+py -3.12 -m venv .venv
+.venv\Scripts\python -m pip install --upgrade pip
+.venv\Scripts\python -m pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python run_all.py
+```
+
+The dataset is not part of the delivery. Place it beside `base_app`, so that both
+share this folder as their parent:
 
 ```text
 projeto/
-  dataset/                 # extrair o dataset.zip aqui
-    build/MERGE_ECAC/
-      merge_ecac/          # metadata.csv, test_songs.csv, av_values.csv
-      merge_original/      # tabela publicada (para o ceiling da secção 13)
-      truth/               # instrumento da secção 6, nunca guia da limpeza
-      DATA_DICTIONARY.md
-      IMBALANCE.md
-    dataset/
-      audio/Q1..Q4/*.mp3
-      lyrics/Q1..Q4/*.txt
-      album_covers/Q1..Q4/*.jpg
-  base_app/                # app Streamlit fornecida + ecac_extractors
-  ecac_extractors/         # (copiado para base_app/ecac_extractors)
-  features/                # embeddings extraídos (audio_panns.csv, lyrics_sbert.csv, covers_resnet50.csv)
-  src/                     # código reutilizável
-  notebooks/               # 01_dados, 02_avaliacao, 03_features, 04_final, relatorio
-  outputs/figures|tables|models
-  docs/                    # plano, leakage, decision log
-  requirements.txt
+  dataset/build/MERGE_ECAC/{merge_ecac, merge_original, truth}/   (the tables)
+  dataset/dataset/{audio, lyrics, album_covers}/Q1..Q4/           (the media)
+  base_app/   src/   notebooks/   features/   outputs/   data/   docs/
 ```
 
-O `base_app` e o `dataset` têm de partilhar o mesmo pai: `projeto/base_app` e
-`projeto/dataset`. O `base_app` procura `dataset/build/MERGE_ECAC/merge_ecac/metadata.csv`
-e `dataset/dataset/audio|lyrics|album_covers`.
+`run_all.py` builds the manifest and the cleaned table, computes the feature matrices,
+runs the frozen pre-trained models, then generates and executes the four notebooks in
+order. On a laptop CPU the engineered audio features take about an hour and the
+pre-trained models about 55 minutes; both steps are skipped when `features/` already
+holds their output. The pre-trained weights (about 520 MB) are downloaded on first use
+to `~/.cache/ecac_extractors`. Every random step uses the seed in `src/config.py`.
 
-## Ambiente (Python 3.12)
+The test partition (`test_songs.csv`, 409 songs) is fitted on by nothing. It is scored
+once, by `src/score_test.py`, which writes `outputs/TEST_SCORED.lock` with the time and a
+hash of `outputs/final_config.json`. A second run reads the stored predictions and does
+not score again, and it refuses to run if the configuration changed.
 
-O `.venv` da raiz está em Python 3.14 e não é o ambiente do projeto. Usa Python 3.12:
+## The application (Section 16)
 
 ```powershell
-py -3.12 -m venv projeto\.venv
-projeto\.venv\Scripts\python -m pip install --upgrade pip
-projeto\.venv\Scripts\python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-projeto\.venv\Scripts\python -m pip install -r projeto\requirements.txt
+cd base_app
+..\.venv\Scripts\python student_pipeline.py     # fits the final pipeline, writes model.joblib
+..\.venv\Scripts\python -m streamlit run app.py
 ```
 
-Verifica os extractores (descarrega ~520 MB de pesos para `~/.cache/ecac_extractors`):
+`student_pipeline.py` computes the features with the project's code in `src/`, the
+same functions that built the matrices of the notebooks, and loads the fitted pipeline
+from `model.joblib`. It fits nothing when it predicts. With `features/` present, the
+fit takes a few seconds; without it, the features are computed from the media.
 
-```powershell
-cd projeto\base_app
-..\.venv\Scripts\python -m ecac_extractors check
-```
+The page shows the predicted quadrant and the kNN's probabilities. The final kNN votes
+with one neighbour, so those probabilities are 0 or 1. The confidence it reports is the
+share of the 15 nearest training songs that carry the predicted quadrant, with the count
+of each quadrant among them (16.1).
 
-Extrai os embeddings de todas as músicas (pode demorar dezenas de minutos; é retomável):
+## Where things are
 
-```powershell
-cd projeto
-.venv\Scripts\python -m ecac_extractors extract --media dataset\dataset --out features
-```
-
-## Dados: regras que não se quebram
-
-- **Teste:** `test_songs.csv` tem 409 músicas; ficam fora de **todo** o ajuste.
-  Nenhum imputer, scaler, encoder, vocabulário, PCA, LDA, seleção, SMOTE ou
-  hiperparâmetro é ajustado nelas. O teste é pontuado **uma vez**, na secção 14.2.
-- **`truth/`:** só se usa na secção 6, para avaliar os detetores. Não guia a limpeza.
-- **`av_values.csv`:** `Arousal` e `Valence` são o alvo contínuo; nunca são features.
-- **`Moods` / `MoodsAll` / pesos:** as labels MERGE foram derivadas de tags de emoção
-  da AllMusic; são leakage direto. Não entram no modelo.
-- **`Artist`:** não é feature; é a chave de grupo para a validação artist-disjoint.
-- **Pasta Q1–Q4:** é a label; nunca é feature.
-- **Música nova (app):** só existem Artist, Title, Duration, Year + áudio/letra/capa.
-  O modelo final não pode depender de campos de catálogo (Relevance, Moods, Genres,
-  Styles, Themes, Appearances, AllMusic Id, Sample).
-
-## Ordem de execução
-
-1. `src/make_manifest.py` — manifesto treino/teste e duplicados exatos.
-2. `notebooks/01_dados.ipynb` — secções 1–6.
-3. `notebooks/02_avaliacao.ipynb` — secções 7–9.
-4. `notebooks/03_features.ipynb` — secções 10–12.
-5. `notebooks/04_final.ipynb` — secções 13–15.
-6. `base_app/student_pipeline.py` + `streamlit run app.py` — secção 16.
-7. `notebooks/relatorio.ipynb` — relatório final (notebook como relatório).
-
-O relatório final tem de conter a **grelha da secção 12** e a **tabela 14.1**.
-Todos os números e figuras têm de ser produzidos pelo código entregue.
+| path | what |
+|---|---|
+| `src/cleaning.py` | the detectors of Section 4 (rules and outlier scores) and the cleaned table |
+| `src/features_*.py`, `src/build_matrix.py` | the engineered features of 10.1, one stateless function per domain |
+| `base_app/ecac_extractors/` | the frozen pre-trained models of 10.2 (PANNs CNN14, all-MiniLM-L6-v2, ResNet-50) |
+| `src/evaluation.py`, `src/experiments.py` | nested cross-validation, the project grid, the log of every condition, the corrected t-test |
+| `src/blocks.py` | per-block imputation, standardisation and equal-variance weighting (12.4) |
+| `src/run_grid.py`, `src/run_balancing.py` | Experiments 3, 4 and 5 |
+| `src/final_model.py`, `src/score_test.py`, `src/song_features.py` | the final pipeline, the single scoring of the test partition, the features of one song for the app |
+| `outputs/tables/experiments_log.csv` | every condition: score per fold, hyperparameters chosen per fold, time |
+| `outputs/tables/`, `outputs/figures/` | every table and figure of the notebooks |
+| `features/` | the feature matrices of the 1323 songs (engineered and learned), as computed by `run_all.py` steps 3 and 4 |
+| `outputs/final_config.json`, `outputs/TEST_SCORED.lock`, `outputs/models/` | the final configuration, the record of the single test scoring, the fitted final pipeline |
+| `data/warriner.csv` | valence and arousal norms of 13,905 English words (Warriner et al., 2013), used by the lyric features |
+| `docs/LEAKAGE_SUSPECTS.md`, `docs/DECISION_LOG.md` | the leakage list written before any analysis (2.3), and every decision with its evidence |
