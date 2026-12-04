@@ -248,6 +248,25 @@ table.append({"step": "Relevance kept -> removed", "macro F1 before": c["score_B
               "difference": c["difference"], "95% interval (corrected)": f"[{c['low']:+.3f}, {c['high']:+.3f}]", "p": c["p"]})
 print(pd.DataFrame(table).to_string(index=False, float_format=lambda v: f"{v:.3f}"))
 """))
+    add(md("""
+The metadata pipeline has two or three columns, so scaling has little to rearrange.
+The same step on the engineered representation of Section 10 (90 columns in units from
+hertz to proportions) shows what scaling does to a kNN when the columns disagree in
+scale: median imputation alone, against imputation and standardisation.
+"""))
+    add(code(r"""
+unscaled = experiments.run_condition("E2 preprocessing (engineered)", "imputed, not scaled", knn_pipeline(
+    ("imputer", SimpleImputer(strategy="median"))), X_eng, y, groups=g, scheme="artist")
+scaled = experiments.run_condition("E2 preprocessing (engineered)", "imputed and standardised", knn_pipeline(
+    ("blocks", BlockScaler(blocks=None))), X_eng, y, groups=g, scheme="artist")
+show([unscaled, scaled])
+c = experiments.compare(experiments.read_log(), "E2 preprocessing (engineered)", "imputed and standardised",
+                        "E2 preprocessing (engineered)", "imputed, not scaled")
+print(f"difference {c['difference']:+.3f}, 95% interval (corrected) [{c['low']:+.3f}, {c['high']:+.3f}], p = {c['p']:.4f}")
+spread = pd.Series(np.nanstd(X_eng, axis=0), index=engineered.columns).sort_values(ascending=False)
+print("largest standard deviations, unscaled:", {k.split('__')[1]: round(v, 1) for k, v in spread.head(4).items()})
+print(f"share of the total variance held by the 3 widest columns: {(spread.head(3) ** 2).sum() / (spread ** 2).sum():.1%}")
+"""))
     add(answer("9.1-9.2"))
 
     add(md("### 9.3 Does the order of the steps matter?"))
@@ -328,7 +347,8 @@ Read from the log; Sections 12 and 13 add to it.
 """))
     add(code(r"""
 log = experiments.read_log()
-print(log[["experiment", "condition", "scheme", "f1_macro_mean", "k_per_fold", "metric_mode", "weights_mode"]]
+part2 = log[log["experiment"].str.match(r"E[012] ")]             # this notebook's experiments; 12 to 14 add theirs
+print(part2[["experiment", "condition", "scheme", "f1_macro_mean", "k_per_fold", "metric_mode", "weights_mode"]]
       .to_string(index=False, float_format=lambda v: f"{v:.3f}"))
 
 curve = experiments.score_by_k(knn_pipeline(("imputer", SimpleImputer(strategy="median"))), X7.to_numpy(), y7, g7,

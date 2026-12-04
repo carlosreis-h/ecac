@@ -71,7 +71,9 @@ def save(fig, name):
     # display() works whatever backend an imported module selected; plt.show() does not.
     from IPython.display import display
 
-    fig.tight_layout()
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")              # colour bars and suptitles make tight_layout complain
+        fig.tight_layout()
     fig.savefig(FIGURES / name)
     display(fig)
     plt.close(fig)
@@ -917,7 +919,7 @@ axes[1].bar([str(r) for r in sorted(audio_info["sample_rate"].unique())],
 axes[2].hist(lyric_words.dropna(), bins=40, color="#555"); axes[2].set_xlabel("words per lyric")
 save(fig, "s4_media_stats.png")
 """))
-    add(answer("4.5"))
+    add(answer("4.5.1"))
 
     # ------------------------------------------------------------------ 4.6
     add(md("### 4.6 The cleaned dataset"))

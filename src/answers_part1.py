@@ -429,7 +429,7 @@ says it is impossible (4.3).
 | an outlier that is not an error | Michael Bloomfield, "It's My Own Fault": 656 s, modified z 8.7, a long blues-rock track, kept |
 """
 
-ANSWERS["4.5"] = """
+ANSWERS["4.5.1"] = """
 **Covers.** 1214 of the 1323 songs have one; 109 do not, 20 of them in the test
 partition. Sizes run from 118 to 1200 pixels (median 600 × 600). 282 covers are not
 square and 15 have a short side below 300 px (scatter above). All are RGB. 84 groups of
