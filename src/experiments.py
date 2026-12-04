@@ -43,11 +43,16 @@ def _mode(values: list) -> object:
 
 
 def run_condition(experiment: str, condition: str, pipeline, X, y, groups=None, scheme: str = "artist",
-                  param_grid: dict | None = None, notes: str = "", log: bool = True) -> dict:
+                  param_grid: dict | None = None, notes: str = "", log: bool = True, n_jobs: int = -1) -> dict:
     """Nested CV of one condition; returns a summary and appends it to the log."""
     started = time.time()
-    folds, summary, oof = nested_cv(pipeline, X, y, groups=groups, scheme=scheme,
-                                    param_grid=param_grid or knn_param_grid())
+    # A pipeline with a transformer cache runs its grid search in one process: parallel workers
+    # writing the same cache entry fail on Windows, and the cache already removes the repeated fits.
+    if getattr(pipeline, "memory", None) is not None:
+        n_jobs = 1
+    # Stratified folds ignore groups; passing them would only raise a warning.
+    folds, _, oof = nested_cv(pipeline, X, y, groups=groups if scheme == "artist" else None, scheme=scheme,
+                                    param_grid=param_grid or knn_param_grid(), n_jobs=n_jobs)
     seconds = time.time() - started
     params = folds["best_params"].tolist()
     k_values = [p.get("kneighborsclassifier__n_neighbors") for p in params]
@@ -66,15 +71,72 @@ def run_condition(experiment: str, condition: str, pipeline, X, y, groups=None, 
         "timestamp": pd.Timestamp.now().isoformat(timespec="seconds"),
     }
     if log:
-        frame = pd.DataFrame([record])
-        if LOG.is_file():
-            previous = pd.read_csv(LOG)
-            previous = previous[~((previous["experiment"] == experiment) & (previous["condition"] == condition)
-                                  & (previous["scheme"] == scheme))]
-            frame = pd.concat([previous, frame], ignore_index=True)
-        frame.to_csv(LOG, index=False)
+        _append(record)
     record["oof"] = oof
     record["folds"] = folds
+    return record
+
+
+class _LogLock:
+    """An exclusive lock file, so two processes never rewrite the log at the same time."""
+
+    path = LOG.with_suffix(".lock")
+
+    def __enter__(self):
+        import os
+
+        for _ in range(600):                        # up to two minutes
+            try:
+                self.handle = os.open(self.path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                return self
+            except (FileExistsError, PermissionError):  # Windows: a lock being deleted refuses access
+                try:
+                    if time.time() - self.path.stat().st_mtime > 300:   # left behind by a killed process
+                        self.path.unlink(missing_ok=True)
+                except FileNotFoundError:           # released between the two calls: try again at once
+                    continue
+                time.sleep(0.2)
+        raise TimeoutError(f"could not lock {LOG}")
+
+    def __exit__(self, *_):
+        import os
+
+        os.close(self.handle)
+        self.path.unlink(missing_ok=True)
+
+
+def _append(record: dict) -> None:
+    """Add one condition to the log, replacing an earlier run of the same condition."""
+    frame = pd.DataFrame([{k: v for k, v in record.items() if k not in ("oof", "folds")}])
+    with _LogLock():
+        if LOG.is_file():
+            previous = pd.read_csv(LOG)
+            previous = previous[~((previous["experiment"] == record["experiment"])
+                                  & (previous["condition"] == record["condition"])
+                                  & (previous["scheme"] == record["scheme"]))]
+            frame = pd.concat([previous, frame], ignore_index=True)
+        frame.to_csv(LOG, index=False)
+
+
+def log_external(experiment: str, condition: str, folds: pd.DataFrame, n_songs: int, n_features: int,
+                 seconds: float, notes: str = "") -> dict:
+    """Log a condition scored outside run_condition (the ceiling of Section 13), in the same format.
+
+    `folds` has one row per outer fold with f1_macro, accuracy, k, metric and weights.
+    """
+    record = {
+        "experiment": experiment, "condition": condition, "scheme": "artist", "n_songs": n_songs,
+        "n_features": n_features,
+        "f1_macro_mean": float(folds["f1_macro"].mean()), "f1_macro_sd": float(folds["f1_macro"].std(ddof=1)),
+        "accuracy_mean": float(folds["accuracy"].mean()), "accuracy_sd": float(folds["accuracy"].std(ddof=1)),
+        "k_per_fold": json.dumps([int(k) for k in folds["k"]]), "metric_mode": _mode(list(folds["metric"])),
+        "weights_mode": _mode(list(folds["weights"])), "k_mode": _mode([int(k) for k in folds["k"]]),
+        "fold_f1": json.dumps([round(v, 6) for v in folds["f1_macro"]]),
+        "fold_accuracy": json.dumps([round(v, 6) for v in folds["accuracy"]]),
+        "seconds": round(seconds, 1), "notes": notes, "commit": _commit(),
+        "timestamp": pd.Timestamp.now().isoformat(timespec="seconds"),
+    }
+    _append(record)
     return record
 
 
