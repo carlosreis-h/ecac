@@ -2,7 +2,10 @@
 
 This page collects one song and predicts its quadrant: `Q1`, `Q2`, `Q3` or `Q4`.
 
-You need to extend the app by editing the functions marked `STUDENT:` in `student_pipeline.py`, and you need to replace the prototype with a model you build. The page, `app.py` and `contract.py` can also be extended to improve the app.
+The pipeline is delivered. `student_pipeline.py` implements the models of Sections 10
+and 14 of the report, and `model.joblib` holds the fitted pipeline, so the page runs as
+it is. The sections below describe the layout, how to run it, and what the delivered
+implementation does.
 
 The app reads only the `dataset` folder you already have, and only when `base_app` sits next to it. It does not use any other directory. Training and the song list both come from that `dataset` folder.
 
@@ -78,19 +81,30 @@ The observation menu is the song list in `metadata.csv`. Choosing one fills the 
 
 **Type the fields** sends only the boxes on the page. A column that is not a box is then absent, even if your model uses it. Add every column you consider relevant to `METADATA_FIELDS` in `contract.py`, using the column name from `metadata.csv`. The page draws one box per name. 
 
-## What you change
+## What the delivered pipeline does
 
-Open `student_pipeline.py` and search for `STUDENT:`.
-
-| Function | What to do |
+| Function | What it returns |
 |---|---|
-| `audio_features` | Fill this in. Return `{}` to leave audio unused. |
-| `lyric_features` | Fill this in. Return `{}` to leave lyrics unused. |
-| `cover_features` | Fill this in. Return `{}` to leave the cover unused. |
-| `metadata_features` | Extend this. The prototype uses Duration and Year only. The other columns of `metadata.csv` are in the `metadata` dict, except `Quadrant`. Turn a column into a number, or leave it as text for an encoder in the pipeline. |
-| `make_pipeline` | Replace this with your own model. The function in the file is only a prototype: median imputation, then 5 nearest neighbours. Your model must be a scikit-learn pipeline with `predict` and `predict_proba`. A fitted encoder belongs in this pipeline, so its vocabulary is stored in `model.joblib`. |
+| `audio_features` | The 39 engineered audio descriptors of 10.1 (librosa) and the 2048 PANNs CNN14 embedding of 10.2. |
+| `lyric_features` | The 24 engineered lyric features of 10.1, including the Warriner lexical values, and the 384 MiniLM sentence embedding. |
+| `cover_features` | The 21 engineered cover descriptors of 10.1 and the 2048 ResNet-50 embedding. |
+| `metadata_features` | Duration and release year after the rules of Section 4, their missing indicators, and three title statistics. No catalogue field (16.4). |
+| `make_pipeline` | The final pipeline of Section 14: per-block imputation, standardisation and 1/√p weighting, regularised LDA to three dimensions, then kNN. |
 
-The bodies of `feature_row`, `train` and `predict` may change if the model needs it. Their arguments stay as they are: the page calls `predict(metadata, audio_path, lyrics_path, cover_path)`, and `python student_pipeline.py` calls `train` with no arguments. `feature_row` calls your functions in a fixed order and joins the dictionaries.
+`feature_row` calls those functions in a fixed order and joins the dictionaries. `train`
+fits on the 910 fitting songs, never on the 409 test songs. `predict` loads
+`model.joblib` and fits nothing. The signature the page uses is unchanged:
+`predict(metadata, audio_path, lyrics_path, cover_path)`, and `python
+student_pipeline.py` calls `train` with no arguments.
+
+The features come from the project's own code in `../src`: `cleaning.py`,
+`features_*.py`, `lda.py`, `blocks.py` and `song_features.py`. They are the same
+functions that built the matrices of the notebooks, so there is one implementation of
+every feature and no training/serving skew (16.3).
+
+Only the blocks the stored model uses are computed at prediction time, and each
+embedding is cached by file content under `cache/`, so a song scored twice costs the
+second time only a lookup.
 
 Each function returns a dictionary with the same keys for every song. Use each feature name in only one function.
 
@@ -163,4 +177,12 @@ def predict(metadata, audio_path=None, lyrics_path=None, cover_path=None) -> dic
 
 The dictionary must contain `quadrant` and `probabilities`. The quadrant is one of `Q1`, `Q2`, `Q3` or `Q4`. `probabilities` has one number for each of those four quadrants. The page rounds each number to two decimals. Any other key is displayed as returned.
 
-`model.joblib` is the prototype, fitted on duration and year so the page runs before your model exists. It is not the model you submit. Replace `make_pipeline`, extend the feature functions, then run `python student_pipeline.py` so the page loads your model. Audio, lyrics and cover add no columns until those feature functions return some.
+`model.joblib` is the fitted final pipeline of Section 14: the learned representation
+(PANNs CNN14, MiniLM and ResNet-50) reduced by regularised LDA to three dimensions, then
+kNN with k = 1, Manhattan distance and uniform weights, chosen by artist-disjoint
+cross-validation on the 910 fitting songs. It was written by `python student_pipeline.py`
+with scikit-learn 1.9.1; loading it with a different version can change a prediction.
+
+The page reports the kNN probabilities (0 or 1 with a single neighbour) and, as the
+confidence, the share of the 15 nearest training songs that carry the predicted quadrant,
+with the count of each quadrant among them (16.1).

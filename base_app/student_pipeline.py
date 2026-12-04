@@ -1,55 +1,56 @@
-"""Skeleton the page calls, and the file for students to extend.
+"""The pipeline the page calls: the final pipeline of Section 14, inside the base app.
 
-Search this file for ``STUDENT:``. Those are the main functions to extend or fill in.
-The bodies of ``feature_row``, ``train`` and ``predict`` may change if the model
-needs it. Their arguments stay as they are: the page calls ``predict`` with
-this signature, and ``python student_pipeline.py`` calls ``train`` with none. 
+The page calls
 
-predict(metadata, audio_path=None, lyrics_path=None, cover_path=None) -> dict
+    predict(metadata, audio_path=None, lyrics_path=None, cover_path=None) -> dict
 
-metadata
-    One row of metadata.csv, as raw strings. A blank cell is absent.
-    Quadrant is the label and is not included.
-    The baseline is a prototype and uses only Duration and Year.
-    Artist, Title and the other columns are in the dict and ignored.
-    Extend ``metadata_features`` and turn the columns you consider
-    relevant into numbers.
+with one row of metadata.csv as raw strings (a blank cell is absent, the
+quadrant is never sent) and the paths of the three files, any of which may be
+None. ``python student_pipeline.py`` calls ``train()`` with no argument.
 
-audio_path, lyrics_path, cover_path
-    Paths supplied by the page, or by ``train`` from the dataset, or None
-    when that file is missing. A feature function must return the same keys
-    for every song. A missing number is ``float("nan")``. A missing text
-    value, for an encoder inside the pipeline, is ``""``.
+What changed from the prototype (brief, 16.2):
 
-The return value has ``quadrant`` and ``probabilities`` for Q1, Q2, Q3 and
-Q4. The page rounds each probability to two decimals.
-
-``train`` fits the pipeline and writes ``model.joblib``. ``predict`` loads
-that file and does not fit. Run ``python student_pipeline.py`` again after
-changing a feature function or the model, so the stored columns match.
-
-Training reads only the tables and media folders under ``app_project/dataset``.
-It does not read ``truth/``, ``merge_original/`` or ``av_values.csv``.
+- The features are computed by the project's own code in ``../src``: the cleaning
+  rules of Section 4.3 (``cleaning.py``), the engineered features of 10.1
+  (``features_*.py``) and the frozen models of 10.2 (``ecac_extractors``), joined
+  in ``song_features.song_row``. The matrices used in the notebooks were built by
+  the same functions, so there is one implementation of every feature.
+- ``make_pipeline`` returns the final pipeline of ``final_model.py``: per-block
+  imputation, standardisation and weighting, the chosen reduction, then kNN with
+  the hyperparameters chosen by artist-disjoint cross-validation.
+- ``train`` fits on the 910 fitting songs of the notebooks (test partition held
+  out, duplicates of Section 4.1 removed). It reads the precomputed feature
+  matrices of ``../features`` when they are there, and otherwise computes the
+  features from the media, which gives the same numbers and takes about an hour.
+- ``predict`` loads ``model.joblib`` and fits nothing. A missing field or file
+  becomes NaN, and the training medians stored in the pipeline fill it.
+- The confidence: the final kNN votes with one neighbour, so its probabilities are
+  0 or 1 for every song. ``predict`` returns them, as the page expects, and gives as
+  the confidence the share of the 15 nearest training songs that carry the
+  predicted quadrant (``final_model.confidence``), with the count of each quadrant
+  among them.
 """
 
 from __future__ import annotations
 
 import hashlib
-import re
+import os
+import sys
 from pathlib import Path
+
+# The frozen models print download and loading bars; neither the page nor the notebook needs them.
+os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
+os.environ.setdefault("TRANSFORMERS_VERBOSITY", "error")
 
 import joblib
 import numpy as np
 import pandas as pd
-from sklearn.impute import SimpleImputer
-from sklearn.neighbors import KNeighborsClassifier
-from sklearn.pipeline import Pipeline
 
 QUADRANTS = ("Q1", "Q2", "Q3", "Q4")
-K = 5
 
 _HERE = Path(__file__).resolve().parent
-_DATASET = _HERE.parent / "dataset"
+_PROJECT = _HERE.parent
+_DATASET = _PROJECT / "dataset"
 _TABLES = _DATASET / "build" / "MERGE_ECAC" / "merge_ecac"
 _MEDIA = _DATASET / "dataset"
 METADATA_CSV = _TABLES / "metadata.csv"
@@ -60,10 +61,18 @@ COVERS_DIR = _MEDIA / "album_covers"
 MODEL_PATH = _HERE / "model.joblib"
 _CACHE_DIR = _HERE / "cache"
 
-_YEAR = re.compile(r"\d{4}")
+# The project's code, shared with the notebooks (one implementation of every feature).
+for _folder in (_PROJECT / "src", _HERE):
+    if str(_folder) not in sys.path:
+        sys.path.insert(0, str(_folder))
+
+import song_features  # noqa: E402
+
 _EXPECTED_TREE = """\
-app_project/
+projeto/
   base_app/
+  src/
+  features/          (optional: precomputed matrices, used by train() when present)
   dataset/
     build/MERGE_ECAC/merge_ecac/metadata.csv
     build/MERGE_ECAC/merge_ecac/test_songs.csv
@@ -71,6 +80,8 @@ app_project/
     dataset/lyrics/
     dataset/album_covers/
 """
+
+_MODEL_CACHE: dict = {}
 
 
 def _require_dataset(metadata_csv: Path, test_csv: Path) -> None:
@@ -100,33 +111,8 @@ def _find_media(folder: Path, song_id, suffix: str) -> Path | None:
     return None
 
 
-# === STUDENT: extend this function. The body below is a working prototype:
-# it uses Duration and Year only. metadata also holds the other columns of
-# metadata.csv, except Quadrant. Keep the columns you consider relevant.
-# A number you cannot compute is float("nan"). A text column for an encoder
-# in the pipeline is "" when the cell is blank, never NaN.
-# Return the same keys for every song.
-def metadata_features(metadata: dict | None) -> dict:
-    """Prototype: duration and year, plus an indicator when each one is missing."""
-    metadata = metadata or {}
-    
-    duration = _duration(metadata.get("Duration"))
-    year = _year(metadata.get("Year"))
-    return {
-        "duration_sec": duration,
-        "year": year,
-        "duration_missing": float(np.isnan(duration)),
-        "year_missing": float(np.isnan(year)),
-    }
-
-
 def cached_vector(path, compute, cache_name: str) -> np.ndarray:
-    """Vector for this file. Computed once per ``cache_name`` and file contents.
-
-    ``compute(path)`` returns a one-dimensional array. ``cache_name`` is the
-    model name and version: change it when the model changes, or an old vector
-    is reused. The same bytes, from the dataset or from an upload, share one entry.
-    """
+    """Vector for this file, computed once per model name and file contents."""
     path = Path(path)
     digest = hashlib.sha256()
     digest.update(cache_name.encode("utf-8"))
@@ -134,7 +120,7 @@ def cached_vector(path, compute, cache_name: str) -> np.ndarray:
     with path.open("rb") as handle:
         for chunk in iter(lambda: handle.read(1 << 20), b""):
             digest.update(chunk)
-    folder = _CACHE_DIR / _cache_folder(cache_name)
+    folder = _CACHE_DIR / "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in cache_name)
     folder.mkdir(parents=True, exist_ok=True)
     stored = folder / f"{digest.hexdigest()}.npy"
     if stored.is_file():
@@ -144,221 +130,160 @@ def cached_vector(path, compute, cache_name: str) -> np.ndarray:
     return vector
 
 
-def _cache_folder(cache_name: str) -> str:
-    cleaned = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in cache_name.strip())
-    return cleaned or "embedding"
+def _cached_embedders() -> None:
+    """Route the frozen models of song_features through the file cache above."""
+    if getattr(song_features, "_cached", False):
+        return
+    original = song_features._embedder
+    names = {"audio": "panns_cnn14_mAP0.431", "lyrics": "all-MiniLM-L6-v2_1110a24", "covers": "resnet50_IMAGENET1K_V2"}
+
+    def embedder(domain):
+        model = original(domain)
+        return lambda path: cached_vector(path, model, names[domain])
+
+    song_features._embedder = embedder
+    song_features._cached = True
 
 
-# === STUDENT: fill in this function to extract features from the audio file.
-# Return {} to leave audio unused.
+def _model_blocks() -> set[str] | None:
+    """The feature blocks the stored model uses, so predict computes only those."""
+    if not MODEL_PATH.is_file():
+        return None
+    bundle = _load(MODEL_PATH)
+    return {column.split("__")[0] for column in bundle["columns"]}
+
+
+# The four functions of the template. Their keys are the column names of the
+# notebooks' matrices; each returns the same keys for every song.
+def metadata_features(metadata: dict | None) -> dict:
+    """Duration, release year (with missing indicators) and title statistics, after the rules of 4.3."""
+    return song_features.song_row(metadata, blocks={"e_metadata"})
+
+
 def audio_features(audio_path=None) -> dict:
-    """No audio columns yet. Return {} to leave audio unused.
-
-    Return the same keys for every song. Use ``float("nan")`` when ``audio_path``
-    is None or the file cannot be read.
-    """
-    del audio_path
-    return {}
+    """Engineered audio descriptors (librosa) and the PANNs CNN14 embedding."""
+    _cached_embedders()
+    return song_features.song_row(None, audio_path=audio_path, blocks={"e_audio", "l_audio"})
 
 
-# === STUDENT: fill in this function to extract features from the lyrics file.
-# Return {} to leave lyrics unused.
-def lyric_features(lyrics_path=None) -> dict:
-    """No lyric columns yet. Return {} to leave lyrics unused.
-
-    Return the same keys for every song. Use ``float("nan")`` for a missing
-    number. Use ``""`` for missing text that an encoder in the pipeline will read.
-    """
-    del lyrics_path
-    return {}
+def lyric_features(lyrics_path=None, title: str | None = None) -> dict:
+    """Engineered lyric features (the title is needed for one of them) and the MiniLM embedding."""
+    _cached_embedders()
+    return song_features.song_row({"Title": title or ""}, lyrics_path=lyrics_path, blocks={"e_lyrics", "l_lyrics"})
 
 
-# === STUDENT: fill in this function to extract features from the cover image.
-# Return {} to leave the cover unused.
 def cover_features(cover_path=None) -> dict:
-    """No cover columns yet. Return {} to leave the cover unused.
-
-    Return the same keys for every song. Use ``float("nan")`` when ``cover_path``
-    is None or the file cannot be read.
-    """
-    del cover_path
-    return {}
+    """Engineered cover descriptors and the ResNet-50 embedding."""
+    _cached_embedders()
+    return song_features.song_row(None, cover_path=cover_path, blocks={"e_covers", "l_covers"})
 
 
 def feature_row(metadata, audio_path=None, lyrics_path=None, cover_path=None) -> dict:
-    """One song, in the order the feature functions are written.
-
-    The body may change. The arguments stay as they are.
-    A feature name may appear in only one function.
-    """
-    parts = [
-        metadata_features(metadata),
-        audio_features(audio_path),
-        lyric_features(lyrics_path),
-        cover_features(cover_path),
-    ]
-    row = {}
-    for part in parts:
-        if not isinstance(part, dict):
-            raise TypeError("Each feature function must return a dict of named values.")
-        overlap = set(row) & set(part)
-        if overlap:
-            names = ", ".join(sorted(overlap))
-            raise ValueError(f"Feature name used twice: {names}. Use each name in one function.")
-        row.update(part)
-    return row
+    """One song: the blocks the stored model uses, or every block before a model exists."""
+    _cached_embedders()
+    return song_features.song_row(metadata, audio_path=audio_path, lyrics_path=lyrics_path,
+                                  cover_path=cover_path, blocks=_model_blocks())
 
 
-# === STUDENT: replace this prototype with your own model pipeline.
-# Keep a scikit-learn estimator with predict and predict_proba.
-def make_pipeline() -> Pipeline:
-    """Median imputation, then k nearest neighbours. Both are fit in ``train``."""
-    return Pipeline(
-        [
-            ("imputer", SimpleImputer(strategy="median")),
-            ("knn", KNeighborsClassifier(n_neighbors=K)),
-        ]
-    )
+def make_pipeline():
+    """The final pipeline of Section 14: see src/final_model.py and outputs/final_config.json."""
+    import final_model
+
+    config = final_model.load_config()
+    columns = list(final_model.columns_for(config, ["__none__"]).columns)
+    return final_model.build_pipeline(config, columns)
 
 
 def train(metadata_csv=None, test_csv=None, model_path=None) -> Path:
-    """Fit on songs outside the test partition and store the pipeline.
+    """Fit on the 910 fitting songs and store the pipeline in model.joblib."""
+    import data
+    import final_model
 
-    The body may change. The arguments stay as they are.
-    Media paths come from the dataset folders.
-    A missing cover is None. The quadrant label is the target, not a feature.
-    """
     metadata_csv = Path(metadata_csv or METADATA_CSV)
     test_csv = Path(test_csv or TEST_CSV)
     model_path = Path(model_path or MODEL_PATH)
     _require_dataset(metadata_csv, test_csv)
-    songs = pd.read_csv(metadata_csv, dtype=str, keep_default_na=False, encoding="utf-8")
-    held_out = set(pd.read_csv(test_csv, dtype=str, keep_default_na=False)["Audio_Song"])
-    songs = songs.loc[~songs["Audio_Song"].isin(held_out)]
-    songs = songs.loc[songs["Quadrant"].str.strip() != ""]
-    if songs.empty:
-        raise ValueError("No training songs left after holding out the test partition.")
-    rows = []
-    for rec in songs.to_dict(orient="records"):
-        rows.append(
-            feature_row(
-                _song_metadata(rec),
-                audio_path=_find_media(AUDIO_DIR, rec.get("Audio_Song", ""), ".mp3"),
-                lyrics_path=_find_media(LYRICS_DIR, rec.get("Lyric_Song", ""), ".txt"),
-                cover_path=_find_media(COVERS_DIR, rec.get("Audio_Song", ""), ".jpg"),
-            )
-        )
-    _require_same_keys(rows)
-    columns = _column_order(rows)
-    frame = pd.DataFrame([{name: row.get(name, np.nan) for name in columns} for row in rows])
-    pipeline = make_pipeline()
-    pipeline.fit(frame, songs["Quadrant"].to_numpy())
-    joblib.dump({"pipeline": pipeline, "columns": columns}, model_path)
+    try:
+        bundle = final_model.fit_final(save=False)          # precomputed matrices of ../features
+    except FileNotFoundError:
+        bundle = _fit_from_media()
+    joblib.dump(bundle, model_path)
+    _MODEL_CACHE.clear()
     return model_path
 
 
-def predict(metadata, audio_path=None, lyrics_path=None, cover_path=None, model_path=None) -> dict:
-    """Load the stored pipeline and score one song. Does not fit.
+def _fit_from_media() -> dict:
+    """The same fit, with every feature computed from the media files (slow)."""
+    import data
+    import final_model
+    from sklearn.model_selection import GridSearchCV, StratifiedGroupKFold
 
-    The body may change. The arguments stay as they are: the page calls
-    this function with metadata and the three paths.
-    """
+    from config import SEED
+    from evaluation import knn_param_grid
+
+    _cached_embedders()
+    config = final_model.load_config()
+    songs = data.fit_songs()
+    raw = pd.read_csv(METADATA_CSV, dtype=str, keep_default_na=False).drop_duplicates().set_index("Audio_Song")
+    feature_rows = []
+    for song_id, lyric_id in zip(songs["Audio_Song"], songs["Lyric_Song"]):
+        record = {k: v for k, v in raw.loc[song_id].to_dict().items() if k != "Quadrant" and v != ""}
+        feature_rows.append(song_features.song_row(
+            record, _find_media(AUDIO_DIR, song_id, ".mp3"), _find_media(LYRICS_DIR, lyric_id, ".txt"),
+            _find_media(COVERS_DIR, song_id, ".jpg")))
+    columns = list(final_model.columns_for(config, ["__none__"]).columns)
+    X = pd.DataFrame(feature_rows)[columns].to_numpy(dtype=float)
+    search = GridSearchCV(final_model.build_pipeline(config, columns), knn_param_grid(), scoring="f1_macro",
+                          cv=StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=SEED), n_jobs=-1)
+    search.fit(X, data.labels(songs), groups=data.groups(songs))
+    return {"pipeline": search.best_estimator_, "columns": columns, "config": config,
+            "hyperparameters": search.best_params_, "cv_f1_macro": float(search.best_score_)}
+
+
+def _load(model_path: Path) -> dict:
+    key = (str(model_path), model_path.stat().st_mtime)
+    if key not in _MODEL_CACHE:
+        _MODEL_CACHE.clear()
+        _MODEL_CACHE[key] = joblib.load(model_path)
+    return _MODEL_CACHE[key]
+
+
+def predict(metadata, audio_path=None, lyrics_path=None, cover_path=None, model_path=None) -> dict:
+    """Load the stored pipeline and score one song. Fits nothing."""
     model_path = Path(model_path or MODEL_PATH)
     if not model_path.is_file():
-        raise FileNotFoundError(
-            f"No stored model at {model_path}. Run python student_pipeline.py first."
-        )
-    bundle = joblib.load(model_path)
+        raise FileNotFoundError(f"No stored model at {model_path}. Run python student_pipeline.py first.")
+    bundle = _load(model_path)
+    _cached_embedders()
+    blocks = {column.split("__")[0] for column in bundle["columns"]}
+    row = song_features.song_row(metadata, audio_path=audio_path, lyrics_path=lyrics_path,
+                                 cover_path=cover_path, blocks=blocks)
+    missing_columns = [c for c in bundle["columns"] if c not in row]
+    if missing_columns:
+        raise ValueError(f"Feature columns changed since the model was stored: {missing_columns[:5]}. "
+                         "Run `python student_pipeline.py` again.")
+    import final_model
+
+    X = np.array([[row[c] for c in bundle["columns"]]], dtype=float)
     pipeline = bundle["pipeline"]
-    columns = list(bundle["columns"])
-    row = feature_row(metadata, audio_path, lyrics_path, cover_path)
-    _require_stored_columns(row, columns)
-    vector = pd.DataFrame([{name: row.get(name, np.nan) for name in columns}])
-    quadrant = str(pipeline.predict(vector)[0])
-    probabilities = {name: 0.0 for name in QUADRANTS}
-    for name, probability in zip(pipeline.classes_, pipeline.predict_proba(vector)[0]):
-        label = str(name)
-        if label in probabilities:
-            probabilities[label] = float(probability)
-    return {"quadrant": quadrant, "probabilities": probabilities}
-
-
-def _require_same_keys(rows: list[dict]) -> None:
-    expected = set(rows[0])
-    for index, row in enumerate(rows):
-        if set(row) == expected:
-            continue
-        raise ValueError(
-            "Feature functions must return the same keys for every song. "
-            f"Row 0 has {sorted(expected)}. Row {index} has {sorted(row)}."
-        )
-
-
-def _require_stored_columns(row: dict, columns: list[str]) -> None:
-    if set(row) == set(columns):
-        return
-    current = ", ".join(row) if row else "(none)"
-    stored = ", ".join(columns) if columns else "(none)"
-    raise ValueError(
-        "Feature columns changed since the model was stored. "
-        "Run `python student_pipeline.py` again so model.joblib matches the feature functions.\n"
-        f"Stored: {stored}\n"
-        f"Current: {current}"
-    )
-
-
-def _song_metadata(record: dict | None) -> dict:
-    """Every metadata column except the quadrant label. A blank cell is omitted."""
-    sent = {}
-    for key, value in (record or {}).items():
-        if str(key) == "Quadrant":
-            continue
-        if value is None:
-            continue
-        text = value if isinstance(value, str) else str(value)
-        if text.strip() == "":
-            continue
-        sent[str(key)] = text
-    return sent
-
-
-def _duration(value) -> float:
-    if value is None:
-        return np.nan
-    text = str(value).strip()
-    if text == "":
-        return np.nan
-    try:
-        return float(text)
-    except ValueError:
-        return np.nan
-
-
-def _year(value) -> float:
-    if value is None:
-        return np.nan
-    text = str(value).strip()
-    match = _YEAR.search(text)
-    if match is None:
-        return np.nan
-    return float(match.group(0))
-
-
-def _column_order(rows: list[dict]) -> list[str]:
-    columns = []
-    seen = set()
-    for row in rows:
-        for name in row:
-            if name not in seen:
-                seen.add(name)
-                columns.append(name)
-    return columns
+    probabilities = dict.fromkeys(QUADRANTS, 0.0)
+    for name, probability in zip(pipeline.classes_, pipeline.predict_proba(X)[0]):
+        probabilities[str(name)] = float(probability)
+    quadrant = str(pipeline.predict(X)[0])
+    around = final_model.neighbourhood(pipeline, X)[0]
+    absent = [name for name, path in (("audio", audio_path), ("lyrics", lyrics_path), ("cover", cover_path)) if path is None]
+    result = {"quadrant": quadrant, "probabilities": probabilities,
+              "confidence": float(np.mean(around == quadrant)),
+              f"nearest {len(around)} training songs": {q: int((around == q).sum()) for q in QUADRANTS}}
+    if absent:
+        result["note"] = ("No " + ", ".join(absent) + " file: those features were filled with the training "
+                          "medians, so the prediction rests on the other inputs.")
+    return result
 
 
 if __name__ == "__main__":
-    # Train the imported module. A class or function defined in this file is
-    # then stored as student_pipeline.X. Calling train() here would store it
-    # as __main__.X, and the page could not load the file.
+    # Train the imported module, so a class defined here would be stored as
+    # student_pipeline.X and not __main__.X (the page could not load it).
     import student_pipeline
 
     path = student_pipeline.train()
