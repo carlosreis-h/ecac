@@ -4,8 +4,8 @@ One row per song id, one column per feature, saved as CSV in `features/`:
 
     engineered_audio.csv    39 columns
     engineered_lyrics.csv   24 columns
-    engineered_covers.csv   20 columns
-    engineered_metadata.csv 10 columns
+    engineered_covers.csv   21 columns
+    engineered_metadata.csv  7 columns
 
 All of these are **stateless**: they read one file at a time and fit nothing, so
 they may be computed for the test songs too (Lecture 8, rule 4; Section 10.6).

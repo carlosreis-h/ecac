@@ -85,8 +85,8 @@ def block(kind: str, domain: str, song_ids) -> pd.DataFrame:
 def representation(kind: str, song_ids, domains=("audio", "lyrics", "covers", "metadata")) -> pd.DataFrame:
     """Several blocks side by side. `kind` is 'engineered', 'learned' or 'both'.
 
-    The learned representation has no metadata block of its own; it takes the
-    engineered metadata columns, which are the same few fields for every row.
+    The metadata columns are engineered features (brief, 10.1), so the learned
+    representation holds the three embeddings only, and 'both' holds everything.
     """
     parts = []
     kinds = ["engineered", "learned"] if kind == "both" else [kind]
@@ -95,8 +95,8 @@ def representation(kind: str, song_ids, domains=("audio", "lyrics", "covers", "m
             available = ENGINEERED if k == "engineered" else LEARNED
             if domain in available:
                 parts.append(block(k, domain, song_ids))
-    if kind == "learned" and "metadata" in domains:
-        parts.append(block("engineered", "metadata", song_ids))
+    if not parts:                                   # e.g. the learned representation of the metadata domain
+        return pd.DataFrame(index=pd.Index(list(map(str, song_ids))))
     return pd.concat(parts, axis=1)
 
 

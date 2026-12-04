@@ -111,7 +111,9 @@ def cover_features(path) -> dict:
         out["glcm_contrast"] = float(skfeature.graycoprops(glcm, "contrast").mean())
         out["glcm_homogeneity"] = float(skfeature.graycoprops(glcm, "homogeneity").mean())
         out["glcm_asm"] = float(skfeature.graycoprops(glcm, "ASM").mean())
-        out["glcm_entropy"] = float(skfeature.graycoprops(glcm, "dissimilarity").mean())
+        # Entropy of the joint grey-level distribution, per angle, then averaged (not dissimilarity).
+        probability = glcm / np.maximum(glcm.sum(axis=(0, 1), keepdims=True), 1e-12)
+        out["glcm_entropy"] = float(-(probability * np.log2(np.maximum(probability, 1e-12))).sum(axis=(0, 1)).mean())
 
         lbp = skfeature.local_binary_pattern(grey_uint8, P=LBP_POINTS, R=LBP_RADIUS, method="uniform")
         lbp_hist, _ = np.histogram(lbp, bins=LBP_POINTS + 2, range=(0, LBP_POINTS + 2))
