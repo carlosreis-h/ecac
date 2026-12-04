@@ -1,6 +1,0 @@
-fold,f1_macro,accuracy,best_params,n_train,n_test
-1,0.2761854095051018,0.39344262295081966,"{'kneighborsclassifier__metric': 'euclidean', 'kneighborsclassifier__n_neighbors': 3, 'kneighborsclassifier__weights': 'distance'}",731,183
-2,0.30438589059278714,0.3825136612021858,"{'kneighborsclassifier__metric': 'euclidean', 'kneighborsclassifier__n_neighbors': 1, 'kneighborsclassifier__weights': 'uniform'}",731,183
-3,0.3703673039289478,0.43169398907103823,"{'kneighborsclassifier__metric': 'euclidean', 'kneighborsclassifier__n_neighbors': 1, 'kneighborsclassifier__weights': 'uniform'}",731,183
-4,0.27737894144144143,0.33879781420765026,"{'kneighborsclassifier__metric': 'euclidean', 'kneighborsclassifier__n_neighbors': 1, 'kneighborsclassifier__weights': 'uniform'}",731,183
-5,0.360191127468694,0.43956043956043955,"{'kneighborsclassifier__metric': 'euclidean', 'kneighborsclassifier__n_neighbors': 1, 'kneighborsclassifier__weights': 'uniform'}",732,182

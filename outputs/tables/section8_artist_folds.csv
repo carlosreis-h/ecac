@@ -1,6 +1,0 @@
-fold,f1_macro,accuracy,best_params,n_train,n_test
-1,0.3402336544373847,0.43478260869565216,"{'kneighborsclassifier__metric': 'manhattan', 'kneighborsclassifier__n_neighbors': 5, 'kneighborsclassifier__weights': 'distance'}",730,184
-2,0.3429031646661611,0.44808743169398907,"{'kneighborsclassifier__metric': 'euclidean', 'kneighborsclassifier__n_neighbors': 1, 'kneighborsclassifier__weights': 'uniform'}",731,183
-3,0.33245703117316827,0.3989071038251366,"{'kneighborsclassifier__metric': 'manhattan', 'kneighborsclassifier__n_neighbors': 1, 'kneighborsclassifier__weights': 'uniform'}",731,183
-4,0.25398463595522,0.34615384615384615,"{'kneighborsclassifier__metric': 'manhattan', 'kneighborsclassifier__n_neighbors': 7, 'kneighborsclassifier__weights': 'distance'}",732,182
-5,0.2791568444712461,0.3791208791208791,"{'kneighborsclassifier__metric': 'manhattan', 'kneighborsclassifier__n_neighbors': 31, 'kneighborsclassifier__weights': 'distance'}",732,182
