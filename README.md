@@ -101,3 +101,9 @@ evaluated and where it must not be used.
 | `outputs/final_config.json`, `outputs/TEST_SCORED.lock`, `outputs/models/` | the final configuration, the record of the single test scoring, the fitted final pipeline |
 | `data/warriner.csv` | valence and arousal norms of 13,905 English words (Warriner et al., 2013), used by the lyric features |
 | `docs/LEAKAGE_SUSPECTS.md`, `docs/DECISION_LOG.md` | the leakage list written before any analysis (2.3), and every decision with its evidence |
+
+## Use of AI
+
+Generative AI assistants (Claude and GitHub Copilot) were used to help write and review
+the code and the text. Every number and figure comes from the code delivered, and the
+group takes responsibility for all of the content.
