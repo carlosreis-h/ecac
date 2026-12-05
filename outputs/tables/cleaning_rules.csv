@@ -2,7 +2,7 @@ rule,columns,caught_train,caught_test,action,reason
 duration_not_positive,Duration,81,28,set to missing,"the dictionary: duration in seconds, greater than zero; 0 and -1 also repeat as edge values"
 duration_sentinel_9999,Duration,7,4,set to missing,"9999 is a code, not a length: it repeats, and it sits alone in the gap of the distribution"
 duration_in_minutes,Duration,18,7,multiply by 60,a complete track cannot be shorter than the 30-second excerpt taken from it
-duration_in_milliseconds,Duration,46,14,divide by 1000,no value lies between ~700 s and 30 000 s; above the gap the values are track lengths in ms
+duration_in_milliseconds,Duration,46,14,divide by 1000,"apart from the 9999 code, no value lies between ~700 and 30 000; above that gap the values are track lengths in ms"
 actual_year_sentinel,ActualYear,24,12,set to missing,"the dictionary: four digits; 0, 1, 1900, 9999 and '195?' are codes, not years"
 actual_year_future,ActualYear,11,4,set to missing,the dictionary: not in the future
 actual_year_before_lowest,"ActualYear, LowestYear",32,8,flag; keep both,the dictionary: LowestYear is never later than ActualYear; each value is ordinary alone

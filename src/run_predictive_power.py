@@ -4,9 +4,15 @@ The question the brief asks is predictive power, not a coefficient, so each
 column is probed with a small model inside 5-fold cross-validation:
 
   numeric columns        kNN on that one column (median imputer, scaler)
+  Year, LowestYear       the same kNN on the year the date names (cleaning.parse_year)
   tag lists              logistic regression on the multi-hot encoding
-  low-cardinality cats   logistic regression on one-hot
-  Artist                 leave-one-out majority vote of the other songs
+  other columns          logistic regression on one-hot
+  Artist                 leave-one-out majority vote of the other songs of the
+                         artist (the grouping key of 4.1.5, cleaning.canonical_artist)
+
+A column is numeric when more than 90 % of its present values read as numbers and
+it takes more than 10 values; its missing values are filled with the median of the
+training folds.
 
 Every probe is fitted inside the fold, so the number is honest. Identifiers are
 reported too, but with a role label: their score measures memorisation, not
@@ -21,7 +27,6 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
-from sklearn.compose import ColumnTransformer
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
@@ -31,12 +36,12 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
+from cleaning import canonical_artist, parse_year
 from config import FIGURES, METADATA_CSV, QUADRANTS, ROOT, SEED, TABLES_OUT, TEST_CSV
 
 TAG_COLUMNS = ["Moods", "MoodsAll", "Genres", "Themes", "Styles"]
 WEIGHT_COLUMNS = ["MoodsAllWeights", "GenreWeights", "ThemeWeights", "StyleWeights"]
-NUMERIC_COLUMNS = ["Relevance", "Duration", "Sample", "num_Genres", "num_MoodsAll"]
-LOW_CARDINALITY = ["AllMusic Extraction Date", "Sample", "Quadrant"]
+DATE_COLUMNS = ["Year", "LowestYear"]       # dates in mixed formats (YYYY-MM-DD, DD/MM/YYYY, YYYY)
 
 ROLE = {
     "Audio_Song": "identifier",
@@ -75,6 +80,12 @@ def _scores(y, predicted) -> tuple[float, float]:
     )
 
 
+def _numeric_share(series: pd.Series) -> float:
+    """Share of the present values that read as numbers (a missing value is not counted)."""
+    present = series.dropna()
+    return float(pd.to_numeric(present, errors="coerce").notna().mean()) if len(present) else 0.0
+
+
 def _probe_numeric(series: pd.Series, y, cv) -> tuple[float, float]:
     values = pd.to_numeric(series, errors="coerce").to_numpy().reshape(-1, 1)
     pipe = Pipeline(
@@ -110,7 +121,7 @@ def _probe_categories(series: pd.Series, y, cv) -> tuple[float, float]:
 
 def _probe_artist(series: pd.Series, y) -> tuple[float, float]:
     """Leave-one-out majority vote: each song is predicted by the other songs of the same artist."""
-    keys = series.astype(str).str.lower().str.replace(r"[^a-z0-9 ]", "", regex=True).str.replace(r"\s+", " ", regex=True).str.strip().to_numpy()
+    keys = series.map(canonical_artist).to_numpy()
     from collections import defaultdict
 
     counts: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
@@ -151,7 +162,10 @@ def main() -> None:
             elif column in ("AllMusic Id", "Title", "SampleURL", "AppearancesTrackIDs", "AppearancesAlbumIDs", "Audio_Song", "Lyric_Song"):
                 f1, accuracy = _probe_categories(series, y, cv)
                 probe = "logistic regression on one-hot (memorisation, not information)"
-            elif pd.to_numeric(series, errors="coerce").notna().mean() > 0.9 and series.nunique() > 10:
+            elif column in DATE_COLUMNS:
+                f1, accuracy = _probe_numeric(series.map(parse_year), y, cv)
+                probe = "kNN on the year of the date"
+            elif _numeric_share(series) > 0.9 and series.nunique() > 10:
                 f1, accuracy = _probe_numeric(series, y, cv)
                 probe = "kNN on one numeric column"
             else:

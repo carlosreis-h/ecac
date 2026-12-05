@@ -495,9 +495,9 @@ them.
 **Does the model agree with Section 3?** On the leakage, yes: what 3 found suspicious is
 absent, and the model does well without it. On what carries the signal, 3 measured
 single columns of the metadata table, and every column that was not a leak stayed at or
-below 0.278, duration and year among them. The model agrees there too: those columns are
-not in the final pipeline, and its signal comes from the media, which Section 3 did not
-measure.
+below 0.287, the duration and the dates among them. The model agrees there too: those
+columns are not in the final pipeline, and its signal comes from the media, which
+Section 3 did not measure.
 """
 
 ANSWERS["16.1-16.2"] = """

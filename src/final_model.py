@@ -2,8 +2,9 @@
 
 `outputs/final_config.json` holds the decisions that earned their place: the
 representation, the treatment, its dimension and the balancing step. It is
-written and committed before the test partition is scored, and nothing in it
-changes afterwards.
+written before the test partition is scored; the lock written then
+(`outputs/TEST_SCORED.lock`) holds its hash, and `checks.py` fails if it changes
+afterwards.
 
 fit_final() chooses kNN's hyperparameters with the protocol of Section 8
 (artist-disjoint 5-fold cross-validation on the fitting songs), refits on all of

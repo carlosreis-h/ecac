@@ -151,28 +151,41 @@ Three more are strong for the same reason, one step removed: `Themes` (0.663),
 `Styles` (0.617) and `Genres` (0.519). They are AllMusic editorial tags written
 alongside the moods, and some themes are moods under another name.
 
-`Artist` (0.503) leaks through the sampling, not through the label. Of the 150 training
+`Artist` (0.511) leaks through the sampling, not through the label. Of the 150 training
 artists with more than one song, 113 (75.3 %) have all their songs in one quadrant, so
 knowing the artist often means knowing the answer. That is why Section 8 needs an
 artist-disjoint split.
 
-Every other column stays at or below 0.278. The identifiers score 0.143, the same as
-the constant answer, which is the negative control we expected.
+`Relevance` (0.427) leaks through the collection. It is the score of the search that
+retrieved the track (2.1), and it is higher for the songs of positive valence: its
+median is 1.048 in Q1 and 1.045 in Q4, against 1.025 in Q2 and 1.034 in Q3. The search
+itself is not in the data, so we cannot say why. Either way, the number records how the
+song was found, not how it sounds.
+
+Every other column stays at or below 0.287, the three dates and the duration among
+them. The identifiers score 0.143, the same as the constant answer, which is the
+negative control we expected.
 """
 
 ANSWERS["3.4"] = """
-All six columns that score above 0.30 alone were on the list written from the
-documentation: 6 of 6, so all of the strong signal could be found by reading. One
+All seven columns that score above 0.30 alone were on the list written from the
+documentation: 7 of 7, so all of the strong signal could be found by reading. One
 sentence of the documentation, that the labels came from AllMusic emotion tags, was
 enough to point at the leak. The measurement added its size (0.909 for `MoodsAll`) and
 the order within the family.
 
-The list is also wider than the evidence: 16 listed columns are not strong alone. Most
+One of the seven was on the list for another reason. `Relevance` was listed because it
+is a score of the catalogue search, not a measurement of the music, and a song outside
+the catalogue would not have it; nothing in the documentation said that it predicts the
+quadrant. The measurement shows that it does (0.427), so the list kept out a leak it had
+not named.
+
+The list is also wider than the evidence: 15 listed columns are not strong alone. Most
 were listed because they identify the song or would not exist for a new one
-(identifiers, `Relevance`, `Sample`), not because they were expected to predict the
-quadrant, so a low score does not take them off the list. `Relevance` (0.176) and the
-weight lists (0.231 to 0.278) are weak alone, and they stay out of the model because a
-song outside the catalogue would not have them (16.4).
+(identifiers, `Sample`), not because they were expected to predict the quadrant, so a
+low score does not take them off the list. The weight lists (0.231 to 0.278) are weak
+alone, and they stay out of the model because a song outside the catalogue would not
+have them (16.4).
 """
 
 ANSWERS["3.5"] = """

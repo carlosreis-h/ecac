@@ -2,7 +2,7 @@
 
 Confirms three things before anything else uses them:
 1. every function returns the same keys for every song (the app requires this);
-2. a missing file gives NaN, not an exception;
+2. a missing file gives NaN (0 for an availability indicator), not an exception;
 3. the values are plausible (no infinities, no constant columns here).
 
 Run:
@@ -68,7 +68,12 @@ def main(sample: int = 6) -> None:
             problems.append(f"{module}: declared names differ from returned keys")
 
         missing = function(None) if extra is None else function(None, title=None)
-        print(f"  missing input -> all NaN: {all(isinstance(v, float) and np.isnan(v) for v in missing.values())}\n")
+        # An availability indicator (has_cover) records the absence itself: 0, not NaN.
+        flags = {name: value for name, value in missing.items() if name.startswith("has_")}
+        all_nan = all(isinstance(v, float) and np.isnan(v) for name, v in missing.items() if name not in flags)
+        print(f"  missing input -> all NaN: {all_nan}" + (f" (indicator {flags})" if flags else "") + "\n")
+        if not all_nan or any(value != 0.0 for value in flags.values()):
+            problems.append(f"{module}: a missing file does not give NaN (and 0 for its indicator)")
 
     if problems:
         print("PROBLEMS:")

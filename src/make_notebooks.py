@@ -409,9 +409,10 @@ for column in ["Year", "LowestYear"]:
 
 Each column is used **alone** to predict the quadrant, with a small model fitted
 inside 5-fold stratified cross-validation on the training songs
-(`src/run_predictive_power.py`): kNN on a numeric column, a logistic regression on
-the one-hot or multi-hot encoding of a categorical or tag column, and, for
-`Artist`, the majority quadrant of the artist's other songs.
+(`src/run_predictive_power.py`): kNN on a numeric column (for `Year` and
+`LowestYear`, on the year the date names), a logistic regression on the one-hot or
+multi-hot encoding of a categorical or tag column, and, for `Artist`, the majority
+quadrant of the artist's other songs.
 """))
     add(code(r"""
 import run_predictive_power
@@ -436,6 +437,7 @@ per_artist = train.groupby(keys)["Quadrant"].agg(["size", "nunique"])
 multi = per_artist[per_artist["size"] > 1]
 print(f"training artists with more than one song: {len(multi)}; "
       f"with all their songs in one quadrant: {int((multi['nunique'] == 1).sum())} ({(multi['nunique'] == 1).mean():.1%})")
+print("median Relevance by quadrant:", numeric["Relevance"].groupby(train["Quadrant"]).median().round(3).to_dict())
 """))
     add(answer("3.3"))
 
@@ -447,7 +449,7 @@ print("columns whose macro F1 alone is above 0.30:")
 print(strong[["column", "f1_macro", "on_the_2_3_list"]].to_string(index=False, float_format=lambda v: f"{v:.3f}"))
 print(f"\n{int(strong['on_the_2_3_list'].sum())} of {len(strong)} were on the list written from the documentation")
 weak_but_listed = power[(power["f1_macro"] <= 0.30) & power["on_the_2_3_list"]]["column"].tolist()
-print("on the list but not strong alone:", weak_but_listed)
+print(f"on the list but not strong alone ({len(weak_but_listed)}):", weak_but_listed)
 """))
     add(answer("3.4"))
 

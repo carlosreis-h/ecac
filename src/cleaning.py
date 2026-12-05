@@ -41,7 +41,7 @@ from config import AUDIO_DIR, LYRICS_DIR, METADATA_CSV, SEED, TABLES_OUT, TEST_C
 
 CURRENT_YEAR = 2026
 EXCERPT_SECONDS = 30.0      # data dictionary: audio/ holds a 30-second excerpt of each track
-MILLISECONDS_ABOVE = 10_000.0  # see `duration_gap`: no plausible value lies between ~700 s and 30 000
+MILLISECONDS_ABOVE = 10_000.0  # rule duration_in_milliseconds: apart from the 9999 code, no value lies between ~700 and 30 000
 SENTINEL_DURATION = {9999.0, -1.0, 0.0}
 SENTINEL_YEARS = {"0", "1", "1900", "9999"}   # edge values that repeat (Lecture 3, "sentinels first")
 
@@ -128,7 +128,7 @@ RULES = [
     Rule("duration_in_minutes", ("Duration",), "multiply by 60",
          "a complete track cannot be shorter than the 30-second excerpt taken from it"),
     Rule("duration_in_milliseconds", ("Duration",), "divide by 1000",
-         "no value lies between ~700 s and 30 000 s; above the gap the values are track lengths in ms"),
+         "apart from the 9999 code, no value lies between ~700 and 30 000; above that gap the values are track lengths in ms"),
     Rule("actual_year_sentinel", ("ActualYear",), "set to missing",
          "the dictionary: four digits; 0, 1, 1900, 9999 and '195?' are codes, not years"),
     Rule("actual_year_future", ("ActualYear",), "set to missing",

@@ -4,18 +4,18 @@ Moods,target-adjacent tag list,logistic regression on multi-hot tags,731,7.76805
 Themes,tag list,logistic regression on multi-hot tags,628,15.973741794310722,0.6632994611613355,0.7582056892778993
 Styles,tag list,logistic regression on multi-hot tags,582,8.752735229759299,0.6167850954546861,0.6739606126914661
 Genres,tag list,logistic regression on multi-hot tags,116,13.676148796498905,0.5190007703837942,0.6072210065645515
-Artist,group,leave-one-out artist majority,655,0.0,0.5032733867207603,0.5700218818380745
+Artist,group,leave-one-out artist majority,655,0.0,0.511180439294284,0.5722100656455142
+Relevance,collection artefact,kNN on one numeric column,757,17.177242888402624,0.4267328354238499,0.5382932166301969
+LowestYear,measurement (release date),kNN on the year of the date,371,34.35448577680525,0.28737404644597714,0.387308533916849
+ActualYear,measurement (release date),kNN on one numeric column,69,22.975929978118163,0.28644063118380936,0.3588621444201313
 MoodsAllWeights,target-adjacent weights,logistic regression on multi-hot tags,617,2.516411378555799,0.2780883882727226,0.49452954048140046
-Year,measurement (release date),logistic regression on one-hot,487,12.472647702407002,0.2706810173907482,0.4431072210065646
+Year,measurement (release date),kNN on the year of the date,487,12.472647702407002,0.27751919432327293,0.3971553610503282
 ThemeWeights,weights,logistic regression on multi-hot tags,252,15.973741794310722,0.2615214065650652,0.4638949671772429
-LowestYear,measurement (release date),logistic regression on one-hot,371,34.35448577680525,0.26130948151857836,0.43216630196936545
 StyleWeights,weights,logistic regression on multi-hot tags,265,8.752735229759299,0.2504161381080351,0.45185995623632386
-ActualYear,measurement (release date),logistic regression on one-hot,69,22.975929978118163,0.2433913214008973,0.3993435448577681
-Duration,measurement,logistic regression on one-hot,272,20.13129102844639,0.23369513079980445,0.3982494529540481
+Duration,measurement,kNN on one numeric column,272,20.13129102844639,0.2431924588882801,0.3522975929978118
 GenreWeights,weights,logistic regression on multi-hot tags,88,2.297592997811816,0.2308229489760752,0.4113785557986871
 AppearancesAlbumIDs,identifier list,"logistic regression on one-hot (memorisation, not information)",780,11.706783369803063,0.20909523786244338,0.424507658643326
 AppearancesTrackIDs,identifier list,"logistic regression on one-hot (memorisation, not information)",807,11.706783369803063,0.19047323966935942,0.40919037199124725
-Relevance,collection artefact,logistic regression on one-hot,757,17.177242888402624,0.17562133945457875,0.3927789934354486
 AllMusic Extraction Date,administrative,logistic regression on one-hot,2,0.0,0.16642929910350449,0.3993435448577681
 Sample,administrative,logistic regression on one-hot,2,7.768052516411379,0.16642929910350449,0.3993435448577681
 SampleURL,identifier (URL),"logistic regression on one-hot (memorisation, not information)",838,8.315098468271334,0.16147628045994047,0.39606126914660833

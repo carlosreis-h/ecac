@@ -190,13 +190,31 @@ def feature_row(metadata, audio_path=None, lyrics_path=None, cover_path=None) ->
                                   cover_path=cover_path, blocks=_model_blocks())
 
 
+def _columns(config: dict) -> list[str]:
+    """The columns of the final pipeline, in the order of the notebooks' matrices.
+
+    Read from the matrices of ../features when they are there; otherwise from the
+    feature functions, which return the same names in the same order (no file is read).
+    """
+    import data
+    import final_model
+
+    try:
+        return list(final_model.columns_for(config, ["__none__"]).columns)
+    except FileNotFoundError:
+        kinds = ["engineered", "learned"] if config["representation"] == "both" else [config["representation"]]
+        order = [f"{kind[0]}_{domain}" for kind in kinds for domain in ("audio", "lyrics", "covers", "metadata")
+                 if domain in (data.ENGINEERED if kind == "engineered" else data.LEARNED)]
+        names = song_features.song_row(None, blocks=set(order))
+        return [name for block in order for name in names if name.split("__")[0] == block]
+
+
 def make_pipeline():
     """The final pipeline of Section 14: see src/final_model.py and outputs/final_config.json."""
     import final_model
 
     config = final_model.load_config()
-    columns = list(final_model.columns_for(config, ["__none__"]).columns)
-    return final_model.build_pipeline(config, columns)
+    return final_model.build_pipeline(config, _columns(config))
 
 
 def train(metadata_csv=None, test_csv=None, model_path=None) -> Path:
@@ -336,6 +354,8 @@ def _fit_from_media() -> tuple[dict, np.ndarray]:
 
     _cached_embedders()
     config = final_model.load_config()
+    columns = _columns(config)
+    blocks = {column.split("__")[0] for column in columns}       # only the blocks the model reads
     songs = data.fit_songs()
     raw = pd.read_csv(METADATA_CSV, dtype=str, keep_default_na=False).drop_duplicates().set_index("Audio_Song")
     feature_rows = []
@@ -343,8 +363,7 @@ def _fit_from_media() -> tuple[dict, np.ndarray]:
         record = {k: v for k, v in raw.loc[song_id].to_dict().items() if k != "Quadrant" and v != ""}
         feature_rows.append(song_features.song_row(
             record, _find_media(AUDIO_DIR, song_id, ".mp3"), _find_media(LYRICS_DIR, lyric_id, ".txt"),
-            _find_media(COVERS_DIR, song_id, ".jpg")))
-    columns = list(final_model.columns_for(config, ["__none__"]).columns)
+            _find_media(COVERS_DIR, song_id, ".jpg"), blocks=blocks))
     X = pd.DataFrame(feature_rows)[columns].to_numpy(dtype=float)
     search = GridSearchCV(final_model.build_pipeline(config, columns), knn_param_grid(), scoring="f1_macro",
                           cv=StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=SEED), n_jobs=-1)
