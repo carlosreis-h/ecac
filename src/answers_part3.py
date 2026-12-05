@@ -85,7 +85,11 @@ captures arousal.
 
 **The other outputs.** The box plots show, by quadrant, the eight features with the
 largest F statistic: the first two MFCCs, the centroid, the lexical valence, VADER's
-negative score, flatness, RMS and chroma entropy. The correlation matrices show strong
+negative score, flatness, RMS and chroma entropy. The six audio features split the
+quadrants by arousal, Q1 and Q2 on one side and Q3 and Q4 on the other, with Q2 always
+at the extreme. The two lyric features split them by valence: the lexical valence is
+lower and VADER's negative score higher in Q2 and Q3, the two negative quadrants, again
+with Q2 at the extreme. The correlation matrices show strong
 redundancy inside the audio block (14 pairs with |ρ| > 0.8, among MFCCs, centroid and
 rolloff) and little elsewhere (lyrics 2, covers 4, metadata 1). Computing the features
 costs 2.66 s per song for audio (98 minutes for the 2216 songs, mostly pitch tracking),
@@ -204,9 +208,9 @@ the arousal side, `lyrics:vader_neg` and `lyrics:lex_valence_mean` on the valenc
 and `lyrics:n_lines`. That is a small model of the plane, one axis from each domain, as
 10.1 predicted.
 
-Forward selection with the kNN took 38 s, for 1260 subsets each cross-validated three
-times. The L1-penalised logistic regression (193 iterations) kept 38 of the 91
-coefficients non-zero.
+Forward selection with the kNN took 45 s in this run, for 1260 subsets each
+cross-validated three times (a timing, so it moves from run to run). The L1-penalised
+logistic regression (193 iterations) kept 38 of the 91 coefficients non-zero.
 """
 
 ANSWERS["11.2"] = """
@@ -233,14 +237,14 @@ refitted on the training part of every fold of every cell, in milliseconds. It i
 deterministic, and it returns exactly the d columns the comparison at equal dimension
 needs. It also works on any representation, including 4480 embedding coordinates.
 
-The wrapper would have to be refitted at the same places, and the cost explodes. At the
-measured 10 ms per subset and fold, forward selection to d features means
-p + (p − 1) + … + (p − d + 1) subsets, each cross-validated, inside every inner and
-outer fit of the nested cross-validation:
+The wrapper would have to be refitted at the same places, and the cost explodes.
+Forward selection to d features means p + (p − 1) + … + (p − d + 1) subsets, each
+cross-validated, inside every inner and outer fit of the nested cross-validation. At the
+rate measured in this run (11.9 ms per subset and fold, from the timing of 11.1):
 
-- engineered, d = 32: 144 960 kNN fits per cell, 0.4 hours;
-- learned, d = 32: 8.6 million fits, 23.8 hours;
-- the eight selected cells of the learned and joined rows together: more than 80 hours.
+- engineered, d = 32: 144 960 kNN fits per cell, 0.5 hours, still affordable;
+- learned, d = 32: 8.6 million fits, 28.4 hours for that one cell;
+- the eight selected cells of the learned and joined rows together: about 106 hours.
 
 Beyond the time, a wrapper that compares thousands of subsets on the same songs chooses
 by luck as much as by merit (the selection bias of 7.3).
@@ -425,13 +429,14 @@ Three costs, in the table above:
   tracking of the audio. Learned 1.82 s (PANNs 1.36, MiniLM 0.23, ResNet-50 0.23).
   Joined 4.58 s. On a laptop CPU the learned representation is the cheaper one to
   compute.
-- **Running a cell.** The nested cross-validation of an engineered cell takes 12 to 18 s;
-  a learned or joined one about 100 to 160 s. The difference is the width of the input
+- **Running a cell.** When the grid was run, the nested cross-validation of an engineered
+  cell took 11 to 18 s, and a learned or joined one 85 to 121 s (the last column). The difference is the width of the input
   (91 against 4480 columns) that the scaler and the reduction handle in every fit.
 - **What the model needs to run.** The kNN stores its training songs: 910 × 4480 numbers
   for the learned cell against 910 × 91 for the engineered one. And the learned
-  representation needs PyTorch and about 520 MB of model weights, where the engineered
-  one needs librosa and scikit-image.
+  representation needs PyTorch and 512 MB of model weights (PANNs 327, MiniLM 91,
+  ResNet-50 94, printed above), where the engineered one needs librosa and
+  scikit-image.
 
 **At what price is the cheaper option still preferable?** Here the comparison is
 between engineered | LDA (0.645 ± 0.056) and learned | LDA (0.700 ± 0.052). The

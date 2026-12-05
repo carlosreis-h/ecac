@@ -1,20 +1,16 @@
-rule,column,values_caught,action,note
-sentinel: Duration <= 0,Duration,109,set to NaN,86 zeros + 24 negative
-sentinel: Duration == 9999,Duration,11,set to NaN,C3
-unit: 0 < Duration < 30 is minutes,Duration,25,multiply by 60,C2
-unit: Duration > 13590 is milliseconds,Duration,60,divide by 1000,C1
-range: Duration > published max,Duration,1,flag only,H3; published max 1359 s
-parse: Year -> year,Year,1032,derived column,"kept, parsed"
-parse: ActualYear -> actual_year,ActualYear,991,derived column,"kept, parsed"
-parse: LowestYear -> lowest_year,LowestYear,768,derived column,"kept, parsed"
-impossible: ActualYear in the future,ActualYear,15,set to NaN,C4
-impossible: ActualYear before 1947,ActualYear,12,set to NaN,H5 + sentinels
-impossible pair: ActualYear < LowestYear,"ActualYear,LowestYear",37,flag only; both values ordinary alone,C6 (40 injected) + natural cases
-impossible: Relevance > published max,Relevance,1,set to NaN,H4; max 1.5019
-inconsistent: tag/weight list length,MoodsAllWeights,11,flag only,C7
-inconsistent: tag/weight list length,GenreWeights,12,flag only,C7
-inconsistent: tag/weight list length,ThemeWeights,11,flag only,C7
-inconsistent: tag/weight list length,StyleWeights,11,flag only,C7
-sentinel: AllMusic Id == not_found,AllMusic Id,4,set to NaN,natural
-derive: num_Genres from Genres,num_Genres,1313,replace with rebuilt,99.3% missing as read
-derive: num_MoodsAll from MoodsAll,num_MoodsAll,1313,replace with rebuilt,99.3% missing; still leaks
+rule,columns,caught_train,caught_test,action,reason
+duration_not_positive,Duration,81,28,set to missing,"the dictionary: duration in seconds, greater than zero; 0 and -1 also repeat as edge values"
+duration_sentinel_9999,Duration,7,4,set to missing,"9999 is a code, not a length: it repeats, and it sits alone in the gap of the distribution"
+duration_in_minutes,Duration,18,7,multiply by 60,a complete track cannot be shorter than the 30-second excerpt taken from it
+duration_in_milliseconds,Duration,46,14,divide by 1000,no value lies between ~700 s and 30 000 s; above the gap the values are track lengths in ms
+actual_year_sentinel,ActualYear,24,12,set to missing,"the dictionary: four digits; 0, 1, 1900, 9999 and '195?' are codes, not years"
+actual_year_future,ActualYear,11,4,set to missing,the dictionary: not in the future
+actual_year_before_lowest,"ActualYear, LowestYear",32,8,flag; keep both,the dictionary: LowestYear is never later than ActualYear; each value is ordinary alone
+weights_count_mismatch,"MoodsAllWeights, GenreWeights, ThemeWeights, StyleWeights",30,14,flag; the weights are not used,"the dictionary: one weight per tag, same number"
+appearances_count_mismatch,AppearancesAlbumIDs,0,0,flag,"the dictionary: one album id per appearance, same number"
+count_column_mismatch,"num_Genres, num_MoodsAll",1,0,rebuild from the list,the dictionary: the number of tags in the list
+allmusic_id_sentinel,AllMusic Id,4,0,set to missing,"'not_found' is a code, not an identifier"
+year_wrong_format,Year,530,212,parse both formats explicitly,the dictionary: YYYY-MM-DD; a DD/MM/YYYY value is the right date in the wrong format
+lowest_year_wrong_format,LowestYear,225,94,parse both formats explicitly,the dictionary: DD/MM/YYYY
+artist_spelling_variant,Artist,82,39,canonical key for grouping,the dictionary: one spelling per artist; this row differs from the cleanest spelling of its artist
+title_formatting,Title,44,13,flag; the title is not a feature as text,"whitespace at the ends or doubled, curly apostrophes, or a title written all in one case"

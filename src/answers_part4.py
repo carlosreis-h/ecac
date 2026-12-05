@@ -32,8 +32,11 @@ and turns its class shares upside down: Q2 36 % and Q4 27 %, against Q1 19 % and
 18 %. The held-out songs keep the subsampled shares: Q1 40 %, Q3 38 %, Q2 12 %, Q4 10 %.
 
 The ceiling therefore measures two things at once: more examples of the rare classes,
-*and* a shift of the class prior between the training and the held-out songs. The kNN
-now predicts Q2 and Q4 far more often. That buys their recall with the recall of Q1
+*and* a shift of the class prior between the training and the held-out songs. This is
+the effect Lecture 12 attributes to resampling (rule 4: resampling shifts the prior).
+Changing the class shares of the training songs changes the prior the model learns, and
+its outputs stop matching the population it is scored on. The kNN now predicts Q2 and Q4
+far more often. That buys their recall with the recall of Q1
 (0.860 to 0.758) and Q3 (0.803 to 0.621), and with their own precision (13.2). A ceiling
 in the sense of the brief, more real songs of the rare classes, is visible only in their
 recall.
@@ -44,6 +47,11 @@ and 13.3 shows that in this space they fall where those songs already are. What 
 ceiling has and the remedies cannot make is new, real Q2 and Q4 songs: the gain in their
 recall comes from songs, not from rebalancing. Experiment 5 therefore keeps no remedy
 (D017; 14.1).
+
+The remedy Lecture 12 places before any resampling is moving the decision threshold
+(rule 3), and it has little to act on here. The chosen cell votes with one or three
+neighbours (the k per fold in the table above), so its probabilities take two to four
+values. The final model, with k = 1, has no threshold to move at all (14.2).
 """
 
 ANSWERS["13.2"] = """
@@ -67,10 +75,10 @@ Q4, against 44 % in Q3 and 31 % in Q1. It lies between the two classes it shares
 with: low arousal with Q3, positive valence with Q1. Untreated, 35 of its 89 songs go to
 Q3 and 29 to Q1, and only 25 are recalled.
 
-**What restoring them shows.** Adding back about 500 Q2 songs raises Q2's recall to 0.937
-and takes few songs from the others: 17 Q1 and 26 Q3 songs become Q2. Adding back about
-390 Q4 songs raises Q4's recall to 0.584, but now 95 Q3 songs and 53 Q1 songs are
-predicted as Q4, and Q4's precision falls from 0.373 to 0.257. More Q4 songs push Q4 into
+**What restoring them shows.** Restoring Q2 (504 songs, minus those of held-out artists
+in each fold, 13.1) raises Q2's recall to 0.937 and takes few songs from the others: 17
+Q1 and 26 Q3 songs become Q2. Restoring Q4 (386 songs) raises Q4's recall to 0.584, but
+now 95 Q3 songs and 53 Q1 songs are predicted as Q4, and Q4's precision falls from 0.373 to 0.257. More Q4 songs push Q4 into
 regions that Q3 and Q1 also occupy.
 
 For Q2 the problem was only the number of songs. For Q4 it is the overlap, and more
@@ -89,8 +97,10 @@ training song's 15 nearest training songs are all of its own class (1.000). With
 columns and 727 songs, the LDA finds directions that separate the training classes
 perfectly, and each class becomes a tight cluster. A training song's nearest training
 song lies at a median 0.165; a held-out song's, at 2.662, sixteen times farther. The
-figure shows it: compact clusters of training songs, and held-out songs scattered
-between them.
+figure shows it, in a window drawn around the training and synthetic songs: compact
+clusters of training songs, and held-out songs scattered between them. The 8 held-out
+songs of 183 that the LDA projects far beyond the clusters fall outside that window, and
+the figure counts them.
 
 What this implies for a classifier that then looks for nearest neighbours:
 
@@ -123,6 +133,12 @@ ANSWERS["13.4"] = """
 The same cell, the same stratified folds and the same matrix. Only the place of the
 sampler differs, and the score rises by **+0.188**. Nothing was learned: the second
 number is false.
+
+One step is shared on purpose: the median imputation is fitted once on the 910 songs, so
+that both conditions read the same matrix. It fills only the cover block of the songs
+without a cover, and in the same way for both conditions, so it cannot produce the
+difference. Everywhere else the imputer is a step of the pipeline, fitted inside each
+fold.
 
 The mechanism follows from 13.3. A synthetic song is a point on the segment between a
 real song and one of its neighbours of the same class. When SMOTE runs before the split,
@@ -213,13 +229,21 @@ copy of a test song would be fitting on the test.
 **Scored once.** `score_test.score_once` wrote the predictions and
 `outputs/TEST_SCORED.lock` at 2026-12-03T23:52:50, with the SHA-256 of the configuration.
 Every later run of this notebook reads the stored predictions, and stops if the
-configuration has changed since. Sections 14.3 to 16 read that one result and fit
-nothing.
+configuration has changed since. Sections 14.3 to 16 read that one result. What they fit
+afterwards is fitted on the training songs only and changes no decision: the
+cross-validations of 14.4, 14.7 and 16.1, the baseline of 14.6, and the application's
+model, which `train` refits on the same 910 songs (16.1).
 
 **On k = 1.** The score against k (the chart below 14.7) is flat: 0.705 at k = 1 and
 between 0.679 and 0.698 for k = 3 to 31. From k = 1 to 9 the scores lie within 0.012 of
 each other, a fifth of the SD over the folds (about 0.05). k is chosen by noise here, and
 it hardly matters which.
+
+**The decision.** The predicted quadrant is the quadrant of the nearest training song.
+With one neighbour the probabilities are 0 or 1, so there is no threshold to choose on
+the training songs or to ship with the pipeline (Lecture 6, rule 5; Lecture 13,
+slide 27). What the application reports beside the quadrant is a confidence read from a
+wider neighbourhood, checked out of fold before it was used (16.1).
 """
 
 ANSWERS["14.3"] = """
@@ -406,8 +430,8 @@ model predicts (P(Q1) + P(Q2) for high arousal, P(Q1) + P(Q4) for positive valen
   +0.41), more onsets (+0.43), and wordier lyrics (+0.46 words, +0.44 lines). Loud,
   bright, dense, percussive music is predicted as high arousal.
 - **Valence follows the words:** the negativity of the lyrics, VADER negative score
-  −0.41 and share of negative words −0.41, while these barely move the predicted
-  arousal (−0.09 and −0.26).
+  −0.41 and share of negative words −0.41, while their correlation with the predicted
+  arousal is weaker (−0.09 and −0.26).
 
 This is the division of labour the MERGE authors describe: audio for arousal, lyrics for
 valence. It also shows why the lyrics block matters despite its 384 columns, since
@@ -441,7 +465,7 @@ warm mid-tempo love song can sit near the arousal boundary. The model kept the v
 and took the more energetic side.
 
 **Wrong: Marianne Faithfull, "Love in the Afternoon" (Q3, predicted Q4).** Its nearest is
-Beastie Boys, "Namasté", Q4, at 3.41. Here the arousal is right, since both songs are low
+Beastie Boys, "Namasté" (written with a broken character in the table, 4.3), Q4, at 3.41. Here the arousal is right, since both songs are low
 arousal, and the valence is wrong: this is the Q3/Q4 confusion of 14.5. Whether a quiet
 song is sad or serene is settled by its words, and a single neighbour, close in sound,
 decided otherwise.
@@ -492,7 +516,7 @@ stored pipeline and returns:
 
 The first cell of this section runs `train()` and checks that the application's fit is
 the scored pipeline: same hyperparameters, and the same predictions on all 409 test
-songs (`True`).
+songs (`True`). It then prints the record stored with the model (item 7 of 16.2).
 
 **The confidence.** The final kNN votes with one neighbour, so its probabilities are 0 or
 1 for every song and say nothing about certainty. The neighbourhood does. Out of fold, on
@@ -538,6 +562,15 @@ What had to change in the pipeline to meet that:
 6. **A guard.** The stored pipeline keeps its column order, configuration and
    hyperparameters. `predict` stops with a message if the feature columns no longer
    match the ones it was fitted on.
+7. **A record of the artefact** (Lecture 13, slide 26). `model.joblib` also stores, under
+   the key `card`, what is needed to know what was deployed: the library versions and a
+   hash of the code; the version of the training data (the 910 songs, with hashes of
+   their ids, of the fitted matrix and of `metadata.csv`); the input schema, with the
+   training range of every column; the decision rule, with no threshold; and the
+   evaluation record, with the test figures read from the stored predictions and the
+   time of the single scoring. `base_app/MODEL_CARD.md` says the same in prose
+   (Lecture 13, slide 40): what the model is for, how it was evaluated and where it
+   must not be used.
 """
 
 ANSWERS["16.3"] = """
@@ -552,8 +585,9 @@ the order they were fitted.
   with identical probabilities (largest difference 0).
 - **Features:** the values recomputed at serving differ from the rows of the matrices by
   at most 5.0e-06. That is the precision of the matrices, stored with six significant
-  digits (for example 1.07308), and not a skew. A skew is found by comparing feature
-  values computed both ways, as here, before it shows in the score (Lecture 13).
+  digits (the largest difference is printed under the table, with both values), and not
+  a skew. A skew is found by comparing feature values computed both ways, as here,
+  before it shows in the score (Lecture 13).
 
 Nine of the ten songs are right, and one is wrong in both: `MT0002595792`, true Q1,
 predicted Q4. It is the only one of the ten whose confidence is below 1 (0.667: 10 of its

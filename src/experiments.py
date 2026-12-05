@@ -105,17 +105,30 @@ class _LogLock:
         self.path.unlink(missing_ok=True)
 
 
+def _read_log_file() -> pd.DataFrame:
+    """The log, or an empty frame when it does not exist or was left empty by a killed run."""
+    if not LOG.is_file():
+        return pd.DataFrame()
+    try:
+        return pd.read_csv(LOG)
+    except pd.errors.EmptyDataError:
+        return pd.DataFrame()
+
+
 def _append(record: dict) -> None:
     """Add one condition to the log, replacing an earlier run of the same condition."""
     frame = pd.DataFrame([{k: v for k, v in record.items() if k not in ("oof", "folds")}])
     with _LogLock():
-        if LOG.is_file():
-            previous = pd.read_csv(LOG)
+        previous = _read_log_file()
+        if not previous.empty and {"experiment", "condition", "scheme"}.issubset(previous.columns):
             previous = previous[~((previous["experiment"] == record["experiment"])
                                   & (previous["condition"] == record["condition"])
                                   & (previous["scheme"] == record["scheme"]))]
             frame = pd.concat([previous, frame], ignore_index=True)
-        frame.to_csv(LOG, index=False)
+        # Write a copy, then swap it in: a failed write (a full disk) leaves the old log whole.
+        partial = LOG.with_name(LOG.name + ".partial")
+        frame.to_csv(partial, index=False)
+        partial.replace(LOG)
 
 
 def log_external(experiment: str, condition: str, folds: pd.DataFrame, n_songs: int, n_features: int,
@@ -141,11 +154,11 @@ def log_external(experiment: str, condition: str, folds: pd.DataFrame, n_songs: 
 
 
 def read_log() -> pd.DataFrame:
-    return pd.read_csv(LOG) if LOG.is_file() else pd.DataFrame()
+    return _read_log_file()
 
 
 def corrected_t(scores_a, scores_b, n_train: int, n_test: int) -> dict:
-    """Nadeau–Bengio corrected resampled t-test on paired fold scores (Lecture 13, slide 9).
+    """Nadeau–Bengio corrected resampled t-test on paired fold scores (Lecture 13, slides 7 and 10).
 
     The fold scores share most of their training songs, so the plain paired
     t-test underestimates the variance; the correction adds n_test / n_train.

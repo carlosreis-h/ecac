@@ -251,14 +251,18 @@ import subprocess
 
 def first_commit(path):
     try:
+        inside = subprocess.run(["git", "rev-parse", "--is-inside-work-tree"], cwd=ROOT,
+                                capture_output=True, text=True, timeout=20).stdout.strip()
+        if inside != "true":
+            return "no git history in this copy of the project"
         out = subprocess.run(["git", "log", "--diff-filter=A", "--format=%ci %h", "--", path],
                              cwd=ROOT, capture_output=True, text=True, timeout=20).stdout.strip().splitlines()
         return out[-1] if out else "not committed"
     except Exception as error:
         return f"git unavailable ({error.__class__.__name__})"
 
-print("docs/LEAKAGE_SUSPECTS.md first committed :", first_commit("docs/LEAKAGE_SUSPECTS.md"))
-print("src/run_predictive_power.py first committed:", first_commit("src/run_predictive_power.py"))
+print(f"docs/LEAKAGE_SUSPECTS.md first committed : {first_commit('docs/LEAKAGE_SUSPECTS.md')}")
+print(f"src/run_predictive_power.py first committed: {first_commit('src/run_predictive_power.py')}")
 
 SUSPECTS = {
     "the target": ["Quadrant", "Arousal", "Valence"],
@@ -421,7 +425,9 @@ ax.barh(power["column"], power["f1_macro"], color=["#c0392b" if v > 0.3 else "#8
 ax.axvline(0.143, color="black", linestyle="--", linewidth=1, label="always Q1 (0.143)")
 ax.invert_yaxis()
 ax.set_xlabel("macro F1 of the column alone, 5-fold CV on the training songs")
-ax.legend(loc="lower right")
+from matplotlib.patches import Patch
+ax.legend(handles=[*ax.get_legend_handles_labels()[0], Patch(color="#c0392b", label="above 0.30 alone (3.4)")],
+          loc="lower right")
 save(fig, "s3_predictive_power.png")
 """))
     add(code(r"""
@@ -661,6 +667,21 @@ inside = pair["actual_year"].between(lo["actual_year"], hi["actual_year"]) & pai
 print(f"pairs with ActualYear < LowestYear (training): {len(pair)}; both values inside their column's 1-99 % range: {int(inside.sum())}")
 print(pair[["Artist", "Title", "actual_year", "lowest_year"]].head(5).to_string(index=False))
 """))
+    add(code(r"""
+# A name cannot contain the replacement character: an accented letter written as "ï¿½".
+BROKEN = "ï¿½"
+where = songs.apply(lambda row: [c for c in songs.columns if BROKEN in str(row[c])], axis=1)
+broken = songs.loc[where.map(len) > 0]
+print(f"rows with a broken character: {int((broken['split'] == 'train').sum())} training songs, "
+      f"{int((broken['split'] == 'test').sum())} test songs; columns: {where[where.map(len) > 0].explode().value_counts().to_dict()}")
+artists = clean.loc[clean["Audio_Song"].isin(broken["Audio_Song"]) & clean["Artist"].astype(str).str.contains(BROKEN, regex=False)]
+print("artist as written -> canonical key of 4.1.5:")
+print(artists[["Artist", "artist_key"]].drop_duplicates().to_string(index=False))
+same_key = clean[clean["artist_key"].isin(artists["artist_key"])]
+spellings = same_key.groupby("artist_key")["Artist"].unique()
+print(f"keys with one spelling: {int((spellings.map(len) == 1).sum())}; with more than one:",
+      {key: list(names) for key, names in spellings[spellings.map(len) > 1].items()})
+"""))
     add(answer("4.3"))
 
     # ------------------------------------------------------------------ 4.4
@@ -741,10 +762,10 @@ axes[0].set_xlabel("k"); axes[0].set_ylabel("inertia"); axes[0].set_title("k-mea
 axes[1].plot(list(ks), silhouette, "o-", color="#555")
 axes[1].axvline(best_k, color="#c0392b", linestyle="--"); axes[1].set_xlabel("k"); axes[1].set_title(f"k-means: silhouette (best k = {best_k})")
 axes[2].plot(kth, color="#555"); axes[2].axhline(eps, color="#c0392b", linestyle="--")
-axes[2].set_xlabel("songs, sorted"); axes[2].set_ylabel(f"distance to neighbour {min_samples}")
+axes[2].set_xlabel("songs, sorted"); axes[2].set_ylabel(f"distance to the {min_samples - 1}th other song")
 axes[2].set_title(f"DBSCAN: k-distance, knee at eps = {eps:.2f}")
 save(fig, "s4_parameter_curves.png")
-print("silhouette by k:", dict(zip(ks, np.round(silhouette, 3))))
+print("silhouette by k:", {int(k): round(float(s), 3) for k, s in zip(ks, silhouette)})
 print(f"chosen: k-means k = {best_k};  DBSCAN eps = {eps:.3f}, min_samples = {min_samples}")
 """))
     add(code(r"""
@@ -799,6 +820,11 @@ print(clean.loc[space.index[kmeans_flag], ["Artist", "Title", "Quadrant"] + clea
 whole = clean.loc[trn, "relevance"]
 print(f"\nrelevance between 1.45 and 1.51 on {int(whole.between(1.45, 1.51).sum())} training songs; "
       f"between 1.1 and 1.45 on {int(whole.between(1.1, 1.45, inclusive='neither').sum())}")
+# Why DBSCAN keeps that group in its main cluster: the songs within eps of a member, outside the group.
+in_group = clean.loc[space.index, "relevance"].between(1.45, 1.51).to_numpy()
+bridge = (D[in_group][:, ~in_group] <= eps).any(axis=0)
+print(f"songs outside the group within eps of one of its members: {int(bridge.sum())}, of which with no relevance: "
+      f"{int(clean.loc[space.index[~in_group][bridge], 'relevance'].isna().sum())}")
 """))
     add(code(r"""
 # 4.4.4: isolated in the joint space, yet unremarkable column by column and breaking no rule.
@@ -981,9 +1007,11 @@ print(f"\nalways answering {majority} on the {len(y_fit)} training songs: accura
 fig, ax = plt.subplots(figsize=(6, 3.5))
 width = 0.38
 ax.bar(np.arange(4) - width / 2, raw_counts.values, width, label="metadata.csv as delivered", color="#bbb")
-ax.bar(np.arange(4) + width / 2, (after + test_counts).values, width, label="after cleaning (train used + test)",
-       color=[COLOURS[q] for q in QUADRANTS])
-ax.set_xticks(range(4), QUADRANTS); ax.set_ylabel("songs"); ax.legend()
+ax.bar(np.arange(4) + width / 2, (after + test_counts).values, width,
+       label="after cleaning (train used + test), one colour per quadrant", color=[COLOURS[q] for q in QUADRANTS])
+ax.set_xticks(range(4), QUADRANTS); ax.set_ylabel("songs")
+ax.set_ylim(0, 1.3 * max(raw_counts.max(), (after + test_counts).max()))   # room for the legend above the bars
+ax.legend(fontsize=8, loc="upper right")
 save(fig, "s5_class_counts.png")
 """))
     add(answer("5"))
@@ -1117,14 +1145,21 @@ from config import ORIGINAL_METADATA_CSV
 original = pd.read_csv(ORIGINAL_METADATA_CSV, dtype=str, keep_default_na=False).drop_duplicates("Audio_Song").set_index("Audio_Song")
 outlier_flags = flags_train[flags_train["kind"] == "outlier"]
 candidates = outlier_flags[~outlier_flags["song_id"].isin(set(truth_train["song_id"]))]
-strength = candidates.groupby("song_id")["detector"].agg(list)
-picked = strength.map(len).sort_values(ascending=False).head(10).index
-ten = clean.set_index("Audio_Song").loc[picked, ["Artist", "Title", "Quadrant", "duration_sec", "relevance", "year", "lowest_year", "actual_year", "Styles"]].copy()
+strength = candidates.groupby("song_id")["detector"].agg(list).map(lambda d: sorted(set(d)))
+picked = strength.map(len).sort_values(ascending=False, kind="stable").head(10).index   # ties: by song id
+by_song = clean.set_index("Audio_Song")
+ten = by_song.loc[picked, ["Artist", "Title", "Quadrant", "duration_sec", "relevance", "year", "lowest_year", "actual_year"]].copy()
 ten["published Duration"] = original.reindex(picked)["Duration"]
-ten["flagged by"] = strength[picked].map(lambda d: "; ".join(sorted(set(d)))[:70])
-ten["Styles"] = ten["Styles"].str[:40]
+ten["detectors"] = strength[picked].map(len)
 print(f"outlier-flagged training records absent from truth/: {strength.size}; the ten flagged by the most detectors:")
 print(ten.to_string())
+print("\nwhat flags each of them, and its styles:")
+for song in picked:
+    print(f"  {by_song.at[song, 'Artist']}, {by_song.at[song, 'Title']}: {'; '.join(strength[song])}")
+    print(f"      styles: {by_song.at[song, 'Styles']}")
+years = clean.loc[trn, "year"].dropna()
+print(f"\ntraining songs with a year: {len(years)}; median year {years.median():.0f}; "
+      f"before 1970: {int((years < 1970).sum())}; before 1960: {int((years < 1960).sum())}")
 """))
     add(answer("6.2"))
 

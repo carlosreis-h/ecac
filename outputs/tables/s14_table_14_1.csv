@@ -1,0 +1,8 @@
+experiment,condition A,condition B,score A,score B,difference,interval,hyperparameters (A),kept
+E1 validation,artist-disjoint 5-fold,stratified 5-fold,0.31298221377276303,0.3134901670318177,-0.000507953259054672,different folds,"k [1, 5, 1, 1, 1]",A: the question the application faces (8.4)
+E2 preprocessing,scaled,raw,0.28367415153243686,0.30723441207153485,-0.023560200000000014,"[-0.079, +0.032]","k [3, 5, 3, 3, 3], euclidean, uniform",A: needed for correctness and deployment (9.5)
+E3 rows,learned | LDA | d=3,both | LDA | d=3,0.7004983447607112,0.6781363886267294,0.022361800000000008,"[-0.054, +0.099]","k [3, 1, 3, 1, 3], euclidean, uniform",A (learned)
+E4 columns,learned | LDA | d=3,learned | selected | d=3,0.7004983447607112,0.573207994647532,0.1272904,"[-0.035, +0.290]","k [3, 1, 3, 1, 3], euclidean, uniform",A (LDA)
+E4 columns (d = 3),learned | LDA | d=3,learned | PCA | d=3,0.7004983447607112,0.5232624108872344,0.1772362,"[+0.074, +0.280]","k [3, 1, 3, 1, 3], euclidean, uniform",see 12.2
+E5 balancing,random undersampling,untreated,0.7025527782888694,0.7004983447607112,0.0020543999999999897,"[-0.019, +0.023]","k [3, 1, 7, 3, 9], euclidean, uniform",B: the interval includes zero
+E5 balancing (reference),ceiling: restored Q2 and Q4 in the training folds,untreated,0.6753463419307324,0.7004983447607112,-0.025152000000000018,"[-0.158, +0.108]","k [11, 9, 29, 21, 31], euclidean, distance",reference only: not available at deployment

@@ -19,6 +19,7 @@ Run:
 from __future__ import annotations
 
 import argparse
+import json
 import time
 from pathlib import Path
 
@@ -40,7 +41,7 @@ def _media(folder: Path, song_id: str, suffix: str) -> Path | None:
     return None
 
 
-def build(domain: str, manifest: pd.DataFrame) -> pd.DataFrame:
+def build(domain: str, manifest: pd.DataFrame) -> tuple[pd.DataFrame, float]:
     rows: list[dict] = []
     started = time.time()
     total = len(manifest)
@@ -62,7 +63,8 @@ def build(domain: str, manifest: pd.DataFrame) -> pd.DataFrame:
             print(f"  {domain}: {position}/{total}  {rate:.2f}s/song  eta {rate * (total - position) / 60:.1f} min", flush=True)
     frame = pd.DataFrame(rows)
     columns = ["song_id"] + [c for c in frame.columns if c != "song_id"]
-    return frame[columns]
+    rate = (time.time() - started) / total if total else float("nan")
+    return frame[columns], rate
 
 
 def _songs() -> pd.DataFrame:
@@ -83,12 +85,18 @@ def main(domains: list[str], force: bool) -> None:
     if not cleaned_path.is_file():
         raise FileNotFoundError("run src/cleaning.py first")
 
+    costs_path = FEATURES / "feature_costs.json"
+    costs = json.loads(costs_path.read_text(encoding="utf-8")) if costs_path.is_file() else {}
+
     if "metadata" in domains:
         cleaned = pd.read_csv(cleaned_path)
         block = features_metadata.augment(cleaned)
         block.insert(0, "song_id", cleaned["Audio_Song"].astype(str).to_numpy())
         block.to_csv(FEATURES / "engineered_metadata.csv", index=False)
         print(f"metadata: {block.shape[0]} rows x {block.shape[1] - 1} features -> engineered_metadata.csv")
+        costs["metadata"] = {"seconds_per_song": 0.0, "songs": int(len(cleaned)),
+                             "features": int(block.shape[1] - 1)}
+        costs_path.write_text(json.dumps(costs, indent=1), encoding="utf-8")
 
     for domain in domains:
         if domain == "metadata":
@@ -97,10 +105,13 @@ def main(domains: list[str], force: bool) -> None:
         if output.is_file() and not force:
             print(f"{domain}: {output.name} exists, skipping (use --force)")
             continue
-        frame = build(domain, manifest)
+        frame, rate = build(domain, manifest)
         frame.to_csv(output, index=False)
         nan_share = frame.drop(columns=["song_id"]).isna().mean().mean()
         print(f"{domain}: {frame.shape[0]} rows x {frame.shape[1] - 1} features, mean NaN share {nan_share:.1%} -> {output.name}")
+        costs[domain] = {"seconds_per_song": round(rate, 3), "songs": int(len(manifest)),
+                         "features": int(frame.shape[1] - 1)}
+        costs_path.write_text(json.dumps(costs, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

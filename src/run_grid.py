@@ -26,6 +26,8 @@ Run:  python src/run_grid.py            (skips cells already in the log)
 from __future__ import annotations
 
 import argparse
+import atexit
+import shutil
 import tempfile
 import warnings
 
@@ -47,6 +49,9 @@ TREATMENTS = ("selected", "PCA", "LDA")
 DIMENSIONS = (3, 8, 16, 32)
 EXPERIMENT = "E3/E4 grid"
 CACHE = Memory(location=tempfile.mkdtemp(prefix="ecac_grid_"), verbose=0)
+# The cache holds fitted transformers of one process only (several GB for the learned cells):
+# removed when the process ends, or every notebook run would leave its own copy in the temp folder.
+atexit.register(shutil.rmtree, CACHE.location, ignore_errors=True)
 
 
 def cell_pipeline(positions, treatment: str, d: int, weighted: bool = True, cache: bool = True) -> Pipeline:

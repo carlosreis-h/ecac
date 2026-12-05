@@ -21,7 +21,12 @@ What changed from the prototype (brief, 16.2):
 - ``train`` fits on the 910 fitting songs of the notebooks (test partition held
   out, duplicates of Section 4.1 removed). It reads the precomputed feature
   matrices of ``../features`` when they are there, and otherwise computes the
-  features from the media, which gives the same numbers and takes about an hour.
+  features from the media, which gives the same numbers and takes more than an hour.
+- ``train`` stores with the pipeline the record Lecture 13 (slide 26) asks of an
+  artefact, under the key ``card``: library versions and a hash of the code, the
+  version of the training data (hashes of the song ids, of the fitted matrix and of
+  the tables), the input schema with the range of every column, the decision rule
+  (no threshold) and the evaluation record. ``MODEL_CARD.md`` is its readable side.
 - ``predict`` loads ``model.joblib`` and fits nothing. A missing field or file
   becomes NaN, and the training medians stored in the pipeline fill it.
 - The confidence: the final kNN votes with one neighbour, so its probabilities are
@@ -195,7 +200,7 @@ def make_pipeline():
 
 
 def train(metadata_csv=None, test_csv=None, model_path=None) -> Path:
-    """Fit on the 910 fitting songs and store the pipeline in model.joblib."""
+    """Fit on the 910 fitting songs and store the pipeline, with its card, in model.joblib."""
     import data
     import final_model
 
@@ -203,16 +208,124 @@ def train(metadata_csv=None, test_csv=None, model_path=None) -> Path:
     test_csv = Path(test_csv or TEST_CSV)
     model_path = Path(model_path or MODEL_PATH)
     _require_dataset(metadata_csv, test_csv)
+    songs = data.fit_songs()
     try:
         bundle = final_model.fit_final(save=False)          # precomputed matrices of ../features
+        X = final_model.columns_for(bundle["config"], songs["Audio_Song"])[bundle["columns"]].to_numpy(dtype=float)
     except FileNotFoundError:
-        bundle = _fit_from_media()
+        bundle, X = _fit_from_media()
+    bundle["card"] = _card(bundle, songs, X, metadata_csv, test_csv)
     joblib.dump(bundle, model_path)
     _MODEL_CACHE.clear()
     return model_path
 
 
-def _fit_from_media() -> dict:
+def _sha256(content: bytes) -> str:
+    return hashlib.sha256(content).hexdigest()
+
+
+def _card(bundle: dict, songs: pd.DataFrame, X: np.ndarray, metadata_csv: Path, test_csv: Path) -> dict:
+    """What Lecture 13 (slide 26) asks to store with the artefact, read from the fit and from files.
+
+    Versions of the code and the libraries, the version of the training data, the input
+    schema with its ranges, the decision rule and the record of the evaluation. It fits
+    nothing and scores nothing: the test figures are read from the predictions that
+    notebooks/04_final.ipynb stored when it scored the test partition once.
+    """
+    import json
+    import platform
+    from datetime import datetime, timezone
+    from importlib import metadata as installed
+
+    from sklearn.metrics import accuracy_score, f1_score
+
+    import data
+    import final_model
+
+    libraries = {"python": platform.python_version()}
+    for name in ("numpy", "pandas", "scipy", "scikit-learn", "imbalanced-learn", "joblib", "librosa",
+                 "torch", "torchvision", "sentence-transformers", "transformers", "Pillow"):
+        try:
+            libraries[name] = installed.version(name)
+        except installed.PackageNotFoundError:
+            libraries[name] = None
+    code_files = sorted([*(_PROJECT / "src").glob("*.py"), *(_HERE / "ecac_extractors").glob("*.py"), Path(__file__)])
+    code_files = [path for path in code_files if not path.name.startswith(("answers_part", "make_"))]   # report text only
+    code = hashlib.sha256()
+    for path in code_files:
+        code.update(path.name.encode("utf-8") + b"\0" + path.read_bytes())
+
+    quadrants = data.labels(songs)
+    clean = data.clean_table()
+    held_out = int((clean["split"] == "test").sum())
+    copies = int(((clean["split"] == "train") & (clean["excluded_from_training"] == 1)).sum())
+    blocks = pd.Series([column.split("__")[0] for column in bundle["columns"]]).value_counts().sort_index()
+    hyper = {key.split("__")[-1]: value for key, value in bundle["hyperparameters"].items()}
+    config = bundle["config"]
+    if hyper["n_neighbors"] == 1:
+        rule = "the quadrant of the nearest training song"
+        no_threshold = "with one neighbour the four probabilities are 0 or 1, so there is no threshold to move (14.2)"
+    else:
+        rule = f"the majority quadrant of the {hyper['n_neighbors']} nearest training songs"
+        no_threshold = "the largest vote is taken; no threshold was tuned"
+
+    evaluation = {"validation": None, "fit": {"cv_f1_macro": bundle["cv_f1_macro"],
+                                              "protocol": "artist-disjoint StratifiedGroupKFold(5), 910 songs"},
+                  "test": None}
+    chosen = _PROJECT / "outputs" / "tables" / "s12_chosen_cell.json"
+    if chosen.is_file():
+        cell = json.loads(chosen.read_text(encoding="utf-8"))
+        evaluation["validation"] = {"cell": cell["best_condition"], "f1_macro_mean": cell["f1_macro_mean"],
+                                    "f1_macro_sd": cell["f1_macro_sd"], "protocol": "nested, artist-disjoint 5-fold"}
+    stored = _PROJECT / "outputs" / "tables" / "test_predictions.csv"
+    lock = _PROJECT / "outputs" / "TEST_SCORED.lock"
+    if stored.is_file() and lock.is_file():
+        predictions = pd.read_csv(stored, dtype=str)
+        record = json.loads(lock.read_text(encoding="utf-8"))
+        evaluation["test"] = {"songs": len(predictions), "scored_at": record["scored_at"],
+                              "config_sha256": record["config_sha256"],
+                              "f1_macro": f1_score(predictions["Quadrant"], predictions["predicted"], average="macro"),
+                              "accuracy": accuracy_score(predictions["Quadrant"], predictions["predicted"])}
+
+    return {
+        "fitted_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "versions": {"libraries": libraries, "code_sha256": code.hexdigest(),
+                     "code_files": [str(path.relative_to(_PROJECT)).replace("\\", "/") for path in code_files]},
+        "training_data": {
+            "songs": int(len(songs)),
+            "quadrants": {q: int((quadrants == q).sum()) for q in QUADRANTS},
+            "song_ids_sha256": _sha256("\n".join(sorted(songs["Audio_Song"])).encode("utf-8")),
+            "matrix_sha256": _sha256(np.ascontiguousarray(X, dtype=np.float64).tobytes()),
+            "metadata_csv_sha256": _sha256(Path(metadata_csv).read_bytes()),
+            "test_songs_csv_sha256": _sha256(Path(test_csv).read_bytes()),
+            "excluded": f"the {held_out} songs of test_songs.csv and {copies} training copies (Section 4.1, D023)",
+        },
+        "input_schema": {
+            "metadata": "one row of metadata.csv as strings, any field absent; Quadrant never sent; "
+                        "the model reads none of the fields (16.4)",
+            "files": {"audio": "mp3, 30-second excerpt", "lyrics": "txt, English", "cover": "jpg"},
+            "missing_file": "its block is filled with the training medians and the result carries a note",
+            "columns": int(len(bundle["columns"])),
+            "blocks": {block: int(count) for block, count in blocks.items()},
+            "dtype": "float64",
+            "column_min": np.nanmin(X, axis=0),
+            "column_max": np.nanmax(X, axis=0),
+        },
+        "decision": {
+            "rule": (f"{rule} ({hyper['metric']} distance, {hyper['weights']} weights), in the "
+                     f"{config['treatment']} space of {config['d']} dimensions of the {config['representation']} "
+                     "representation"),
+            "threshold": None,
+            "why no threshold": no_threshold,
+            "confidence": f"share of the {final_model.NEIGHBOURHOOD} nearest training songs that carry the "
+                          "predicted quadrant (final_model.confidence, D032)",
+        },
+        "evaluation": evaluation,
+        "model_card": "base_app/MODEL_CARD.md",
+    }
+
+
+def _fit_from_media() -> tuple[dict, np.ndarray]:
     """The same fit, with every feature computed from the media files (slow)."""
     import data
     import final_model
@@ -237,7 +350,7 @@ def _fit_from_media() -> dict:
                           cv=StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=SEED), n_jobs=-1)
     search.fit(X, data.labels(songs), groups=data.groups(songs))
     return {"pipeline": search.best_estimator_, "columns": columns, "config": config,
-            "hyperparameters": search.best_params_, "cv_f1_macro": float(search.best_score_)}
+            "hyperparameters": search.best_params_, "cv_f1_macro": float(search.best_score_)}, X
 
 
 def _load(model_path: Path) -> dict:

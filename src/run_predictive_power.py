@@ -31,7 +31,7 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-from config import FIGURES, METADATA_CSV, QUADRANTS, SEED, TABLES_OUT, TEST_CSV
+from config import FIGURES, METADATA_CSV, QUADRANTS, ROOT, SEED, TABLES_OUT, TEST_CSV
 
 TAG_COLUMNS = ["Moods", "MoodsAll", "Genres", "Themes", "Styles"]
 WEIGHT_COLUMNS = ["MoodsAllWeights", "GenreWeights", "ThemeWeights", "StyleWeights"]
@@ -205,7 +205,8 @@ def main() -> None:
     fig.tight_layout()
     fig.savefig(FIGURES / "predictive_power.png", dpi=150)
     plt.close(fig)
-    print(f"\nwrote {TABLES_OUT / 'column_predictive_power.csv'} and {FIGURES / 'predictive_power.png'}")
+    print(f"\nwrote {(TABLES_OUT / 'column_predictive_power.csv').relative_to(ROOT)} "
+          f"and {(FIGURES / 'predictive_power.png').relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

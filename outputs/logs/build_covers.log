@@ -1,0 +1,24 @@
+  covers: 100/2216  0.28s/song  eta 9.9 min
+  covers: 200/2216  0.19s/song  eta 6.5 min
+  covers: 300/2216  0.17s/song  eta 5.5 min
+  covers: 400/2216  0.15s/song  eta 4.4 min
+  covers: 500/2216  0.13s/song  eta 3.6 min
+  covers: 600/2216  0.12s/song  eta 3.1 min
+  covers: 700/2216  0.11s/song  eta 2.8 min
+  covers: 800/2216  0.10s/song  eta 2.4 min
+  covers: 900/2216  0.10s/song  eta 2.1 min
+  covers: 1000/2216  0.09s/song  eta 1.9 min
+  covers: 1100/2216  0.09s/song  eta 1.6 min
+  covers: 1200/2216  0.09s/song  eta 1.5 min
+  covers: 1300/2216  0.08s/song  eta 1.3 min
+  covers: 1400/2216  0.08s/song  eta 1.1 min
+  covers: 1500/2216  0.08s/song  eta 0.9 min
+  covers: 1600/2216  0.08s/song  eta 0.8 min
+  covers: 1700/2216  0.08s/song  eta 0.6 min
+  covers: 1800/2216  0.07s/song  eta 0.5 min
+  covers: 1900/2216  0.07s/song  eta 0.4 min
+  covers: 2000/2216  0.07s/song  eta 0.3 min
+  covers: 2100/2216  0.07s/song  eta 0.1 min
+  covers: 2200/2216  0.07s/song  eta 0.0 min
+  covers: 2216/2216  0.07s/song  eta 0.0 min
+covers: 2216 rows x 21 features, mean NaN share 8.5% -> engineered_covers.csv

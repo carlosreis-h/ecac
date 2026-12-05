@@ -354,6 +354,8 @@ print(part2[["experiment", "condition", "scheme", "f1_macro_mean", "k_per_fold",
 curve = experiments.score_by_k(knn_pipeline(("imputer", SimpleImputer(strategy="median"))), X7.to_numpy(), y7, g7,
                                scheme="artist", metric=e1_artist["metric_mode"], weights=e1_artist["weights_mode"])
 curve.to_csv(TABLES_OUT / "score_by_k_baseline.csv", index=False)
+print(f"\nbaseline, macro F1 against k (artist-disjoint outer folds, {e1_artist['metric_mode']}, {e1_artist['weights_mode']}):")
+print(curve[["k", "f1_macro_mean", "f1_macro_sd"]].set_index("k").T.to_string(float_format=lambda v: f"{v:.3f}"))
 fig, ax = plt.subplots(figsize=(6, 3.5))
 ax.errorbar(curve["k"], curve["f1_macro_mean"], yerr=curve["f1_macro_sd"], marker="o", color="#555", capsize=2)
 ax.axhline(0.143, color="black", linestyle="--", linewidth=1, label="always Q1")

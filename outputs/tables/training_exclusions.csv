@@ -1,0 +1,5 @@
+song_id,reason,group
+MT0011933875,same audio file as another training song,audio-1
+MT0003503243,same audio file as a test song,audio-2
+MT0001134958,same lyrics file as a test song,lyrics-1
+MT0005540907,same lyrics file as a test song,lyrics-3

@@ -71,9 +71,10 @@ Section 13, where the published table puts them back.
 """
 
 ANSWERS["2.3"] = """
-The list is `docs/LEAKAGE_SUSPECTS.md`. Git shows it was committed at 04:25 on
-3 December, before the script that measures how each column predicts the target
-(04:51). It is a judgement made from the documentation, not a reading of results.
+The list is `docs/LEAKAGE_SUSPECTS.md`. The project's git history shows it was committed
+at 04:25 on 3 December, before the script that measures how each column predicts the
+target (04:51); a copy of the project without its `.git` folder prints that there is no
+history to read. It is a judgement made from the documentation, not a reading of results.
 
 It names 25 columns in six groups (printed above); 23 are columns of `metadata.csv`
 and two (`Arousal`, `Valence`) are in `av_values.csv`. The two groups that matter most:
@@ -150,8 +151,8 @@ Three more are strong for the same reason, one step removed: `Themes` (0.663),
 `Styles` (0.617) and `Genres` (0.519). They are AllMusic editorial tags written
 alongside the moods, and some themes are moods under another name.
 
-`Artist` (0.503) leaks through the sampling, not through the label. Of the 148 training
-artists with more than one song, 112 (75.7 %) have all their songs in one quadrant, so
+`Artist` (0.503) leaks through the sampling, not through the label. Of the 150 training
+artists with more than one song, 113 (75.3 %) have all their songs in one quadrant, so
 knowing the artist often means knowing the answer. That is why Section 8 needs an
 artist-disjoint split.
 
@@ -205,7 +206,7 @@ They mostly disagree. Of the 8 artist + title groups, only Luther Vandross, "Nev
 Much", is confirmed by the audio. The others pair a song with a remix, an edit or a
 single version ("Like a Virgin" and its extended remix, "Deeper and Deeper" and a dub
 mix). The Godsmack pair is found by the audio and the lyric but not by the title,
-because one title is censored ("I F****** Hate You"). The Hank Williams and Hank
+because one title is censored ("I F\\*\\*\\*\\*\\*\\* Hate You"). The Hank Williams and Hank
 Ballard pairs share a lyric file but not the audio.
 
 Only the audio establishes "same recording", because it *is* the recording. Its limit
@@ -322,6 +323,14 @@ table. Counts on the training songs:
 - **format errors**: 530 `Year` values written `DD/MM/YYYY` and 225 `LowestYear` values
   in the other form, against the dictionary. They are parsed with the explicit format,
   so the year is kept.
+- **broken characters**: 12 training songs and 6 test songs write an accented letter as
+  the three characters `ï¿½`, in 13 artist names (`Beyoncï¿½`, `Bjï¿½rk`), two titles
+  (`Namastï¿½`) and three style lists. No real name is spelt with them, so they are
+  errors, but the letter they replaced cannot be read back from the table, so the values
+  are left as written. None
+  of these columns is a model feature, and the canonical artist key of 4.1.5 drops the
+  broken characters, so each of these artists still forms one group (the table above);
+  for Sinéad O'Connor the key also joins a second spelling.
 
 **4.3.2** Some values are impossible only next to another cell:
 
@@ -356,7 +365,11 @@ They disagree where a column is skewed or very concentrated. The z-score uses th
 and the standard deviation, which the extremes themselves inflate (masking). It flags
 no `year` and no `lowest_year` at all, because the tail of old recordings widens the SD
 that should expose it. The modified z-score and Tukey's fences use the median, the MAD
-and the quartiles, which a tail cannot move, so they do see it.
+and the quartiles, which a tail cannot move, so they do see it. The box plots show it:
+the red circles of the z-score appear only in `duration_sec`, `relevance` and
+`actual_year`, while in `year` and `lowest_year` the oldest recordings lie below the
+lower whisker, flagged by Tukey's fences and by the modified z-score but by no red
+circle.
 
 On `relevance` the MAD is tiny (0.009), and the modified z-score flags 70 songs,
 including a whole group near 1.5 that is real (4.4.3). On `actual_year` Tukey flags 2
@@ -390,7 +403,10 @@ flags none of its members. A single extreme point instead gets pulled into the n
 cluster and can only be caught by its distance to the centroid, which is how the one
 k-means flag arises (Michael Bloomfield, 656 s). DBSCAN asks whether a point has enough
 neighbours within ε. Each member of the group has at least 10, so none of them is
-noise, while the 3 noise points have fewer.
+noise, while the 3 noise points have fewer. DBSCAN does not make the group a cluster of
+its own either. Its distance uses only the coordinates two songs share, and 94 songs
+outside the group lie within ε of one of its members, all 94 with no relevance: close to
+the group on the other columns, they chain it to the main cluster.
 
 This changes the decision to delete. 32 records sharing an unusual value form a
 sub-population, and deleting them would cut out a real part of the data. An isolated
@@ -550,8 +566,9 @@ up.
 - The same holds for 60 of the 81 non-positive durations: the injected code was −1 (21
   true positives), and the zeros come from the original.
 - Most outlier flags fall on records that were never damaged. 92 of the 94 Tukey flags
-  on relevance are the real group near 1.5, and none of the 34 old recordings flagged on
-  `year` was damaged.
+  on relevance were never damaged: in a column this concentrated the upper fence sits
+  just above the main group, so it takes the real group near 1.5 (4.4.3) and the rest of
+  the right tail. None of the 34 old recordings flagged on `year` was damaged.
 - DBSCAN's 3 noise points were all damaged (precision 1.00). The kNN isolation flagged
   10 songs, 4 of them damaged.
 
@@ -570,32 +587,44 @@ could not test MNAR, while `truth/` says MNAR. That gap is the subject of 6.3.
 """
 
 ANSWERS["6.2"] = """
-54 training records are flagged by an outlier detector and have no entry in `truth/`.
-The table above shows the ten flagged by the most detectors, with the published
-duration for comparison.
+56 training records are flagged by an outlier detector and have no entry in `truth/`.
+The table above shows the ten flagged by the most detectors (ties in song-id order),
+with the published duration for comparison; the list under it gives every detector
+that flags each one.
 
-| # | record | why it is flagged | verdict |
+| # | record | what flags it | verdict |
 |---|---|---|---|
-| 1 | Elvis Presley, "Hot Dog" | relevance 1.50, 1957, 75 s | sub-population: the relevance group near 1.5, and an early rock and roll single |
-| 2 | Elvis Presley, "Wear My Ring Around Your Neck" | relevance 1.50, 1959 | sub-population; its duration is 0 in the published table too, an original defect that the rule already set to missing |
-| 3 | Michael Bloomfield, "It's My Own Fault" | 656 s | legitimate extreme: the published value is also 656 s, plausible for a blues-rock track |
-| 4 | Elvis Presley, "Just Because" | relevance 1.48, 1956 | sub-population |
-| 5 | Frank Sinatra, "Lover" | relevance 1.48, 1955 | sub-population |
-| 6 | Ray Ellis, "I'm a Fool To Want You" | 1958 in all three dates | sub-population: the recordings of the 1950s, with consistent dates |
-| 7 | The Beatles, "Getting Better" | relevance 1.49, 1967 | sub-population |
-| 8 | Lightnin' Hopkins, "Long Time" | 1960, 96 s | sub-population: an early acoustic blues, published values unchanged |
-| 9 | Aretha Franklin, "Hello Sunshine" | relevance 1.10, 1968 | legitimate extreme: a relevance in the thin upper tail of the main group |
-| 10 | Bob Dylan, "I Want You" | relevance 1.50, 1966 | sub-population |
+| 1 | Elvis Presley, "Wear My Ring Around Your Neck" | relevance 1.50 (three criteria); 1959 on `year` and `actual_year` | sub-population: the relevance group near 1.5, and a recording of the 1950s |
+| 2 | Elvis Presley, "Hot Dog" | relevance 1.50; 1957 | sub-population, both |
+| 3 | Elvis Presley, "Just Because" | relevance 1.48; 1956 | sub-population, both |
+| 4 | Frank Sinatra, "Lover" | relevance 1.48; 1955 | sub-population, both |
+| 5 | Ray Ellis, "I'm a Fool To Want You [Take 3 - CL 1157]" | 1958 on all three dates | sub-population: a recording of the 1950s whose three dates agree; its relevance (1.036) is ordinary |
+| 6 | Michael Bloomfield, "It's My Own Fault" | 656 s (three criteria), far from its k-means centroid | legitimate extreme: the published table also says 656 s, a long blues-rock track |
+| 7 | Dream Theater, "Disappear" | 405 s (three criteria) | legitimate extreme: the published table also says 405 s, and nothing else in the record is unusual |
+| 8 | Louis Armstrong, "Swing That Music" | relevance 1.48 | sub-population: the relevance group |
+| 9 | Van Morrison, "The Mystery" | relevance 1.10; isolated in the joint space (kNN) | legitimate extreme: 1.10 lies in the sparse stretch between the main group and the group near 1.5 (20 training songs between 1.1 and 1.45, 4.4.3); its other values are ordinary |
+| 10 | Willie Nelson, "What a Wonderful World" | relevance 1.49 | sub-population: the relevance group |
 
-None of the ten is an error. Eight belong to two real sub-populations:
+**No flagged value is an error.** Seven records belong to two real sub-populations:
 
-- the songs with a relevance near 1.5 (32 training songs, 4.4.3);
-- the recordings of the 1950s and 1960s, which the robust criteria flag because most
-  songs are from after 1990 (median year 1998).
+- the songs with a relevance near 1.5 (records 1 to 4, 8 and 10): 32 training songs lie
+  between 1.45 and 1.51 (4.4.3), a group of its own;
+- the recordings of the 1950s (records 1 to 5). The median training year is 1998, and
+  only 79 of the 799 dated songs are from before 1970, 22 from before 1960, so a
+  criterion built on the median and the MAD or on the quartiles puts any 1950s date far
+  out.
 
-Two are extremes that are correct. This is the point of Lecture 4: a flag is a
-suspicion. On this table, deleting what the outlier detectors flag would have removed
-ten real songs and none of the damage.
+Three are correct extremes (6, 7 and 9).
+
+One record does hold an error, but not where it is flagged. Record 1 has no duration
+because the published table already gives 0, a defect of the original data that
+`truth/` does not list, since it was not injected. The rule of 4.3 that a duration is
+greater than zero set it to missing; the detectors flagged the record for its relevance
+and its year.
+
+This is the point of Lecture 4: a flag is a suspicion. On these ten, deleting what the
+outlier detectors flag would have removed ten real songs and corrected nothing, while
+the one real defect was found by a rule.
 """
 
 ANSWERS["6.3"] = """

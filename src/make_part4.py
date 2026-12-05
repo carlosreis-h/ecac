@@ -26,8 +26,9 @@ def part4() -> dict:
 Sections **13 to 16** of the brief. Experiment 5 runs on the cell chosen in Section 12.
 The final pipeline is then fixed in `outputs/final_config.json`, fitted on the 910
 fitting songs and scored **once** on the 409 test songs (`src/score_test.py` writes a
-lock file and never scores twice). Sections 15 and 16 read that fitted pipeline; they
-fit nothing.
+lock file and never scores twice). Section 15 reads that fitted pipeline and fits
+nothing. Section 16 refits the same pipeline for the application and checks its
+confidence out of fold, on the training songs only.
 """))
     add(code(SETUP + r"""
 import json as _json
@@ -213,6 +214,16 @@ for q in sorted(set(y_syn)):
 for q in QUADRANTS:
     ax.scatter(Z_held[y_held == q, 0], Z_held[y_held == q, 1], s=20, facecolors="none", edgecolors=COLOURS[q],
                linewidths=0.7, label=f"{q} held-out")
+# The window is drawn around the training and synthetic songs: a few held-out songs are projected
+# hundreds of units away, and with them in view every cluster shrinks to a dot.
+drawn = np.vstack([Z_train[:, :2], synthetic[:, :2]])
+margin = 0.25 * (drawn.max(axis=0) - drawn.min(axis=0))
+low, high = drawn.min(axis=0) - margin, drawn.max(axis=0) + margin
+outside = ((Z_held[:, :2] < low) | (Z_held[:, :2] > high)).any(axis=1)
+print(f"held-out songs outside the window of the figure: {int(outside.sum())} of {len(held)}")
+ax.set_xlim(low[0], high[0]); ax.set_ylim(low[1], high[1])
+ax.text(0.99, 0.01, f"{int(outside.sum())} held-out songs lie outside this window", transform=ax.transAxes,
+        ha="right", va="bottom", fontsize=7)
 ax.set_xlabel(f"{chosen['treatment']} direction 1"); ax.set_ylabel(f"{chosen['treatment']} direction 2")
 ax.set_title("One training fold in its own space: real, synthetic (SMOTE) and held-out songs")
 ax.legend(fontsize=7, ncol=3)
@@ -302,10 +313,22 @@ with pd.option_context("display.max_colwidth", 60):
     print(table_141.to_string(index=False, float_format=lambda v: f"{v:.3f}"))
 """))
     add(code(r"""
+# Each point is the logged run its row of the table was read from: the same experiment, condition and
+# scheme (a condition name such as "stratified 5-fold" is also used by other runs of the log).
+logged = {"E1 validation": (("E1 validation", "artist"), ("E1 validation", "stratified")),
+          "E2 preprocessing": (("E2 preprocessing", "artist"),) * 2,
+          "E3 rows": ((run_grid.EXPERIMENT, "artist"),) * 2,
+          "E4 columns": ((run_grid.EXPERIMENT, "artist"),) * 2,
+          "E4 columns (d = 3)": ((run_grid.EXPERIMENT, "artist"),) * 2,
+          "E5 balancing": (("E5 balancing", "artist"),) * 2,
+          "E5 balancing (reference)": (("E5 balancing", "artist"),) * 2}
 fig, ax = plt.subplots(figsize=(8, 4.2))
 for i, item in table_141.iterrows():
-    for label, key, offset, colour in (("A", "condition A", -0.12, "#2471a3"), ("B", "condition B", 0.12, "#888")):
-        record = log[log["condition"] == item[key]].iloc[-1]
+    for (label, offset, colour), (experiment, scheme) in zip((("A", -0.12, "#2471a3"), ("B", 0.12, "#888")),
+                                                             logged[item["experiment"]]):
+        record = log[(log["experiment"] == experiment) & (log["condition"] == item[f"condition {label}"])
+                     & (log["scheme"] == scheme)].iloc[-1]
+        assert record["f1_macro_mean"] == item[f"score {label}"], (item["experiment"], label)
         ax.errorbar(record["f1_macro_mean"], i + offset, xerr=record["f1_macro_sd"], fmt="o", color=colour, capsize=2,
                     label=f"condition {label}" if i == 0 else None)
 ax.set_yticks(range(len(table_141)), table_141["experiment"])
@@ -640,12 +663,13 @@ from `base_app/model.joblib`. To run the page:
 
 ```
 cd base_app
-python student_pipeline.py        # fits and writes model.joblib (a few seconds with features/ present)
+python student_pipeline.py        # fits and writes model.joblib (under a minute with features/ present)
 streamlit run app.py
 ```
 """))
     add(code(r"""
 import importlib
+import time
 
 sys.path.insert(0, str(ROOT / "base_app"))
 import student_pipeline
@@ -653,12 +677,34 @@ importlib.reload(student_pipeline)
 
 import joblib
 
+started = time.perf_counter()
 model_path = student_pipeline.train()
+fit_seconds = time.perf_counter() - started
 app_bundle = joblib.load(model_path)
-print(f"app model written to {model_path.relative_to(ROOT)}; hyperparameters {app_bundle['hyperparameters']}")
+print(f"app model fitted and written to {model_path.relative_to(ROOT)} in {fit_seconds:.1f} s "
+      f"(a timing: it moves from run to run); hyperparameters {app_bundle['hyperparameters']}")
 same_model = (app_bundle["columns"] == bundle["columns"]) and np.array_equal(
     app_bundle["pipeline"].predict(X_test), pipeline.predict(X_test))
 print("the app's fit gives the same predictions as the scored pipeline on all 409 test songs:", same_model)
+
+# What is stored with the pipeline (Lecture 13, slide 26): versions, training data, input schema, decision, evaluation.
+card = app_bundle["card"]
+versions, fitted_on, schema, decision, record = (card[key] for key in ("versions", "training_data", "input_schema", "decision", "evaluation"))
+print(f"\nstored under 'card': {', '.join(card)}")
+print("libraries:", ", ".join(f"{name} {version}" for name, version in versions["libraries"].items() if version))
+print(f"code: sha256 {versions['code_sha256'][:16]}… of {len(versions['code_files'])} files")
+print(f"training data: {fitted_on['songs']} songs {fitted_on['quadrants']}; sha256 of the song ids "
+      f"{fitted_on['song_ids_sha256'][:16]}…, of the fitted matrix {fitted_on['matrix_sha256'][:16]}…")
+block_of = np.array([column.split("__")[0] for column in app_bundle["columns"]])
+print(f"input: {schema['columns']} columns ({schema['dtype']}), each with its training range:")
+for name, count in schema["blocks"].items():
+    print(f"  {name}: {count} columns, values from {schema['column_min'][block_of == name].min():.3g} "
+          f"to {schema['column_max'][block_of == name].max():.3g}")
+print(f"decision: {decision['rule']}")
+print(f"threshold: {decision['threshold']}, because {decision['why no threshold']}")
+print(f"evaluation: validation {record['validation']['f1_macro_mean']:.3f} ± {record['validation']['f1_macro_sd']:.3f}; "
+      f"test macro F1 {record['test']['f1_macro']:.3f}, accuracy {record['test']['accuracy']:.3f} "
+      f"({record['test']['songs']} songs, scored once at {record['test']['scored_at']})")
 """))
     add(md("""
 **The confidence.** The final kNN votes with one neighbour, so its probabilities are 0 or
@@ -706,7 +752,7 @@ matrix (a training/serving skew would show in the values before the score; Lectu
     add(code(r"""
 raw_rows = pd.read_csv(METADATA_CSV, dtype=str, keep_default_na=False).drop_duplicates().set_index("Audio_Song")
 ten = predictions.sample(10, random_state=SEED)
-checks = []
+checks, worst = [], None
 for _, item in ten.iterrows():
     song_id = item["Audio_Song"]
     record = {k: v for k, v in raw_rows.loc[song_id].to_dict().items() if k != "Quadrant" and v != ""}
@@ -719,7 +765,11 @@ for _, item in ten.iterrows():
     stored = final_model.columns_for(config, [song_id])[bundle["columns"]].iloc[0]
     values = np.array([served[c] for c in bundle["columns"]], dtype=float)
     both_nan = np.isnan(values) & np.isnan(stored.to_numpy())
-    feature_gap = np.nanmax(np.where(both_nan, 0.0, np.abs(values - stored.to_numpy())))
+    gaps = np.where(both_nan, 0.0, np.abs(values - stored.to_numpy()))
+    feature_gap = np.nanmax(gaps)
+    if worst is None or feature_gap > worst[0]:
+        at = int(np.nanargmax(gaps))
+        worst = (feature_gap, song_id, bundle["columns"][at], stored.iloc[at], values[at])
     notebook_p = item[[f"p_{q}" for q in QUADRANTS]].to_numpy(dtype=float)
     app_p = np.array([app["probabilities"][q] for q in QUADRANTS])
     checks.append({"song": song_id, "cover": paths[2] is not None, "true": item["Quadrant"], "notebook": item["predicted"],
@@ -730,6 +780,7 @@ checks = pd.DataFrame(checks)
 checks.to_csv(TABLES_OUT / "s16_ten_songs.csv", index=False)
 print(checks.to_string(index=False, float_format=lambda v: f"{v:.2e}" if v < 0.01 else f"{v:.3f}"))
 print("\nidentical predictions:", bool((checks["notebook"] == checks["application"]).all()))
+print(f"largest feature difference: {worst[1]}, column {worst[2]}: in the matrix {float(worst[3])!r}, recomputed {float(worst[4])!r}")
 """))
     add(answer("16.3"))
 

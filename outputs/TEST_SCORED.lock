@@ -1,0 +1,18 @@
+{
+ "scored_at": "2026-12-03T23:52:50",
+ "config_sha256": "bfc97be2b452e21e",
+ "config": {
+  "representation": "learned",
+  "treatment": "LDA",
+  "d": 3,
+  "sampler": "none",
+  "decided_from": "s12_chosen_cell.json (D016) and the E5 rule (D017)",
+  "protocol": "artist-disjoint 5-fold"
+ },
+ "hyperparameters": {
+  "kneighborsclassifier__metric": "manhattan",
+  "kneighborsclassifier__n_neighbors": 1,
+  "kneighborsclassifier__weights": "uniform"
+ },
+ "test_songs": 409
+}

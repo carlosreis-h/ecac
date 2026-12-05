@@ -1,0 +1,8 @@
+{
+ "representation": "learned",
+ "treatment": "LDA",
+ "d": 3,
+ "sampler": "none",
+ "decided_from": "s12_chosen_cell.json (D016) and the E5 rule (D017)",
+ "protocol": "artist-disjoint 5-fold"
+}

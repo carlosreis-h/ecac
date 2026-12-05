@@ -1,0 +1,11 @@
+evidence,group,song_id,split,Artist,Title,Quadrant
+audio,audio-1,MT0011933875,train,Luther Vandross,Never Too Much,Q1
+audio,audio-1,A114-120,train,Luther  Vandross,Never Too Much - Remastered,Q1
+audio,audio-2,MT0003503243,train,Godsmack,I F****** Hate You,Q2
+audio,audio-2,A028,test,Godsmack,I Fucking Hate You,Q2
+lyrics,lyrics-1,MT0001134958,train,Hank Williams,I'm So Lonesome,Q3
+lyrics,lyrics-1,MT0015665796,test,Hank  Williams,"I'm So Lonesome, I Could Cry",Q3
+lyrics,lyrics-2,MT0003503243,train,Godsmack,I F****** Hate You,Q2
+lyrics,lyrics-2,A028,test,Godsmack,I Fucking Hate You,Q2
+lyrics,lyrics-3,MT0005540907,train,Hank Ballard & the Midnighters,Look at Little Sister,Q1
+lyrics,lyrics-3,MT0006540794,test,Hank Ballard, Look at Little Sister,Q1

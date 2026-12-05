@@ -10,10 +10,11 @@ Order:
   4. learned representations with the frozen models                    (ecac_extractors extract)
   5. the four notebooks, generated from src/make_*.py and executed in place
 
-Step 3 takes about an hour on a laptop CPU (the audio descriptors), step 4 about
-55 minutes (PANNs on 2216 excerpts, MiniLM, ResNet-50); both are skipped when their
-outputs exist. Notebook 04 scores the test partition the first time it runs and
-writes outputs/TEST_SCORED.lock; later runs read the stored predictions.
+Step 3 took about 100 minutes on a laptop CPU (2.76 s per song, mostly the audio
+descriptors), step 4 about 67 minutes (1.82 s per song: PANNs, MiniLM, ResNet-50), as
+10.1 and 12.7 report; both are skipped when their outputs exist. Notebook 04 scores
+the test partition the first time it runs and writes outputs/TEST_SCORED.lock; later
+runs read the stored predictions.
 """
 
 from __future__ import annotations

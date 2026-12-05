@@ -1,0 +1,24 @@
+  audio: 100/2216  2.82s/song  eta 99.4 min
+  audio: 200/2216  2.83s/song  eta 95.0 min
+  audio: 300/2216  3.22s/song  eta 102.8 min
+  audio: 400/2216  3.06s/song  eta 92.5 min
+  audio: 500/2216  2.95s/song  eta 84.4 min
+  audio: 600/2216  2.92s/song  eta 78.6 min
+  audio: 700/2216  2.80s/song  eta 70.8 min
+  audio: 800/2216  2.61s/song  eta 61.7 min
+  audio: 900/2216  2.44s/song  eta 53.6 min
+  audio: 1000/2216  2.34s/song  eta 47.4 min
+  audio: 1100/2216  2.23s/song  eta 41.4 min
+  audio: 1200/2216  2.12s/song  eta 35.8 min
+  audio: 1300/2216  2.07s/song  eta 31.5 min
+  audio: 1400/2216  2.03s/song  eta 27.6 min
+  audio: 1500/2216  2.27s/song  eta 27.1 min
+  audio: 1600/2216  2.31s/song  eta 23.7 min
+  audio: 1700/2216  2.50s/song  eta 21.5 min
+  audio: 1800/2216  2.61s/song  eta 18.1 min
+  audio: 1900/2216  2.66s/song  eta 14.0 min
+  audio: 2000/2216  2.68s/song  eta 9.7 min
+  audio: 2100/2216  2.71s/song  eta 5.2 min
+  audio: 2200/2216  2.67s/song  eta 0.7 min
+  audio: 2216/2216  2.66s/song  eta 0.0 min
+audio: 2216 rows x 39 features, mean NaN share 0.0% -> engineered_audio.csv

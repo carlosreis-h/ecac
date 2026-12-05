@@ -1,0 +1,894 @@
+song_id,lyric_id,Artist,Title,quadrant,split,has_audio,has_lyrics,has_cover,row_index
+A002,L052,Rod Stewart,Country Comfort,Q4,restored,True,True,True,-1
+A010,L060,Pearl Jam,Animal,Q2,restored,True,True,True,-1
+A013,L063,The Clash,London Calling,Q2,restored,True,True,True,-1
+A017,L067,Billy Joel,Just The Way You Are,Q4,restored,True,True,True,-1
+A020,L070,U2,Sunday Bloody Sunday,Q2,restored,True,True,True,-1
+A021,L071,Dionne Warwick,That's What Friends Are For,Q4,restored,True,True,True,-1
+A030,L080,Elvis Presley (John Denver),White Christmas,Q4,restored,True,True,False,-1
+A032,L082,Enya,May It Be,Q4,restored,True,True,True,-1
+A049,L099,AC/DC,Highway to Hell,Q2,restored,True,True,True,-1
+A051,L101,Slayer,Can't Stand You,Q2,restored,True,True,True,-1
+A055,L105,Bruce Springsteen,Born In The U.S.A.,Q2,restored,True,True,True,-1
+A058,L108,Frank Sinatra,Over the Rainbow,Q4,restored,True,True,True,-1
+A066-140,L116-140,Enya,Journey of the Angels,Q4,restored,True,True,True,-1
+A067-104,L117-104,Loreena McKennitt,The Lady of Shalott,Q4,restored,True,True,True,-1
+A068-167,L118-167,Five Finger Death Punch,Ashes,Q2,restored,True,True,True,-1
+A074-91,L124-91,Scars of Life,Bullet With Your Name,Q2,restored,True,True,True,-1
+A078-173,L128-173,Enya,China Roses,Q4,restored,True,True,True,-1
+A087-165,L137-165,Lloyd Banks,Father Time,Q2,restored,True,True,True,-1
+A088-136,L138-136,Diana Krall,Fly Me to the Moon,Q4,restored,True,True,True,-1
+A090-94,L140-94,2Pac,Fuck the World,Q2,restored,True,True,False,-1
+A091-95,L141-95,Headstones,Fuck It (Explicit),Q2,restored,True,True,False,-1
+A098-154,L148-154,Shaina Noll,How Could Anyone,Q4,restored,True,True,True,-1
+A111-141,L001-141,Norah Jones,Moon Song,Q4,restored,True,True,True,-1
+A116-135,L006-135,Avenged Sevenfold,Nightmare Theme,Q2,restored,True,True,True,-1
+A120-168,L010-168,Enya,Paint the Sky With Stars,Q4,restored,True,True,True,-1
+A131-101,L021-101,Mr. Hyde,Spill Your Blood,Q2,restored,True,True,True,-1
+A134-142,L024-142,Norah Jones,Sunrise,Q4,restored,True,True,True,-1
+A136-97,L026-97,Machine Head,Take My Scars,Q2,restored,True,True,True,-1
+A140-166,L030-166,Five Finger Death Punch,The Bleeding,Q2,restored,True,True,True,-1
+A141-139,L031-139,Diana Krall,Boy from Ipanema,Q4,restored,True,True,True,-1
+A142-98,L032-98,Dream Theater,The Enemy Inside,Q2,restored,True,True,True,-1
+A145-134,L035-134,Norah Jones,Those Sweet Words,Q4,restored,True,True,True,-1
+A150-132,L040-132,Bruce Springsteen,War,Q2,restored,True,True,True,-1
+A151-172,L041-172,Black Sabbath,War Pigs,Q2,restored,True,True,True,-1
+A172,L172,Nickelback,Rockstar,Q2,restored,True,True,True,-1
+A174,L174,Eminem,Renegade,Q2,restored,True,True,True,-1
+A176,L176,System of a Down,Prison Song,Q2,restored,True,True,True,-1
+A177,L177,Green Day,Platypus (I Hate You),Q2,restored,True,True,True,-1
+A178,L178,Cat Stevens,Peace Train,Q4,restored,True,True,True,-1
+A183,L183,Rage Against the Machine,Killing in the Name,Q2,restored,True,True,True,-1
+A186,L186,Glyn Lehmann,I Am the Earth,Q4,restored,True,True,True,-1
+A190,L190,Gloria Sklerov and Barbara Rothstein,Friends are Quiet Angels,Q4,restored,True,True,False,-1
+A192,L192,Skip West,Family Is a Family,Q4,restored,True,True,True,-1
+A193,L193,Survivor,Eye of the Tiger,Q2,restored,True,True,True,-1
+A194,L194,Korn,Dead Bodies Everywhere,Q2,restored,True,True,True,-1
+A198,L198,Billie Holiday,But Beautiful,Q4,restored,True,True,True,-1
+MT0000026571,MT0000026571,Perry Como,Till the End of Time,Q4,restored,True,True,True,-1
+MT0000030834,MT0000030834,Billie Holiday,Crazy He Calls Me,Q4,restored,True,True,True,-1
+MT0000038502,MT0000038502,The End,Fetesque,Q2,restored,True,True,True,-1
+MT0000048600,MT0000048600,Elvis Presley,"Green, Green Grass of Home",Q4,restored,True,True,True,-1
+MT0000063684,MT0000063684,The Byrds,You Ain't Goin' Nowhere,Q4,restored,True,True,True,-1
+MT0000066421,MT0000066421,Freddy Fender,Talk to Me,Q4,restored,True,True,True,-1
+MT0000089238,MT0000089238,House of Pain,Salutations,Q2,restored,True,True,True,-1
+MT0000089410,MT0000089410,Marvin Gaye,The Shadow of Your Smile,Q4,restored,True,True,True,-1
+MT0000103049,MT0000103049,Patsy Cline,Just a Closer Walk With Thee,Q4,restored,True,True,True,-1
+MT0000117176,MT0000117176,Duke Ellington,Stardust,Q4,restored,True,True,True,-1
+MT0000133200,MT0000133200,Deftones,Rats!Rats!Rats!,Q2,restored,True,True,True,-1
+MT0000144160,MT0000144160,The Bellamy Brothers,It's So Close to Christmas (And I'm So Far from Home),Q4,restored,True,True,True,-1
+MT0000145509,MT0000145509,Ozzy Osbourne,Running Out of Time,Q2,restored,True,True,True,-1
+MT0000146284,MT0000146284,Willie Nelson,Willingly,Q4,restored,True,True,True,-1
+MT0000147182,MT0000147182,Steely Dan,Pearl of the Quarter,Q4,restored,True,True,True,-1
+MT0000164441,MT0000164441,The Stanley Brothers,Angel Band,Q4,restored,True,True,True,-1
+MT0000190640,MT0000190640,Tidfall,My Wrathful Eyes,Q2,restored,True,True,False,-1
+MT0000195705,MT0000195705,Jim Nabors,A Time for Us,Q4,restored,True,True,True,-1
+MT0000202045,MT0000202045,Bob Marley & the Wailers,Exodus,Q4,restored,True,True,True,-1
+MT0000216849,MT0000216849,Rebel Meets Rebel,Get Outta My Life,Q2,restored,True,True,True,-1
+MT0000218346,MT0000218346,Steven Curtis Chapman,Moment Made for Worshipping,Q4,restored,True,True,True,-1
+MT0000231442,MT0000231442,The Distillers,Sing Sing Death House,Q2,restored,True,True,True,-1
+MT0000231784,MT0000231784,D12,Words Are Weapons,Q2,restored,True,True,True,-1
+MT0000258646,MT0000258646,A.C.,I Sold Your Dog to a Chinese Restaurant,Q2,restored,True,True,False,-1
+MT0000265621,MT0000265621,Air,Universal Traveller,Q4,restored,True,True,True,-1
+MT0000270200,MT0000270200,Corey Hart,Sunglasses at Night 2003,Q2,restored,True,True,True,-1
+MT0000271970,MT0000271970,Lock Up,Slaughterhouse Ways,Q2,restored,True,True,False,-1
+MT0000273374,MT0000273374,Michael Rother,Happy-End,Q4,restored,True,True,True,-1
+MT0000277032,MT0000277032,Harry Belafonte,Day-O (Banana Boat Song),Q4,restored,True,True,True,-1
+MT0000283043,MT0000283043,Heavy Heavy Low Low,"Are You Okay, Kiddo?",Q2,restored,True,True,True,-1
+MT0000287606,MT0000287606,Rev. Gary Davis,I Am the True Vine,Q4,restored,True,True,True,-1
+MT0000292000,MT0000292000,112,Love Me,Q4,restored,True,True,True,-1
+MT0000316110,MT0000316110,KMFDM,Don't Blow Your Top,Q2,restored,True,True,True,-1
+MT0000318279,MT0000318279,Tony Bennett,Stella by Starlight,Q4,restored,True,True,True,-1
+MT0000321394,MT0000321394,Discharge,Does This System Work,Q2,restored,True,True,True,-1
+MT0000321824,MT0000321824,Jackie Wilson,Each Time (I Love You More),Q4,restored,True,True,True,-1
+MT0000335310,MT0000335310,Burl Ives,A Holly Jolly Christmas,Q4,restored,True,True,True,-1
+MT0000348553,MT0000348553,The Kingston Trio,Scotch & Soda,Q4,restored,True,True,True,-1
+MT0000370694,MT0000370694,Mississippi John Hurt,Shortnin' Bread,Q4,restored,True,True,True,-1
+MT0000380307,MT0000380307,Dean Martin,Canadian Sunset,Q4,restored,True,True,True,-1
+MT0000391566,MT0000391566,Brian Eno,Empty Landscape,Q4,restored,True,True,True,-1
+MT0000398595,MT0000398595,Sam Cooke,Touch the Hem of His Garment,Q4,restored,True,True,True,-1
+MT0000409922,MT0000409922,The Smashing Pumpkins,Crush,Q4,restored,True,True,True,-1
+MT0000421504,MT0000421504,Jim Nabors,More,Q4,restored,True,True,True,-1
+MT0000425270,MT0000425270,Ice Cube,How to Survive in South Central,Q2,restored,True,True,True,-1
+MT0000436815,MT0000436815,Jars of Clay,Love Song for a Savior,Q4,restored,True,True,True,-1
+MT0000447539,MT0000447539,Elvis Presley,O Come All Ye Faithful,Q4,restored,True,True,True,-1
+MT0000481304,MT0000481304,Ziggy Marley,Jah Will Be Done,Q4,restored,True,True,True,-1
+MT0000523576,MT0000523576,Bing Crosby,It's Beginning to Look a Lot Like Christmas,Q4,restored,True,True,True,-1
+MT0000526302,MT0000526302,Bob Marley,Redemption Song,Q4,restored,True,True,True,-1
+MT0000549945,MT0000549945,Ken Lane Singers,Silent Night,Q4,restored,True,True,False,-1
+MT0000550961,MT0000550961,John Denver,Four Strong Winds,Q4,restored,True,True,True,-1
+MT0000599398,MT0000599398,Pink Floyd,Chapter 24,Q4,restored,True,True,True,-1
+MT0000604234,MT0000604234,Manic Street Preachers,Of Walking Abortion,Q2,restored,True,True,True,-1
+MT0000630628,MT0000630628,Neil Young,Flags of Freedom,Q4,restored,True,True,True,-1
+MT0000633351,MT0000633351,Frank Sinatra,Not as a Stranger,Q4,restored,True,True,True,-1
+MT0000652082,MT0000652082,Burt Bacharach,What the World Needs Now is Love,Q4,restored,True,True,True,-1
+MT0000661847,MT0000661847,Vince Gill,Let There Be Peace on Earth,Q4,restored,True,True,True,-1
+MT0000666429,MT0000666429,Limp Bizkit,Eat You Alive,Q2,restored,True,True,True,-1
+MT0000694316,MT0000694316,Broken Bones,Cleansing,Q2,restored,True,True,False,-1
+MT0000707663,MT0000707663,Stan Getz,Girl From Ipanema,Q4,restored,True,True,True,-1
+MT0000724357,MT0000724357,Black Child,Worldwide Gangsta,Q2,restored,True,True,False,-1
+MT0000734482,MT0000734482,Bjï¿½rk,Desired Constellation,Q4,restored,True,True,False,-1
+MT0000735056,MT0000735056,Extol,Thrash Synergy,Q2,restored,True,True,True,-1
+MT0000741489,MT0000741489,Dimmu Borgir,Nocturnal Fear,Q2,restored,True,True,True,-1
+MT0000754511,MT0000754511,Moby,I'm Not Worried at All,Q4,restored,True,True,True,-1
+MT0000762097,MT0000762097,Bing Crosby,God Rest Ye Merry Gentleman,Q4,restored,True,True,True,-1
+MT0000775053,MT0000775053,Marianne Faithfull,Chords of Fame,Q4,restored,True,True,True,-1
+MT0000778102,MT0000778102,Trick Daddy,For the Thugs,Q2,restored,True,True,True,-1
+MT0000783307,MT0000783307,Tool,<c6>nema,Q2,restored,True,True,False,-1
+MT0000808227,MT0000808227,Reflux,The Sudden Realization...,Q2,restored,True,True,True,-1
+MT0000811092,MT0000811092,George Treadwell & His All-Stars,East of the Sun (And West of the Moon),Q4,restored,True,True,True,-1
+MT0000825920,MT0000825920,Doris Day,Christmas Song (Chestnuts Roasting on an Open Fire),Q4,restored,True,True,True,-1
+MT0000850957,MT0000850957,Red C,6 O'Clock News,Q2,restored,True,True,True,-1
+MT0000852582,MT0000852582,Pungent Stench,Apotemnophiliac,Q2,restored,True,True,True,-1
+MT0000863232,MT0000863232,Bob Marley,Adam and Eve,Q4,restored,True,True,True,-1
+MT0000874482,MT0000874482,Lamb of God,Redneck,Q2,restored,True,True,True,-1
+MT0000888329,MT0000888329,Bob Marley,Dreamland,Q4,restored,True,True,True,-1
+MT0000892306,MT0000892306,Reflux,Above the Pyramid and the Eye,Q2,restored,True,True,True,-1
+MT0000895003,MT0000895003,Barcode,For What It's Worth,Q2,restored,True,True,True,-1
+MT0000895905,MT0000895905,John Denver,Rocky Mountain Suite,Q4,restored,True,True,True,-1
+MT0000900995,MT0000900995,Ella Fitzgerald,You Go to My Head,Q4,restored,True,True,True,-1
+MT0000903225,MT0000903225,Eric Clapton,Hello Old Friend,Q4,restored,True,True,True,-1
+MT0000906888,MT0000906888,Merle Haggard,The Way I Am,Q4,restored,True,True,True,-1
+MT0000910270,MT0000910270,Bad Religion,New Leaf,Q2,restored,True,True,True,-1
+MT0000920227,MT0000920227,Pat Alger,We Shall Be Free,Q4,restored,True,True,False,-1
+MT0000927561,MT0000927561,Pink Floyd,Take Up Thy Stethoscope and Walk,Q2,restored,True,True,True,-1
+MT0000934613,MT0000934613,Lifetime,Knives Bats New Tats,Q2,restored,True,True,True,-1
+MT0000956340,MT0000956340,Xzibit,Break Yourself,Q2,restored,True,True,True,-1
+MT0000984023,MT0000984023,Vital Remains,Disciples of Hell,Q2,restored,True,True,True,-1
+MT0001020011,MT0001020011,"Harry Connick, Jr.",What Child Is This?,Q4,restored,True,True,True,-1
+MT0001042055,MT0001042055,Kenny Chesney,All I Want for Christmas Is a Real Good Tan,Q4,restored,True,True,True,-1
+MT0001043721,MT0001043721,Wu-Tang Clan,Wu-Tang Clan Ain't Nuthing Ta F' Wit,Q2,restored,True,True,True,-1
+MT0001101467,MT0001101467,Ludacris,Get Back,Q2,restored,True,True,True,-1
+MT0001106114,MT0001106114,Louis Armstrong,I Love Jazz,Q4,restored,True,True,True,-1
+MT0001116511,MT0001116511,Hï¿½sker Dï¿½,Target,Q2,restored,True,True,False,-1
+MT0001121577,MT0001121577,Point of Grace,Who Am I,Q4,restored,True,True,True,-1
+MT0001144930,MT0001144930,Eric Clapton,Believe in Life,Q4,restored,True,True,True,-1
+MT0001152165,MT0001152165,Kem,Love Calls,Q4,restored,True,True,True,-1
+MT0001168323,MT0001168323,Carla Thomas,All I Want for Christmas Is You,Q4,restored,True,True,True,-1
+MT0001183783,MT0001183783,Billie Holiday,Having Myself a Time,Q4,restored,True,True,True,-1
+MT0001227219,MT0001227219,Count Basie,How Long Blues,Q4,restored,True,True,True,-1
+MT0001230193,MT0001230193,Biohazard,Trap,Q2,restored,True,True,True,-1
+MT0001243097,MT0001243097,Alabama,Angels Among Us,Q4,restored,True,True,True,-1
+MT0001287647,MT0001287647,Riverboat Gamblers,Ice Water,Q2,restored,True,True,True,-1
+MT0001301827,MT0001301827,Etta James,Love Letters,Q4,restored,True,True,True,-1
+MT0001347462,MT0001347462,The Brothers Four,Try to Remember,Q4,restored,True,True,True,-1
+MT0001353828,MT0001353828,2Pac,Me Against the World,Q2,restored,True,True,True,-1
+MT0001361436,MT0001361436,Megadeth,The Killing Road,Q2,restored,True,True,True,-1
+MT0001368531,MT0001368531,Greg Brown,Cheapest Kind,Q4,restored,True,True,True,-1
+MT0001376988,MT0001376988,Crucifucks,Lights Over Baghdad,Q2,restored,True,True,True,-1
+MT0001377616,MT0001377616,Moby,Sleep Alone,Q4,restored,True,True,True,-1
+MT0001377742,MT0001377742,Pungent Stench,Fear the Grand Inquisitor,Q2,restored,True,True,True,-1
+MT0001380360,MT0001380360,Winter of Apokalypse,Solitary Winter Night,Q2,restored,True,True,False,-1
+MT0001383277,MT0001383277,50 Cent,Ski Mask Way,Q2,restored,True,True,True,-1
+MT0001436086,MT0001436086,Patti Page,I'll Never Smile Again,Q4,restored,True,True,True,-1
+MT0001473110,MT0001473110,Ol' Dirty Bastard,Gettin' High,Q2,restored,True,True,True,-1
+MT0001473158,MT0001473158,Snoop Dogg,Ride,Q2,restored,True,True,True,-1
+MT0001477169,MT0001477169,Roy Acuff,It Won't Be Long (Till I'll Be Leaving),Q4,restored,True,True,True,-1
+MT0001494812,MT0001494812,New Edition,Can You Stand the Rain,Q4,restored,True,True,True,-1
+MT0001511433,MT0001511433,Bobbie Nelson,O Little Town of Bethlehem,Q4,restored,True,True,True,-1
+MT0001515028,MT0001515028,Dolly Parton,She Believes in Me,Q4,restored,True,True,False,-1
+MT0001531906,MT0001531906,Sam Cooke,The Last Mile of the Way,Q4,restored,True,True,True,-1
+MT0001553573,MT0001553573,Within Reach,Silence = Death,Q2,restored,True,True,True,-1
+MT0001554870,MT0001554870,L7,Runnin' from the Law,Q2,restored,True,True,True,-1
+MT0001578777,MT0001578777,Judas Priest,Bullet Train,Q2,restored,True,True,True,-1
+MT0001590201,MT0001590201,Queensrï¿½che,Gonna Get Close to You,Q2,restored,True,True,True,-1
+MT0001595082,MT0001595082,Cradle of Filth,Tonight in Flames,Q2,restored,True,True,True,-1
+MT0001613887,MT0001613887,...And Oceans,Of Devilish Tongues,Q2,restored,True,True,True,-1
+MT0001615005,MT0001615005,Silverstein,Worlds Apart,Q2,restored,True,True,True,-1
+MT0001624303,MT0001624303,Rod Stewart,Thanks for the Memory,Q4,restored,True,True,True,-1
+MT0001641165,MT0001641165,LL Cool J,Mama Said Knock You Out,Q2,restored,True,True,True,-1
+MT0001642019,MT0001642019,Demonoid,Death,Q2,restored,True,True,True,-1
+MT0001648703,MT0001648703,Sonata Arctica,It Won't Fade,Q2,restored,True,True,True,-1
+MT0001653728,MT0001653728,Johnny Cash,(There'll Be) Peace in the Valley,Q4,restored,True,True,True,-1
+MT0001699798,MT0001699798,Mark Knopfler,Sailing to Philadelphia,Q4,restored,True,True,True,-1
+MT0001710592,MT0001710592,Cradle of Filth,Lovesick for Mina,Q2,restored,True,True,True,-1
+MT0001729778,MT0001729778,Jennifer Lopez,The One,Q4,restored,True,True,True,-1
+MT0001738256,MT0001738256,Agnostic Front,Price You Pay,Q2,restored,True,True,True,-1
+MT0001766004,MT0001766004,Nuclear Assault,Discharged Reason,Q2,restored,True,True,True,-1
+MT0001801454,MT0001801454,DJ Paul,You Scared,Q2,restored,True,True,True,-1
+MT0001832838,MT0001832838,Sinï¿½ad O'Connor,This Is to Mother You,Q4,restored,True,True,False,-1
+MT0001835551,MT0001835551,Faith No More,Crack Hitler,Q2,restored,True,True,True,-1
+MT0001852290,MT0001852290,Pungent Stench,Same Shit - Different Asshole,Q2,restored,True,True,True,-1
+MT0001889075,MT0001889075,The D.O.C.,The Grand Finale,Q2,restored,True,True,True,-1
+MT0001927474,MT0001927474,Regina Belle,A Whole New World,Q4,restored,True,True,True,-1
+MT0001927921,MT0001927921,A.C.,Being Ignorant Is Awesome,Q2,restored,True,True,False,-1
+MT0001934410,MT0001934410,A.C.,You Play on a Softball Team,Q2,restored,True,True,False,-1
+MT0001938929,MT0001938929,D.R.I.,"Stupid, Stupid War",Q2,restored,True,True,True,-1
+MT0001942272,MT0001942272,Jim Brickman,Simple Things,Q4,restored,True,True,True,-1
+MT0001943830,MT0001943830,Johnny Cash,The Way Worn Traveler,Q4,restored,True,True,True,-1
+MT0001962373,MT0001962373,Void,Authority,Q2,restored,True,True,True,-1
+MT0001963447,MT0001963447,Moonspell,Tenebrarum Oratorim (Andamento I),Q2,restored,True,True,False,-1
+MT0001967655,MT0001967655,Jerry Jeff Walker,Mississippi You're on My Mind,Q4,restored,True,True,True,-1
+MT0001974130,MT0001974130,Easy Rider,Wormwood,Q2,restored,True,True,True,-1
+MT0001978806,MT0001978806,A.C.,You Are an Orphan,Q2,restored,True,True,False,-1
+MT0001992879,MT0001992879,Megadeth,Blood of Heroes,Q2,restored,True,True,True,-1
+MT0001993588,MT0001993588,Barcode,Showdown,Q2,restored,True,True,True,-1
+MT0002024101,MT0002024101,The Bronx,Kill My Friends,Q2,restored,True,True,True,-1
+MT0002024741,MT0002024741,Smokey Robinson,One Heartbeat,Q4,restored,True,True,True,-1
+MT0002054074,MT0002054074,Amy Grant,Like I Love You,Q4,restored,True,True,True,-1
+MT0002131125,MT0002131125,Raised Fist,Dedication,Q2,restored,True,True,True,-1
+MT0002132088,MT0002132088,Mariah Carey,Fourth of July,Q4,restored,True,True,True,-1
+MT0002169629,MT0002169629,Lost in Tears,Soul in Flames,Q2,restored,True,True,True,-1
+MT0002193996,MT0002193996,Aaron Neville,It's All Right,Q4,restored,True,True,True,-1
+MT0002216668,MT0002216668,Diana Ross,Endless Love,Q4,restored,True,True,True,-1
+MT0002238737,MT0002238737,Chris Rea,Nothings Happening by The,Q4,restored,True,True,True,-1
+MT0002252353,MT0002252353,Gravediggaz,From the Dark Side,Q2,restored,True,True,True,-1
+MT0002272314,MT0002272314,The Fall,War,Q2,restored,True,True,True,-1
+MT0002298774,MT0002298774,Dimmu Borgir,Hybrid Stigmata-The Apostasy,Q2,restored,True,True,True,-1
+MT0002316145,MT0002316145,Ice-T,Colors,Q2,restored,True,True,True,-1
+MT0002337555,MT0002337555,The Fall,Middle Class Revolt,Q2,restored,True,True,True,-1
+MT0002342346,MT0002342346,The Sleeping,Don't Hold Back,Q2,restored,True,True,True,-1
+MT0002355423,MT0002355423,Tracy Chapman,Unsung Psalm,Q4,restored,True,True,True,-1
+MT0002359628,MT0002359628,Heart,Dog & Butterfly,Q4,restored,True,True,True,-1
+MT0002372242,MT0002372242,Dr. Dre,A Nigga Witta Gun,Q2,restored,True,True,True,-1
+MT0002379942,MT0002379942,Dismember,Soul Devourer,Q2,restored,True,True,True,-1
+MT0002396250,MT0002396250,Babes in Toyland,Sometimes,Q2,restored,True,True,True,-1
+MT0002397625,MT0002397625,Herb Alpert,"Promises, Promises",Q4,restored,True,True,False,-1
+MT0002399275,MT0002399275,D.R.I.,Broke,Q2,restored,True,True,True,-1
+MT0002438908,MT0002438908,Sam Cooke,Were You There?,Q4,restored,True,True,True,-1
+MT0002515172,MT0002515172,Ella Fitzgerald,O Little Town of Bethlehem,Q4,restored,True,True,True,-1
+MT0002549944,MT0002549944,P.O.S,The Kill in Me,Q2,restored,True,True,True,-1
+MT0002591418,MT0002591418,Jim Brickman,By Heart,Q4,restored,True,True,True,-1
+MT0002621498,MT0002621498,Dimmu Borgir,Architecture of a Genocidal Nature,Q2,restored,True,True,True,-1
+MT0002638821,MT0002638821,Heart,Love Alive,Q4,restored,True,True,True,-1
+MT0002655864,MT0002655864,Rage Against the Machine,Vietnow,Q2,restored,True,True,True,-1
+MT0002659854,MT0002659854,Lonestar,Reason for the Season,Q4,restored,True,True,True,-1
+MT0002698827,MT0002698827,Johnny Cash,The Lily of the Valley,Q4,restored,True,True,True,-1
+MT0002711792,MT0002711792,Dismember,Skinfather,Q2,restored,True,True,True,-1
+MT0002716927,MT0002716927,Billy Bragg,California Stars,Q4,restored,True,True,True,-1
+MT0002737189,MT0002737189,Beastie Boys,Time for Livin',Q2,restored,True,True,True,-1
+MT0002739845,MT0002739845,Hï¿½sker Dï¿½,Everything Falls Apart,Q2,restored,True,True,False,-1
+MT0002761408,MT0002761408,Lost in Tears,Beauty from the Past,Q2,restored,True,True,True,-1
+MT0002803746,MT0002803746,Lena Horne,Tomorrow Mountain,Q4,restored,True,True,True,-1
+MT0002842988,MT0002842988,Megadeth,Train of Consequences,Q2,restored,True,True,True,-1
+MT0002846256,MT0002846256,Cï¿½line Dion,Miracle,Q4,restored,True,True,False,-1
+MT0002859848,MT0002859848,Jim Brickman,Your Love,Q4,restored,True,True,True,-1
+MT0002875103,MT0002875103,Lifetime,I Like You Ok,Q2,restored,True,True,True,-1
+MT0002889321,MT0002889321,Malevolent Creation,Tyranic Oppression,Q2,restored,True,True,True,-1
+MT0002920876,MT0002920876,Jimmy Buffett,Tonight I Just Need My Guitar,Q4,restored,True,True,True,-1
+MT0002939380,MT0002939380,Rage Against the Machine,Without a Face,Q2,restored,True,True,True,-1
+MT0002949712,MT0002949712,Cavalera Conspiracy,Inflikted,Q2,restored,True,True,True,-1
+MT0002954708,MT0002954708,Downset,Eyes Shut Tight,Q2,restored,True,True,True,-1
+MT0002960288,MT0002960288,Dolly Parton,He's Alive,Q4,restored,True,True,True,-1
+MT0002969144,MT0002969144,Ella Fitzgerald,All Through the Night,Q4,restored,True,True,True,-1
+MT0002980543,MT0002980543,The Pogues,Old Main Drag,Q4,restored,True,True,True,-1
+MT0003008724,MT0003008724,Biohazard,The Fire Burns Inside,Q2,restored,True,True,True,-1
+MT0003012633,MT0003012633,Davy Jones,Misty,Q4,restored,True,True,False,-1
+MT0003019852,MT0003019852,Agnostic Front,My Life,Q2,restored,True,True,True,-1
+MT0003025046,MT0003025046,Cï¿½line Dion,Beautiful Boy,Q4,restored,True,True,True,-1
+MT0003028265,MT0003028265,The Dominoes,Save a Bread,Q4,restored,True,True,False,-1
+MT0003041246,MT0003041246,Godsmack,Straight Out of Line,Q2,restored,True,True,True,-1
+MT0003085195,MT0003085195,Da Lench Mob,Ain't Got No Class,Q2,restored,True,True,True,-1
+MT0003094118,MT0003094118,Redman,Suicide,Q2,restored,True,True,True,-1
+MT0003102331,MT0003102331,Bruce Springsteen,The Fever,Q4,restored,True,True,True,-1
+MT0003106472,MT0003106472,Da Lench Mob,Lost in Tha System,Q2,restored,True,True,True,-1
+MT0003124476,MT0003124476,A.C.,Tim Is Gay,Q2,restored,True,True,False,-1
+MT0003146944,MT0003146944,Willie Nelson,Just a Closer Walk With Thee,Q4,restored,True,True,True,-1
+MT0003148189,MT0003148189,Sizzla,Only Jah Alone,Q4,restored,True,True,True,-1
+MT0003163405,MT0003163405,Secret Garden,Aria,Q4,restored,True,True,True,-1
+MT0003209662,MT0003209662,...And Oceans,White Synthetic Noise,Q2,restored,True,True,True,-1
+MT0003213617,MT0003213617,Robert Cray,Got to Make a Comeback,Q4,restored,True,True,True,-1
+MT0003224500,MT0003224500,Seether,Fallen,Q2,restored,True,True,True,-1
+MT0003228768,MT0003228768,James Cotton,Love Me or Leave Me,Q4,restored,True,True,True,-1
+MT0003237550,MT0003237550,A Frames,Black Forest II,Q2,restored,True,True,True,-1
+MT0003262589,MT0003262589,Pennywise,Nothing,Q2,restored,True,True,True,-1
+MT0003264792,MT0003264792,Nelly,N Dey Say,Q4,restored,True,True,True,-1
+MT0003287170,MT0003287170,Mahalia Jackson,The Lord's Prayer,Q4,restored,True,True,True,-1
+MT0003287931,MT0003287931,Kenny G,You Make Me Believe,Q4,restored,True,True,True,-1
+MT0003294608,MT0003294608,Samael,To Our Martyrs,Q2,restored,True,True,True,-1
+MT0003309945,MT0003309945,Slayer,Crypts of Eternity,Q2,restored,True,True,True,-1
+MT0003315880,MT0003315880,Circle Jerks,What's Your Problem,Q2,restored,True,True,True,-1
+MT0003326925,MT0003326925,Gorilla Biscuits,Big Mouth,Q2,restored,True,True,True,-1
+MT0003336800,MT0003336800,Crumbsuckers,Shot Down,Q2,restored,True,True,True,-1
+MT0003337396,MT0003337396,Misconduct,Fight Back,Q2,restored,True,True,True,-1
+MT0003353602,MT0003353602,Broken Bones,State of Mind,Q2,restored,True,True,False,-1
+MT0003389088,MT0003389088,Alan Jackson,That'd Be Alright,Q4,restored,True,True,True,-1
+MT0003421433,MT0003421433,Al B. Sure!,Killing Me Softly,Q4,restored,True,True,True,-1
+MT0003444822,MT0003444822,The Distillers,Hate Me,Q2,restored,True,True,True,-1
+MT0003462877,MT0003462877,Against All Authority,All Fall Down,Q2,restored,True,True,True,-1
+MT0003473344,MT0003473344,Chicken Soup,Candle on the Water,Q4,restored,True,True,False,-1
+MT0003482336,MT0003482336,Youth Brigade,Brigade Song,Q2,restored,True,True,True,-1
+MT0003510796,MT0003510796,Del the Funky Homosapien,Rock the House [Edit],Q4,restored,True,True,False,-1
+MT0003517837,MT0003517837,Sweet,You're Not Wrong for Loving Me,Q4,restored,True,True,True,-1
+MT0003539442,MT0003539442,Extol,Nihilism 2002,Q2,restored,True,True,True,-1
+MT0003597979,MT0003597979,Howlin' Wolf,Three Hundred Pounds of Joy,Q4,restored,True,True,True,-1
+MT0003612742,MT0003612742,Saliva,Click Click Boom,Q2,restored,True,True,True,-1
+MT0003630870,MT0003630870,Geto Boys,Talkin' Loud Ain't Sayin' Nothin',Q2,restored,True,True,False,-1
+MT0003655884,MT0003655884,Fred Astaire,The Way You Look Tonight,Q4,restored,True,True,True,-1
+MT0003659365,MT0003659365,Lovehatehero,Amity,Q2,restored,True,True,True,-1
+MT0003728288,MT0003728288,...And Oceans,Odious & Devious,Q2,restored,True,True,True,-1
+MT0003732702,MT0003732702,Lena Horne,If You Can Dream,Q4,restored,True,True,True,-1
+MT0003740052,MT0003740052,Kirk Franklin,Kingdom Come,Q4,restored,True,True,True,-1
+MT0003759483,MT0003759483,Page France,Bridge,Q4,restored,True,True,True,-1
+MT0003762339,MT0003762339,Darkane,Fading Dimensions,Q2,restored,True,True,True,-1
+MT0003770678,MT0003770678,Randy Travis,Running Blind,Q4,restored,True,True,True,-1
+MT0003774577,MT0003774577,C-Murder,Duck & Run,Q2,restored,True,True,True,-1
+MT0003782002,MT0003782002,Pungent Stench,Mortuary Love Affair,Q2,restored,True,True,True,-1
+MT0003821577,MT0003821577,Agathodaimon,Paradise Beyond,Q2,restored,True,True,True,-1
+MT0003837569,MT0003837569,Living Sacrifice,Separation,Q2,restored,True,True,True,-1
+MT0003861331,MT0003861331,Montell Jordan,Somethin' 4 da Honeyz,Q4,restored,True,True,True,-1
+MT0003868349,MT0003868349,Bonnie Raitt,Wherever You May Be,Q4,restored,True,True,True,-1
+MT0003881997,MT0003881997,Das EFX,Somebody Told Me,Q2,restored,True,True,True,-1
+MT0003898980,MT0003898980,The Ray Charles Singers,There's No Place Like Home for the Holidays,Q4,restored,True,True,False,-1
+MT0003909575,MT0003909575,The Pogues,I'm a Man You Don't Meet Every Day,Q4,restored,True,True,True,-1
+MT0003922883,MT0003922883,Aretha Franklin,This Girl's In Love with You,Q4,restored,True,True,True,-1
+MT0003968586,MT0003968586,...And Oceans,Postfuturistika,Q2,restored,True,True,True,-1
+MT0003979876,MT0003979876,Pungent Stench,Suffer the Little Children to Come Unto Me,Q2,restored,True,True,True,-1
+MT0004012938,MT0004012938,One Man Army and the Undead Quartet,Nightmare in Ashes and Blood,Q2,restored,True,True,False,-1
+MT0004068560,MT0004068560,Demonoid,Firestorms,Q2,restored,True,True,True,-1
+MT0004072079,MT0004072079,Youth Brigade,How Can We Live Like This,Q2,restored,True,True,True,-1
+MT0004098601,MT0004098601,Joan Baez,Isaac & Abraham,Q4,restored,True,True,True,-1
+MT0004156130,MT0004156130,Stina Nordenstam,Memories of a Colour,Q4,restored,True,True,True,-1
+MT0004180568,MT0004180568,The Beach Boys,The Air That I Breathe,Q4,restored,True,True,False,-1
+MT0004197514,MT0004197514,The Roots,Panic!!!!!,Q2,restored,True,True,True,-1
+MT0004219321,MT0004219321,Johnny Cash,I Will Miss You When You Go,Q4,restored,True,True,True,-1
+MT0004254228,MT0004254228,Megadeth,Moto Psycho,Q2,restored,True,True,True,-1
+MT0004256890,MT0004256890,Janet Jackson,Let's Wait Awhile,Q4,restored,True,True,True,-1
+MT0004262978,MT0004262978,Judy Garland,Over the Rainbow,Q4,restored,True,True,True,-1
+MT0004352726,MT0004352726,Randy Travis,Pick Up the Oars and Row,Q4,restored,True,True,True,-1
+MT0004362501,MT0004362501,Bob Marley,Ten Commandments of Love,Q4,restored,True,True,False,-1
+MT0004414074,MT0004414074,Extol,Emancipation,Q2,restored,True,True,True,-1
+MT0004447086,MT0004447086,One Man Army and the Undead Quartet,Such a Sick Boy,Q2,restored,True,True,True,-1
+MT0004459450,MT0004459450,U.K. Subs,War on the Pentagon,Q2,restored,True,True,True,-1
+MT0004511265,MT0004511265,Refused,This Trust Will Kill Again,Q2,restored,True,True,True,-1
+MT0004525980,MT0004525980,Cher,You Take It All,Q4,restored,True,True,True,-1
+MT0004542745,MT0004542745,Dave Brubeck,Trolley Song,Q4,restored,True,True,True,-1
+MT0004550458,MT0004550458,Woody Guthrie,"Whoopie-Ti-Yi-Yo, Get Along Little Dogies",Q4,restored,True,True,True,-1
+MT0004558461,MT0004558461,Crucifucks,Artificial Girl,Q2,restored,True,True,True,-1
+MT0004645468,MT0004645468,Raunchy,09-May,Q2,restored,True,True,False,-1
+MT0004674397,MT0004674397,Reverend William Burk,Who Is tha Man,Q2,restored,True,True,True,-1
+MT0004725201,MT0004725201,Ella Fitzgerald,I Didn't Know What Time It Was,Q4,restored,True,True,True,-1
+MT0004739956,MT0004739956,Cradle of Filth,Dirge Inferno,Q2,restored,True,True,True,-1
+MT0004754115,MT0004754115,Aretha Franklin,Don't Let Me Lose This Dream,Q4,restored,True,True,True,-1
+MT0004758223,MT0004758223,Nelson Riddle,Put Your Dreams Away,Q4,restored,True,True,True,-1
+MT0004759588,MT0004759588,Darkane,Impure Perfection,Q2,restored,True,True,True,-1
+MT0004798504,MT0004798504,Negative Approach,Dead Stop,Q2,restored,True,True,True,-1
+MT0004811602,MT0004811602,Demonoid,Wargods,Q2,restored,True,True,True,-1
+MT0004836526,MT0004836526,Eminem,Mosh,Q2,restored,True,True,True,-1
+MT0004861138,MT0004861138,50 Cent,U Not Like Me,Q2,restored,True,True,True,-1
+MT0004864453,MT0004864453,Jimmy Buffett,"Breathe in, Breathe Out, Move On",Q4,restored,True,True,True,-1
+MT0004866559,MT0004866559,Method Man,Shoot on Sight (S.O.S.),Q2,restored,True,True,True,-1
+MT0004867185,MT0004867185,Vybz Kartel,Badda Dan Dem,Q2,restored,True,True,True,-1
+MT0004872217,MT0004872217,Barcode,Make My Day,Q2,restored,True,True,True,-1
+MT0004882280,MT0004882280,Artificial Peace,Wasteland,Q2,restored,True,True,True,-1
+MT0004925844,MT0004925844,Sarah McLachlan,Have Yourself a Merry Little Christmas,Q4,restored,True,True,True,-1
+MT0004948855,MT0004948855,Madball,Lockdown,Q2,restored,True,True,True,-1
+MT0004961409,MT0004961409,Western Addiction,When a Good Friend Attacks,Q2,restored,True,True,True,-1
+MT0004962647,MT0004962647,Sarah McLachlan,In the Bleak Mid Winter,Q4,restored,True,True,True,-1
+MT0005026798,MT0005026798,Pungent Stench,"Loot, Shoot, Electrocute",Q2,restored,True,True,True,-1
+MT0005039941,MT0005039941,The D.O.C.,No One Can Do It Better,Q2,restored,True,True,True,-1
+MT0005113916,MT0005113916,Louis Armstrong,Life Is So Peculiar,Q4,restored,True,True,True,-1
+MT0005118426,MT0005118426,Nat King Cole,Little Girl,Q4,restored,True,True,True,-1
+MT0005157804,MT0005157804,Shirley Caesar,He's Got His Eye on You,Q4,restored,True,True,False,-1
+MT0005158273,MT0005158273,Dennis Brown,Baby Don't Do It,Q4,restored,True,True,True,-1
+MT0005171537,MT0005171537,Barcode,Fanatics,Q2,restored,True,True,True,-1
+MT0005198745,MT0005198745,Hamada,Ferret & Featherbird,Q4,restored,True,True,False,-1
+MT0005202791,MT0005202791,Extol,Scrape the Surface,Q2,restored,True,True,True,-1
+MT0005223794,MT0005223794,Megadeth,The World Needs a Hero,Q2,restored,True,True,True,-1
+MT0005243931,MT0005243931,Dissection,Anti Christ,Q2,restored,True,True,True,-1
+MT0005272837,MT0005272837,Bob Dylan,You're Gonna Quit Me,Q4,restored,True,True,True,-1
+MT0005285696,MT0005285696,Cï¿½line Dion,Sleep Tight,Q4,restored,True,True,True,-1
+MT0005286165,MT0005286165,Silverstein,My Disaster,Q2,restored,True,True,True,-1
+MT0005287506,MT0005287506,Within Reach,Rentboy,Q2,restored,True,True,True,-1
+MT0005319891,MT0005319891,Dismember,Soon to Be Dead,Q2,restored,True,True,True,-1
+MT0005344437,MT0005344437,Stevie Wonder,Send One Your Love,Q4,restored,True,True,True,-1
+MT0005411969,MT0005411969,SNFU,Cannibal Cafe,Q2,restored,True,True,True,-1
+MT0005422349,MT0005422349,Red Norvo Quintet,Come Fly With Me,Q4,restored,True,True,True,-1
+MT0005425879,MT0005425879,Dave McKenna,Thanks for the Memory,Q4,restored,True,True,True,-1
+MT0005431678,MT0005431678,Das EFX,Dedicated,Q2,restored,True,True,True,-1
+MT0005443513,MT0005443513,Ken Lane Singers,Christmas Dreaming (A Little Early This Year),Q4,restored,True,True,False,-1
+MT0005497233,MT0005497233,Ja Rule,Kill 'Em All,Q2,restored,True,True,True,-1
+MT0005515169,MT0005515169,Orange 9mm,Feel It,Q2,restored,True,True,True,-1
+MT0005540023,MT0005540023,Roky Erickson,The Beast,Q2,restored,True,True,True,-1
+MT0005550288,MT0005550288,Biohazard,In Vain,Q2,restored,True,True,True,-1
+MT0005556630,MT0005556630,Frank Sinatra,When You Awake,Q4,restored,True,True,True,-1
+MT0005567133,MT0005567133,Mastodon,Blood and Thunder,Q2,restored,True,True,True,-1
+MT0005638160,MT0005638160,Lamb of God,Walk with Me in Hell,Q2,restored,True,True,True,-1
+MT0005642770,MT0005642770,10 Fold B-Low,...to Carry On,Q2,restored,True,True,True,-1
+MT0005652563,MT0005652563,SNFU,Victums of the Womanizer,Q2,restored,True,True,True,-1
+MT0005673020,MT0005673020,Against Me!,Justin,Q2,restored,True,True,True,-1
+MT0005675358,MT0005675358,Fireside,Backwards Over Germany,Q2,restored,True,True,True,-1
+MT0005695311,MT0005695311,Martine McCutcheon,Perfect Moment,Q4,restored,True,True,True,-1
+MT0005707044,MT0005707044,The Five Blind Boys of Alabama,Reminiscing,Q4,restored,True,True,True,-1
+MT0005715379,MT0005715379,Nanci Griffith,Never Mind,Q4,restored,True,True,True,-1
+MT0005725657,MT0005725657,Metallica,Last Caress/Green Hell,Q2,restored,True,True,True,-1
+MT0005751512,MT0005751512,Imperial,With Blood Comes Cleansing,Q2,restored,True,True,False,-1
+MT0005756784,MT0005756784,Black Child,The I.N.C. Is Back,Q2,restored,True,True,False,-1
+MT0005775235,MT0005775235,Willie Nelson,Santa Claus Is Coming to Town,Q4,restored,True,True,True,-1
+MT0005804191,MT0005804191,Toots & the Maytals,Daddy's Home,Q4,restored,True,True,True,-1
+MT0005822671,MT0005822671,Eyehategod,Left to Starve,Q2,restored,True,True,True,-1
+MT0005826176,MT0005826176,The Prodigy,Voodoo People,Q2,restored,True,True,True,-1
+MT0005827376,MT0005827376,Marvin Gaye,I Want You,Q4,restored,True,True,True,-1
+MT0005830128,MT0005830128,Cassie,Kiss Me,Q4,restored,True,True,True,-1
+MT0005850999,MT0005850999,Bob Marley,Why Should I,Q4,restored,True,True,False,-1
+MT0005863380,MT0005863380,Percy Faith,Theme,Q4,restored,True,True,True,-1
+MT0005884980,MT0005884980,Il Divo,O Holy Night,Q4,restored,True,True,True,-1
+MT0005959692,MT0005959692,Joan of Arc,Apocalypse Politics,Q4,restored,True,True,True,-1
+MT0006001707,MT0006001707,New Model Army,Ambition,Q2,restored,True,True,True,-1
+MT0006007936,MT0006007936,Public Enemy,Welcome to the Terrordome,Q2,restored,True,True,True,-1
+MT0006037085,MT0006037085,Willie Nelson,Pretty Paper,Q4,restored,True,True,True,-1
+MT0006044445,MT0006044445,Randy Travis,The Unclouded Day,Q4,restored,True,True,True,-1
+MT0006067841,MT0006067841,Misconduct,Never Again,Q2,restored,True,True,True,-1
+MT0006115121,MT0006115121,Neil Young,California Sunset,Q4,restored,True,True,True,-1
+MT0006129774,MT0006129774,Fred E. Ahlert,The Moon Was Yellow and the Night Was Young,Q4,restored,True,True,False,-1
+MT0006137300,MT0006137300,Sam Cooke,How Far Am I from Canaan?,Q4,restored,True,True,True,-1
+MT0006157839,MT0006157839,Therapy?,Not in Any Name,Q2,restored,True,True,True,-1
+MT0006181559,MT0006181559,Louis Armstrong,Christmas Night in Harlem,Q4,restored,True,True,True,-1
+MT0006256204,MT0006256204,Megadeth,FFF,Q2,restored,True,True,True,-1
+MT0006324704,MT0006324704,Brian Wilson,Fairy Tale,Q4,restored,True,True,True,-1
+MT0006348382,MT0006348382,Joe Nichols,All Good Things,Q4,restored,True,True,True,-1
+MT0006356406,MT0006356406,Megadeth,Sin,Q2,restored,True,True,True,-1
+MT0006365604,MT0006365604,8Ball and MJG,Armed Robbery,Q2,restored,True,True,True,-1
+MT0006409530,MT0006409530,Megadeth,Use the Man,Q2,restored,True,True,True,-1
+MT0006475078,MT0006475078,Dean Martin,You're the Right One,Q4,restored,True,True,True,-1
+MT0006484633,MT0006484633,The Forsaken,A Time to Die,Q2,restored,True,True,True,-1
+MT0006487635,MT0006487635,Godgory,Crimson Snow,Q2,restored,True,True,True,-1
+MT0006497092,MT0006497092,Add N to (X),We Are Add N to X,Q2,restored,True,True,True,-1
+MT0006510599,MT0006510599,7 Year Bitch,Dead Men Don't Rape,Q2,restored,True,True,True,-1
+MT0006531857,MT0006531857,Melechesh,Of Mercury and Mercury,Q2,restored,True,True,True,-1
+MT0006545202,MT0006545202,The Forsaken,Glitches Will Tell,Q2,restored,True,True,True,-1
+MT0006552038,MT0006552038,Cryptopsy,Keeping the Cadaver Dogs Busy,Q2,restored,True,True,True,-1
+MT0006553914,MT0006553914,The Futureheads,Fit But You Know It,Q2,restored,True,True,True,-1
+MT0006559667,MT0006559667,Force of Evil,Mindbreaker,Q2,restored,True,True,True,-1
+MT0006573563,MT0006573563,Scar Culture,Phased,Q2,restored,True,True,True,-1
+MT0006587819,MT0006587819,Luka Bloom,Before Sleep Comes,Q4,restored,True,True,True,-1
+MT0006641042,MT0006641042,The Forsaken,First Weapon of Choice,Q2,restored,True,True,True,-1
+MT0006683265,MT0006683265,Melechesh,Secrets of Sumerian Sphynxology,Q2,restored,True,True,True,-1
+MT0006695707,MT0006695707,Avenged Sevenfold,Beast and the Harlot,Q2,restored,True,True,True,-1
+MT0006746691,MT0006746691,Disturbed,Voices,Q2,restored,True,True,True,-1
+MT0006751087,MT0006751087,Disturbed,Droppin' Plates,Q2,restored,True,True,True,-1
+MT0006761058,MT0006761058,Luther Vandross,Think About You,Q4,restored,True,True,True,-1
+MT0006761971,MT0006761971,Scarface,Mac and Brad,Q2,restored,True,True,False,-1
+MT0006784451,MT0006784451,Coldseed,At Last,Q2,restored,True,True,True,-1
+MT0006788512,MT0006788512,Cryptopsy,Angelskingarden,Q2,restored,True,True,True,-1
+MT0006790347,MT0006790347,Dismember,Enslaved of Bitterness,Q2,restored,True,True,True,-1
+MT0006795758,MT0006795758,DMX,What's My Name?,Q2,restored,True,True,True,-1
+MT0006798861,MT0006798861,Coldseed,Five More to Fix,Q2,restored,True,True,True,-1
+MT0006800841,MT0006800841,Ja Rule,Between Me and You,Q2,restored,True,True,True,-1
+MT0006806145,MT0006806145,Soulfly,I and I,Q2,restored,True,True,True,-1
+MT0006810990,MT0006810990,Youth Brigade,Care,Q2,restored,True,True,True,-1
+MT0006832360,MT0006832360,Force of Evil,The Calling,Q2,restored,True,True,True,-1
+MT0006839715,MT0006839715,Van Hunt,The Night Is Young,Q4,restored,True,True,True,-1
+MT0006846075,MT0006846075,Nat King Cole,Caravan,Q4,restored,True,True,True,-1
+MT0006933170,MT0006933170,Unwritten Law,F.I.G.H.T.,Q2,restored,True,True,True,-1
+MT0006939177,MT0006939177,Onyx,Phat ('N' All Dat),Q2,restored,True,True,True,-1
+MT0006955716,MT0006955716,Josh Groban,Little Drummer Boy,Q4,restored,True,True,True,-1
+MT0006983241,MT0006983241,Alvin & the Chipmunks,Rudolph the Red-Nosed Reindeer,Q4,restored,True,True,True,-1
+MT0006991912,MT0006991912,Count Basie,I've Got a Crush on You,Q4,restored,True,True,False,-1
+MT0007039082,MT0007039082,Jars of Clay,Five Candles (You Were There),Q4,restored,True,True,True,-1
+MT0007043504,MT0007043504,Onyx,Bichasniguz,Q2,restored,True,True,True,-1
+MT0007051188,MT0007051188,Kanye West,I'll Fly Away,Q4,restored,True,True,True,-1
+MT0007053424,MT0007053424,Pharoah Sanders,Hum-Allah-Hum-Allah-Hum Allah,Q4,restored,True,True,True,-1
+MT0007058512,MT0007058512,Alastis,Revenge,Q2,restored,True,True,True,-1
+MT0007064420,MT0007064420,Frank Sinatra,You Brought a New Kind of Love to Me,Q4,restored,True,True,True,-1
+MT0007072992,MT0007072992,Peggy Lee,I've Got the World on a String,Q4,restored,True,True,True,-1
+MT0007075838,MT0007075838,Rage Against the Machine,Sleep Now in the Fire,Q2,restored,True,True,True,-1
+MT0007087238,MT0007087238,Alvin & the Chipmunks,Christmas Time (Greensleeves),Q4,restored,True,True,False,-1
+MT0007102997,MT0007102997,Art Pepper,You'd Be So Nice to Come Home To,Q4,restored,True,True,True,-1
+MT0007107079,MT0007107079,Nicole C. Mullen,"O Come, O Come, Emmanuel",Q4,restored,True,True,True,-1
+MT0007109938,MT0007109938,Eminem,Bad Influence,Q2,restored,True,True,True,-1
+MT0007127869,MT0007127869,Rage Against the Machine,Voice of the Voiceless,Q2,restored,True,True,True,-1
+MT0007164275,MT0007164275,Machine Head,American High,Q2,restored,True,True,True,-1
+MT0007199330,MT0007199330,Michael W. Smith,Let It Rain,Q4,restored,True,True,True,-1
+MT0007210245,MT0007210245,Rage Against the Machine,Mic Check,Q2,restored,True,True,True,-1
+MT0007267489,MT0007267489,The Statler Brothers,Fallin' in Love,Q4,restored,True,True,True,-1
+MT0007269020,MT0007269020,Watch Them Die,Sadist Ways,Q2,restored,True,True,True,-1
+MT0007337206,MT0007337206,Rapeman,Marmoset,Q2,restored,True,True,True,-1
+MT0007340697,MT0007340697,Babes in Toyland,Boto (W) Rap,Q2,restored,True,True,True,-1
+MT0007349422,MT0007349422,Ice Cube,Chrome & Paint,Q2,restored,True,True,True,-1
+MT0007353661,MT0007353661,Art Garfunkel,The Thread,Q4,restored,True,True,True,-1
+MT0007356476,MT0007356476,Bing Crosby,All the Things You Are,Q4,restored,True,True,False,-1
+MT0007379700,MT0007379700,Babes in Toyland,You're Right,Q2,restored,True,True,True,-1
+MT0007393408,MT0007393408,Killing Joke,Fun and Games,Q2,restored,True,True,True,-1
+MT0007413949,MT0007413949,Divine Empire,Tribulation,Q2,restored,True,True,True,-1
+MT0007423667,MT0007423667,Misery Signals,In Summary of What I Am,Q2,restored,True,True,True,-1
+MT0007442223,MT0007442223,Watch Them Die,Fall from Grace,Q2,restored,True,True,True,-1
+MT0007453719,MT0007453719,Diana Krall,Squeeze Me,Q4,restored,True,True,True,-1
+MT0007522436,MT0007522436,Ice Cube,"Click, Clack - Get Back!",Q2,restored,True,True,True,-1
+MT0007602902,MT0007602902,Avail,August,Q2,restored,True,True,True,-1
+MT0007627521,MT0007627521,Bal-Sagoth,Beneath the Crimson Vaults of Cydonia,Q2,restored,True,True,True,-1
+MT0007645808,MT0007645808,Jibbs,Hood,Q2,restored,True,True,True,-1
+MT0007696006,MT0007696006,The Agony Scene,Prey,Q2,restored,True,True,True,-1
+MT0007780282,MT0007780282,Biohazard,State of the World Address,Q2,restored,True,True,True,-1
+MT0007780572,MT0007780572,All Shall Perish,The Day of Justice,Q2,restored,True,True,True,-1
+MT0007805279,MT0007805279,Ice Cube,Ghetto Vet,Q2,restored,True,True,True,-1
+MT0007806202,MT0007806202,Drown,Transparent,Q2,restored,True,True,True,-1
+MT0007818252,MT0007818252,All Shall Perish,Better Living Through Catastrophe,Q2,restored,True,True,True,-1
+MT0007825188,MT0007825188,Drown,Reflection,Q2,restored,True,True,True,-1
+MT0007832902,MT0007832902,Drown,Lost,Q2,restored,True,True,True,-1
+MT0007866540,MT0007866540,Master P,"After Dollars, No Cents",Q2,restored,True,True,True,-1
+MT0007912800,MT0007912800,LL Cool J,I Need Love,Q4,restored,True,True,True,-1
+MT0007924549,MT0007924549,Defecation,Shortfall,Q2,restored,True,True,False,-1
+MT0007926918,MT0007926918,The Blackout Pact,Luxlo Flaming Deluxlo,Q2,restored,True,True,False,-1
+MT0007934529,MT0007934529,Defecation,Worldly Whys,Q2,restored,True,True,False,-1
+MT0007939281,MT0007939281,Defecation,Incline,Q2,restored,True,True,False,-1
+MT0007959122,MT0007959122,Ligeia,Beyond a Doubt,Q2,restored,True,True,True,-1
+MT0007983016,MT0007983016,The Byrds,Hickory Wind,Q4,restored,True,True,True,-1
+MT0007991638,MT0007991638,Dog Fashion Disco,Corpse Is Corpse,Q2,restored,True,True,True,-1
+MT0007999856,MT0007999856,Pennywise,Fun and Games,Q2,restored,True,True,True,-1
+MT0008022729,MT0008022729,Afrika Bambaataa & Timezone,World Destruction,Q2,restored,True,True,False,-1
+MT0008045785,MT0008045785,Insolence,Breakdown,Q2,restored,True,True,True,-1
+MT0008077878,MT0008077878,The Queers,Cut It Dude,Q2,restored,True,True,True,-1
+MT0008084656,MT0008084656,Pennywise,Pennywise,Q2,restored,True,True,True,-1
+MT0008130158,MT0008130158,The Distillers,I Am a Revenant,Q2,restored,True,True,True,-1
+MT0008154135,MT0008154135,Joe Cocker,I Think It's Going to Rain Today,Q4,restored,True,True,True,-1
+MT0008236389,MT0008236389,Joe Cocker,It's All Over But the Shoutin',Q2,restored,True,True,True,-1
+MT0008307905,MT0008307905,Discharge,You Take Part in Creating the System [Bonus Track],Q2,restored,True,True,False,-1
+MT0008347586,MT0008347586,Clipse,Famlay Freestyle,Q2,restored,True,True,True,-1
+MT0008350331,MT0008350331,AC/DC,Down Payment Blues,Q2,restored,True,True,True,-1
+MT0008352590,MT0008352590,Devin the Dude,F*** You,Q2,restored,True,True,False,-1
+MT0008361425,MT0008361425,Gorilla Biscuits,GM2 1,Q2,restored,True,True,False,-1
+MT0008385501,MT0008385501,Megadeth,Vortex,Q2,restored,True,True,True,-1
+MT0008386252,MT0008386252,Grimfist,Fight or Die,Q2,restored,True,True,True,-1
+MT0008408635,MT0008408635,Mahalia Jackson,Just as I Am,Q4,restored,True,True,True,-1
+MT0008421113,MT0008421113,Cradle of Filth,Filthy Little Secret,Q2,restored,True,True,True,-1
+MT0008421900,MT0008421900,Johnny Cash,Over the Next Hill (We'll Be Home),Q4,restored,True,True,True,-1
+MT0008425062,MT0008425062,Slapshot,Transmission,Q2,restored,True,True,True,-1
+MT0008425616,MT0008425616,Grimfist,Breed Apart,Q2,restored,True,True,True,-1
+MT0008497871,MT0008497871,G.B.H.,Crossfire,Q2,restored,True,True,True,-1
+MT0008499614,MT0008499614,One Man Army and the Undead Quartet,Heaven Knows No Pain,Q2,restored,True,True,False,-1
+MT0008511909,MT0008511909,Syleena Johnson,The Day After,Q2,restored,True,True,True,-1
+MT0008530072,MT0008530072,Mendeed,Withered and Torn,Q2,restored,True,True,True,-1
+MT0008530652,MT0008530652,Ryan Adams,Starlite Diner,Q4,restored,True,True,True,-1
+MT0008565530,MT0008565530,Everyday Madness,Problems,Q2,restored,True,True,True,-1
+MT0008570712,MT0008570712,Nelly,Heart of a Champion,Q2,restored,True,True,True,-1
+MT0008573252,MT0008573252,The Distillers,Desperate,Q2,restored,True,True,True,-1
+MT0008596505,MT0008596505,The Jackson 5,I Saw Mommy Kissing Santa Claus,Q4,restored,True,True,True,-1
+MT0008602863,MT0008602863,Kool Keith,Tess Shit,Q2,restored,True,True,True,-1
+MT0008635124,MT0008635124,Pungent Stench,The Testament of Stench,Q2,restored,True,True,True,-1
+MT0008641724,MT0008641724,Geto Boys,Geto Boys Will Rock You,Q2,restored,True,True,True,-1
+MT0008652185,MT0008652185,Mendeed,Chapel Perilous,Q2,restored,True,True,True,-1
+MT0008734289,MT0008734289,Mastodon,Siberian Divide,Q2,restored,True,True,True,-1
+MT0008740787,MT0008740787,Anita Carter,He Turned the Water into Wine,Q4,restored,True,True,False,-1
+MT0008750426,MT0008750426,Miles Davis,The Man With the Horn,Q4,restored,True,True,True,-1
+MT0008776764,MT0008776764,Sworn Enemy,Labeled,Q2,restored,True,True,True,-1
+MT0008790106,MT0008790106,The Beach Boys,California Saga (On My Way to Sunny Califon-I-A),Q4,restored,True,True,False,-1
+MT0008790360,MT0008790360,Darkane,Contaminated,Q2,restored,True,True,True,-1
+MT0008791082,MT0008791082,Dismember,And So Is Life,Q2,restored,True,True,True,-1
+MT0008800327,MT0008800327,Lost in Tears,Vanity,Q2,restored,True,True,True,-1
+MT0008819987,MT0008819987,Natalie Merchant,Poor Wayfaring Stranger,Q4,restored,True,True,True,-1
+MT0008869963,MT0008869963,Billie Holiday,Moonlight in Vermont,Q4,restored,True,True,True,-1
+MT0008882630,MT0008882630,Manic Street Preachers,4st 7lb,Q2,restored,True,True,True,-1
+MT0008999728,MT0008999728,Vital Remains,Rush of Deliverance,Q2,restored,True,True,True,-1
+MT0009025287,MT0009025287,8 Eyed Spy,Ran Away Dark,Q2,restored,True,True,True,-1
+MT0009041370,MT0009041370,Nailbomb,24 Hour Bulls***,Q2,restored,True,True,False,-1
+MT0009054976,MT0009054976,Buck Owens,Where Would I Be Without Jesus,Q4,restored,True,True,True,-1
+MT0009112823,MT0009112823,G. Love & Special Sauce,Blues Music,Q4,restored,True,True,True,-1
+MT0009123251,MT0009123251,Mendeed,The Black Death,Q2,restored,True,True,True,-1
+MT0009165729,MT0009165729,SNFU,Drunk on a Bike,Q2,restored,True,True,True,-1
+MT0009172291,MT0009172291,The Blood Brothers,Beautiful Horses,Q2,restored,True,True,True,-1
+MT0009217411,MT0009217411,Onyx,Throw Ya Gunz,Q2,restored,True,True,True,-1
+MT0009246394,MT0009246394,Arthur Lyman,Yellow Bird,Q4,restored,True,True,True,-1
+MT0009311775,MT0009311775,Ozzy Osbourne,No Easy Way Out,Q2,restored,True,True,True,-1
+MT0009319587,MT0009319587,Biohazard,A Way,Q2,restored,True,True,True,-1
+MT0009320357,MT0009320357,Black Sabbath,The Writ,Q2,restored,True,True,True,-1
+MT0009346128,MT0009346128,Tom Morello,House Gone Up in Flames,Q2,restored,True,True,True,-1
+MT0009348908,MT0009348908,Against Me!,The Politics of Starving,Q2,restored,True,True,True,-1
+MT0009375581,MT0009375581,Stan Getz,Thanks for the Memories,Q4,restored,True,True,True,-1
+MT0009425259,MT0009425259,In Flames,Sober and Irrelevant,Q2,restored,True,True,True,-1
+MT0009430339,MT0009430339,Pennywise,Confusion,Q2,restored,True,True,True,-1
+MT0009577134,MT0009577134,Alice Cooper,Wake the Dead,Q2,restored,True,True,True,-1
+MT0009631750,MT0009631750,Final Breath,Break Down,Q2,restored,True,True,True,-1
+MT0009635389,MT0009635389,Fleshgrind,Sycophantic,Q2,restored,True,True,True,-1
+MT0009635397,MT0009635397,Fleshgrind,Holy Pedophile,Q2,restored,True,True,True,-1
+MT0009741760,MT0009741760,Los Lonely Boys,Silent Night,Q4,restored,True,True,True,-1
+MT0009741774,MT0009741774,Count Basie Big Band,Santa Claus Is Coming to Town,Q4,restored,True,True,True,-1
+MT0009795009,MT0009795009,Enya,Journey of the Angels,Q4,restored,True,True,True,-1
+MT0009868354,MT0009868354,Cole Porter,White Christmas,Q4,restored,True,True,False,-1
+MT0009872131,MT0009872131,Clutch,The Elephant Riders,Q2,restored,True,True,True,-1
+MT0009908994,MT0009908994,Malevolent Creation,Remnants of Whithered Decay [1990 Demo],Q2,restored,True,True,False,-1
+MT0010049476,MT0010049476,Daryle Singletary,She's A Woman,Q4,restored,True,True,True,-1
+MT0010083757,MT0010083757,Steve Earle,Delta Momma Blues,Q4,restored,True,True,True,-1
+MT0010100277,MT0010100277,The Beatles,Run for Your Life,Q2,restored,True,True,True,-1
+MT0010100428,MT0010100428,The Beatles,Till There Was You,Q4,restored,True,True,True,-1
+MT0010278984,MT0010278984,Mariah Carey,The Impossible (The Reprise),Q4,restored,True,True,True,-1
+MT0010290785,MT0010290785,Bob Dylan,The First Noel,Q4,restored,True,True,True,-1
+MT0010290788,MT0010290788,Bob Dylan,O' Little Town of Bethlehem,Q4,restored,True,True,True,-1
+MT0010310894,MT0010310894,Slayer,World Painted Blood,Q2,restored,True,True,True,-1
+MT0010310896,MT0010310896,Slayer,Snuff,Q2,restored,True,True,True,-1
+MT0010310897,MT0010310897,Slayer,Beauty Through Order,Q2,restored,True,True,True,-1
+MT0010310898,MT0010310898,Slayer,Hate Worldwide,Q2,restored,True,True,True,-1
+MT0010369823,MT0010369823,Slayer,Overt Enemy,Q2,restored,True,True,True,-1
+MT0010379209,MT0010379209,The Corrs,Dreams,Q4,restored,True,True,True,-1
+MT0010405928,MT0010405928,Slayer,Ghosts of War,Q2,restored,True,True,True,-1
+MT0010444469,MT0010444469,Inner Circle,"We ""A"" Rockers",Q4,restored,True,True,True,-1
+MT0010477194,MT0010477194,Discharge,The Possibility of Life's Destruction,Q2,restored,True,True,True,-1
+MT0010480965,MT0010480965,Slayer,Spirit in Black,Q2,restored,True,True,True,-1
+MT0010481194,MT0010481194,Discharge,They Declare It,Q2,restored,True,True,True,-1
+MT0010485559,MT0010485559,Slayer,Disintegration/Free Money,Q2,restored,True,True,False,-1
+MT0010487702,MT0010487702,Metallica,Phantom Lord,Q2,restored,True,True,True,-1
+MT0010502078,MT0010502078,DJ Nabs,I Ain't No Joke,Q2,restored,True,True,False,-1
+MT0010512527,MT0010512527,Judy Garland,"On the Atchison, Topeka and the Santa Fe",Q4,restored,True,True,True,-1
+MT0010526041,MT0010526041,Evil,Mercyful Fate,Q2,restored,True,True,False,-1
+MT0010534904,MT0010534904,Paul McCartney,Singalong Junk,Q4,restored,True,True,True,-1
+MT0010545132,MT0010545132,Clarence Ashley,The Cuckoo,Q4,restored,True,True,False,-1
+MT0010551970,MT0010551970,ABBA,I Have a Dream,Q4,restored,True,True,True,-1
+MT0010554620,MT0010554620,White Zombie,Super-Charger Heaven,Q2,restored,True,True,True,-1
+MT0010612023,MT0010612023,Ice Cube,Dirty Mack,Q2,restored,True,True,True,-1
+MT0010615428,MT0010615428,Company Flow,Info Kill II,Q2,restored,True,True,True,-1
+MT0010616215,MT0010616215,Ice Cube,The Predator,Q2,restored,True,True,True,-1
+MT0010623104,MT0010623104,Ice Cube,Wicked,Q2,restored,True,True,True,-1
+MT0010624346,MT0010624346,Onyx,Broke Willies,Q2,restored,True,True,True,-1
+MT0010687397,MT0010687397,Ministry,Just One Fix,Q2,restored,True,True,True,-1
+MT0010736208,MT0010736208,Tear Da Club Up Thugs,Push 'Em Off,Q2,restored,True,True,True,-1
+MT0010736281,MT0010736281,Throwing Muses,Giant,Q2,restored,True,True,True,-1
+MT0010849747,MT0010849747,D.R.I.,Running Around,Q2,restored,True,True,True,-1
+MT0010857270,MT0010857270,D.R.I.,Reaganomics,Q2,restored,True,True,True,-1
+MT0010894865,MT0010894865,G.B.H.,Valley of Death,Q2,restored,True,True,True,-1
+MT0010897525,MT0010897525,Discharge,Hear Nothing See Nothing Say Nothing,Q2,restored,True,True,True,-1
+MT0010922381,MT0010922381,Metallica,Battery,Q2,restored,True,True,True,-1
+MT0010967419,MT0010967419,D'Angelo,Feel Like Makin' Love,Q4,restored,True,True,True,-1
+MT0010978213,MT0010978213,Ghostface Killah,Mighty Healthy,Q2,restored,True,True,True,-1
+MT0010980499,MT0010980499,The Jordanaires,Somebody Bigger Than You and I,Q4,restored,True,True,False,-1
+MT0010983830,MT0010983830,Squeeze,Here Comes That Feeling,Q2,restored,True,True,True,-1
+MT0011083648,MT0011083648,Glassjaw,Babe,Q2,restored,True,True,True,-1
+MT0011145388,MT0011145388,Trina,Watch Yo Back,Q2,restored,True,True,True,-1
+MT0011252708,MT0011252708,Birdman,Millionaire Playas,Q2,restored,True,True,False,-1
+MT0011292112,MT0011292112,SHeDAISY,Jingle Bells,Q4,restored,True,True,True,-1
+MT0011302120,MT0011302120,Nick Drake,Which Will,Q4,restored,True,True,True,-1
+MT0011322528,MT0011322528,Obituary,Cause of Death,Q2,restored,True,True,True,-1
+MT0011332604,MT0011332604,Rosemary Clooney,Hey There,Q4,restored,True,True,True,-1
+MT0011348776,MT0011348776,Mystikal,Ready to Rumble,Q2,restored,True,True,True,-1
+MT0011353873,MT0011353873,Krokus,Screaming in the Night,Q2,restored,True,True,True,-1
+MT0011358600,MT0011358600,Jimmy Reed,"Aw Shucks, Hush Your Mouth",Q4,restored,True,True,True,-1
+MT0011361934,MT0011361934,Dark Angel,No Tomorrow,Q2,restored,True,True,True,-1
+MT0011369407,MT0011369407,Crucifucks,Earth by Invitation Only,Q2,restored,True,True,True,-1
+MT0011374342,MT0011374342,Ziggy Marley & the Melody Makers,Jah Bless,Q4,restored,True,True,True,-1
+MT0011376343,MT0011376343,Steel Pulse,Jah Pickney -- R.A.R.,Q4,restored,True,True,False,-1
+MT0011378875,MT0011378875,Marilyn Manson,Burning Flag,Q2,restored,True,True,False,-1
+MT0011387901,MT0011387901,Rage Against the Machine,Maggie's Farm,Q2,restored,True,True,True,-1
+MT0011391356,MT0011391356,Prodigy,Rock Dat,Q2,restored,True,True,True,-1
+MT0011395375,MT0011395375,Enya,Lazy Days,Q4,restored,True,True,True,-1
+MT0011411969,MT0011411969,Crumbsuckers,Jimmies Dream,Q2,restored,True,True,True,-1
+MT0011426003,MT0011426003,Cypress Hill,Stoned Is the Way of the Walk,Q2,restored,True,True,True,-1
+MT0011650689,MT0011650689,Donovan,Someone Singing,Q4,restored,True,True,True,-1
+MT0011707340,MT0011707340,Suicidal Tendencies,Institutionalized,Q2,restored,True,True,True,-1
+MT0011712337,MT0011712337,Circle Jerks,Casualty Vampires,Q2,restored,True,True,True,-1
+MT0011809659,MT0011809659,Sam Cooke,Desire Me,Q4,restored,True,True,True,-1
+MT0011818239,MT0011818239,Paul Anka,Goodnight My Love (Pleasant Dreams),Q4,restored,True,True,True,-1
+MT0011896804,MT0011896804,Carpenters,(There's No Place Like) Home for the Holidays,Q4,restored,True,True,True,-1
+MT0011908274,MT0011908274,Carpenters,The Christmas Waltz,Q4,restored,True,True,True,-1
+MT0011910522,MT0011910522,Nancy Wilson,But Beautiful,Q4,restored,True,True,True,-1
+MT0011921060,MT0011921060,The Rolling Stones,Tie You Up (The Pain of Love),Q2,restored,True,True,True,-1
+MT0011924316,MT0011924316,Ozzy Osbourne,War Pigs,Q2,restored,True,True,True,-1
+MT0011929096,MT0011929096,Don Henley,The Unclouded Day,Q4,restored,True,True,True,-1
+MT0011937155,MT0011937155,Megadeth,Architecture of Aggression,Q2,restored,True,True,True,-1
+MT0011940781,MT0011940781,Megadeth,Psychotron,Q2,restored,True,True,True,-1
+MT0011943335,MT0011943335,Megadeth,Countdown to Extinction,Q2,restored,True,True,True,-1
+MT0011943549,MT0011943549,Geto Boys,It Ain't,Q2,restored,True,True,True,-1
+MT0011944405,MT0011944405,Megadeth,Captive Honour,Q2,restored,True,True,True,-1
+MT0011945841,MT0011945841,Megadeth,Foreclosure of a Dream,Q2,restored,True,True,True,-1
+MT0011959819,MT0011959819,Obituary,Sickness,Q2,restored,True,True,True,-1
+MT0011963777,MT0011963777,Obituary,Deadly Intentions,Q2,restored,True,True,True,-1
+MT0011975274,MT0011975274,MC Hammer,Crime Story,Q2,restored,True,True,True,-1
+MT0011982393,MT0011982393,Frank Sinatra,Young at Heart,Q4,restored,True,True,True,-1
+MT0011991382,MT0011991382,Alice Cooper,Halo of Flies,Q2,restored,True,True,True,-1
+MT0012000832,MT0012000832,Burning Spear,Door Peep,Q4,restored,True,True,True,-1
+MT0012001409,MT0012001409,Geto Boys,Gota Let Your Nuts Hang,Q2,restored,True,True,True,-1
+MT0012009054,MT0012009054,AC/DC,Evil Walks,Q2,restored,True,True,True,-1
+MT0012011991,MT0012011991,Burning Spear,Throw Down Your Arms,Q4,restored,True,True,True,-1
+MT0012017035,MT0012017035,Elvis Presley,Silent Night,Q4,restored,True,True,True,-1
+MT0012028572,MT0012028572,Ice Cube,My Summer Vacation,Q2,restored,True,True,True,-1
+MT0012030863,MT0012030863,Geto Boys,Another Nigger in the Morgue,Q2,restored,True,True,True,-1
+MT0012031327,MT0012031327,Ice Cube,The Wrong Nigga to Fuck Wit,Q2,restored,True,True,True,-1
+MT0012033786,MT0012033786,Ice Cube,No Vaseline,Q2,restored,True,True,True,-1
+MT0012034242,MT0012034242,Point of Grace,Circle of Friends,Q4,restored,True,True,True,-1
+MT0012100576,MT0012100576,MC Ren,Hounddogz,Q2,restored,True,True,True,-1
+MT0012116237,MT0012116237,Faith,Another Victim,Q2,restored,True,True,True,-1
+MT0012122028,MT0012122028,Subhumans,Walls of Silence,Q2,restored,True,True,True,-1
+MT0012168286,MT0012168286,Samael,Chosen Race,Q2,restored,True,True,True,-1
+MT0012330276,MT0012330276,Peabo Bryson,Whole New World (Aladdin's Theme),Q4,restored,True,True,True,-1
+MT0012333553,MT0012333553,Kraftwerk,Europe Endless,Q4,restored,True,True,True,-1
+MT0012505137,MT0012505137,Alan Jackson,Rudolph the Red-Nosed Reindeer,Q4,restored,True,True,True,-1
+MT0012645597,MT0012645597,Broken Bones,Decapitated,Q2,restored,True,True,True,-1
+MT0012649676,MT0012649676,Cro-Mags,It's the Limit,Q2,restored,True,True,True,-1
+MT0012698055,MT0012698055,"Harry Connick, Jr.",(It Must Have Been Ol') Santa Claus,Q4,restored,True,True,True,-1
+MT0012738934,MT0012738934,Anti-Nowhere League,So What,Q2,restored,True,True,True,-1
+MT0012740185,MT0012740185,Dean Martin,Sophia,Q4,restored,True,True,True,-1
+MT0012773883,MT0012773883,Paul Desmond,Like Someone in Love,Q4,restored,True,True,True,-1
+MT0012855159,MT0012855159,Iced Earth,Desert Rain,Q2,restored,True,True,True,-1
+MT0012900592,MT0012900592,The Clash,This Is Radio Clash,Q2,restored,True,True,True,-1
+MT0012914763,MT0012914763,Atari Teenage Riot,Get Up While You Can,Q2,restored,True,True,True,-1
+MT0013003902,MT0013003902,Al Hibbler,Dedicated to You,Q4,restored,True,True,True,-1
+MT0013056573,MT0013056573,Great Vocalists,Over the Rainbow,Q4,restored,True,True,False,-1
+MT0013056830,MT0013056830,Marty Robbins,Fly Butterfly Fly,Q4,restored,True,True,True,-1
+MT0013058008,MT0013058008,AC/DC,Flick of the Switch,Q2,restored,True,True,True,-1
+MT0013087767,MT0013087767,Adam West,Rocks Will Fall,Q2,restored,True,True,True,-1
+MT0013115311,MT0013115311,Paul McCartney,Blackbird,Q4,restored,True,True,True,-1
+MT0013156036,MT0013156036,The Devil Dogs,Suck the Dog,Q2,restored,True,True,True,-1
+MT0013176970,MT0013176970,Pete Seeger,Hobo's Lullaby,Q4,restored,True,True,True,-1
+MT0013177702,MT0013177702,Blossom Dearie,Sweet Georgie Fame,Q4,restored,True,True,True,-1
+MT0013193016,MT0013193016,John Denver,"Poems, Prayers and Promises",Q4,restored,True,True,True,-1
+MT0013216725,MT0013216725,Big Punisher,Beware,Q2,restored,True,True,True,-1
+MT0013228223,MT0013228223,Sandra Church,Together (Wherever We Go),Q4,restored,True,True,False,-1
+MT0013411556,MT0013411556,Gladys Knight & the Pips,Every Beat of My Heart,Q4,restored,True,True,True,-1
+MT0013418800,MT0013418800,Corrupted Morals,Peer Pressure,Q2,restored,True,True,True,-1
+MT0013524535,MT0013524535,Ludacris,Blow It Out,Q2,restored,True,True,True,-1
+MT0013602925,MT0013602925,Slayer,Piece by Piece,Q2,restored,True,True,True,-1
+MT0013610638,MT0013610638,Slayer,Praise of Death,Q2,restored,True,True,True,-1
+MT0013612461,MT0013612461,David Banner,The Christmas Song,Q2,restored,True,True,True,-1
+MT0013613711,MT0013613711,Slayer,Fight Till Death,Q2,restored,True,True,True,-1
+MT0013616609,MT0013616609,David Banner,Ooh Aah,Q2,restored,True,True,True,-1
+MT0013676763,MT0013676763,The Louvin Brothers,Gospel Way,Q4,restored,True,True,True,-1
+MT0013693326,MT0013693326,Johnny Lee,Lookin' for Love,Q4,restored,True,True,True,-1
+MT0013743441,MT0013743441,The Ataris,Heaven Is Falling,Q2,restored,True,True,True,-1
+MT0013752990,MT0013752990,Anthrax,Bring the Noise,Q2,restored,True,True,True,-1
+MT0013833732,MT0013833732,Crystal Gayle,Somebody Loves You,Q4,restored,True,True,True,-1
+MT0013921881,MT0013921881,Wu-Tang Clan,Da Mystery of Chessboxin',Q2,restored,True,True,True,-1
+MT0013923586,MT0013923586,Pete Seeger,This Old Man,Q4,restored,True,True,True,-1
+MT0013955066,MT0013955066,Sergio Mendes,Scarborough Fair,Q4,restored,True,True,True,-1
+MT0013979875,MT0013979875,Ja Rule,What's My Name,Q2,restored,True,True,True,-1
+MT0014116864,MT0014116864,C-Murder,Camouflage & Murder,Q2,restored,True,True,True,-1
+MT0014121590,MT0014121590,Burn the Priest,Preaching to the Converted,Q2,restored,True,True,True,-1
+MT0014135173,MT0014135173,Burn the Priest,Resurrection #9,Q2,restored,True,True,True,-1
+MT0014209882,MT0014209882,Ja Rule,It*s Murda,Q2,restored,True,True,False,-1
+MT0014215479,MT0014215479,Michael Franti,Love Kamikaze,Q4,restored,True,True,True,-1
+MT0014472963,MT0014472963,Perquisite,Paranoid,Q2,restored,True,True,False,-1
+MT0014553172,MT0014553172,Casting Crowns,And Now My Lifesong Sings,Q4,restored,True,True,True,-1
+MT0014581361,MT0014581361,Anthrax,Among the Living,Q2,restored,True,True,True,-1
+MT0014584319,MT0014584319,Will Downing,Heart of Mine,Q4,restored,True,True,True,-1
+MT0014594482,MT0014594482,Anthrax,A.I.R.,Q2,restored,True,True,True,-1
+MT0014612093,MT0014612093,2Pac,Friends,Q4,restored,True,True,True,-1
+MT0014615863,MT0014615863,Bun B,Trill Recognize Trill,Q2,restored,True,True,True,-1
+MT0014624309,MT0014624309,John Tesh,Forever More (I'll Be the One),Q4,restored,True,True,True,-1
+MT0014650353,MT0014650353,Bob Marley,Africa Unite,Q4,restored,True,True,True,-1
+MT0014724547,MT0014724547,Sarah Connor,A New Kingdom,Q4,restored,True,True,True,-1
+MT0014752461,MT0014752461,Percy Sledge,When a Man Loves a Woman,Q4,restored,True,True,True,-1
+MT0014756127,MT0014756127,Burnt by the Sun,Proof,Q2,restored,True,True,False,-1
+MT0014762437,MT0014762437,Folly,Brooks Wuz Here,Q2,restored,True,True,True,-1
+MT0014826870,MT0014826870,Avant,So Many Ways,Q4,restored,True,True,True,-1
+MT0014838459,MT0014838459,Sick of It All,Leader,Q2,restored,True,True,True,-1
+MT0014859055,MT0014859055,Oh No Not Stereo,Nice Try Suicide Guy,Q2,restored,True,True,True,-1
+MT0014880463,MT0014880463,Cam'ron,Touch It or Not,Q2,restored,True,True,True,-1
+MT0014936656,MT0014936656,Vince Gill,Silver Bells,Q4,restored,True,True,True,-1
+MT0014957211,MT0014957211,DMX,Give 'Em What They Want,Q2,restored,True,True,True,-1
+MT0014980594,MT0014980594,Slayer,Flesh Storm,Q2,restored,True,True,True,-1
+MT0014997916,MT0014997916,Doc Black,Slow Down,Q2,restored,True,True,False,-1
+MT0015004867,MT0015004867,Wednesday 13,American Werewolves in London,Q2,restored,True,True,True,-1
+MT0015019608,MT0015019608,Wednesday 13,Buried with Children,Q2,restored,True,True,True,-1
+MT0015026273,MT0015026273,Dry Kill Logic,From Victim to Killer,Q2,restored,True,True,True,-1
+MT0015032338,MT0015032338,Mitchell Ayres,Once in Love with Amy,Q4,restored,True,True,True,-1
+MT0015034564,MT0015034564,Dry Kill Logic,Lying Through Your Teeth,Q2,restored,True,True,True,-1
+MT0015469804,MT0015469804,The Game,It's Okay (One Blood),Q2,restored,True,True,True,-1
+MT0015471594,MT0015471594,Sufjan Stevens,We're Goin' to the Country!,Q4,restored,True,True,True,-1
+MT0015494518,MT0015494518,Mos Def,Murder of a Teenage Life,Q2,restored,True,True,True,-1
+MT0015506396,MT0015506396,Steven Curtis Chapman,His Eyes,Q4,restored,True,True,True,-1
+MT0015506741,MT0015506741,Steven Curtis Chapman,I Will Be Here,Q4,restored,True,True,True,-1
+MT0015706588,MT0015706588,Son House,I'm Satisfied,Q4,restored,True,True,False,-1
+MT0015708437,MT0015708437,Expensive Taste,Slidin' on That Oil,Q2,restored,True,True,True,-1
+MT0015709701,MT0015709701,Burt Bacharach,Don't Go Breaking My Heart,Q4,restored,True,True,True,-1
+MT0015889071,MT0015889071,Megadeth,Washington Is Next!,Q2,restored,True,True,True,-1
+MT0015940634,MT0015940634,Queensrï¿½che,The Needle Lies,Q2,restored,True,True,True,-1
+MT0015962332,MT0015962332,Dizzee Rascal,Pussyole (Old Skool),Q2,restored,True,True,True,-1
+MT0015971175,MT0015971175,Hilltop Hoods,Monsters Ball Restrung,Q2,restored,True,True,True,-1
+MT0016743722,MT0016743722,Plies,Murkin Season,Q2,restored,True,True,True,-1
+MT0016887233,MT0016887233,Paul Potts,Silent Night,Q4,restored,True,True,True,-1
+MT0016897938,MT0016897938,Paul Potts,O Holy Night,Q4,restored,True,True,True,-1
+MT0016915093,MT0016915093,50 Cent,I'll Still Kill,Q2,restored,True,True,True,-1
+MT0016932218,MT0016932218,Boney James,Santa Baby,Q4,restored,True,True,True,-1
+MT0017475710,MT0017475710,Gang Green,Somethings,Q2,restored,True,True,True,-1
+MT0019352491,MT0019352491,K'NAAN,Fatima,Q4,restored,True,True,True,-1
+MT0020009125,MT0020009125,Ace Hood,Don't Get Caught Slippin,Q2,restored,True,True,True,-1
+MT0026414107,MT0026414107,Faith Hill,A Baby Changes Everything,Q4,restored,True,True,True,-1
+MT0026520343,MT0026520343,Sevendust,Ugly,Q2,restored,True,True,True,-1
+MT0026607275,MT0026607275,Janet Jackson,With U,Q4,restored,True,True,False,-1
+MT0026624084,MT0026624084,Slayer,Supremist,Q2,restored,True,True,True,-1
+MT0026681751,MT0026681751,Slayer,Catatonic,Q2,restored,True,True,True,-1
+MT0026719173,MT0026719173,Obituary,Back to One,Q2,restored,True,True,True,-1
+MT0026734083,MT0026734083,A Dying Dream,Sight for Sore Eyes,Q2,restored,True,True,True,-1
+MT0026776967,MT0026776967,Tom T. Hall,Me and Jesus,Q4,restored,True,True,True,-1
+MT0026903849,MT0026903849,Cro-Mags,Survival of the Streets,Q2,restored,True,True,True,-1
+MT0026971941,MT0026971941,John Denver,Dreamland Express,Q4,restored,True,True,True,-1
+MT0026987140,MT0026987140,Rage Against the Machine,Pistol Grip Pump,Q2,restored,True,True,True,-1
+MT0026990793,MT0026990793,The Last Poets,"Run, Nigger",Q2,restored,True,True,True,-1
+MT0027023212,MT0027023212,Count Basie Orchestra,My Kind of Girl,Q4,restored,True,True,False,-1
+MT0027032503,MT0027032503,Sepultura,Territory,Q2,restored,True,True,True,-1
+MT0027075208,MT0027075208,Megadeth,Bad Omen,Q2,restored,True,True,True,-1
+MT0027317557,MT0027317557,Geto Boys,I Ain't With Being Broke,Q2,restored,True,True,True,-1
+MT0027976714,MT0027976714,Ella Fitzgerald,Night and Day,Q4,restored,True,True,True,-1
+MT0028167155,MT0028167155,Fight,Nailed to the Gun,Q2,restored,True,True,True,-1
+MT0028213435,MT0028213435,Slaughter & the Dogs,Cranked up Really High,Q2,restored,True,True,True,-1
+MT0028242839,MT0028242839,Cole Porter,High Society/You're Sensational,Q4,restored,True,True,False,-1
+MT0028335228,MT0028335228,Jim Brickman,Love of My Life,Q4,restored,True,True,True,-1
+MT0028345470,MT0028345470,Twilight Opera,Suicide Harlequin,Q2,restored,True,True,False,-1
+MT0028348785,MT0028348785,Flotsam and Jetsam,Straight to Hell,Q2,restored,True,True,True,-1
+MT0028374210,MT0028374210,The Temptations,Lady Soul,Q4,restored,True,True,True,-1
+MT0028405583,MT0028405583,Bun B,Rock Like That,Q2,restored,True,True,True,-1
+MT0028425911,MT0028425911,Sarah Connor,The Christmas Song,Q4,restored,True,True,True,-1
+MT0028471202,MT0028471202,Anthrax,Indians,Q2,restored,True,True,True,-1
+MT0028498801,MT0028498801,Jerry Lee Lewis,When a Man Loves a Woman,Q4,restored,True,True,True,-1
+MT0028587966,MT0028587966,The Statler Brothers,In the Garden,Q4,restored,True,True,True,-1
+MT0028617797,MT0028617797,Slayer,Sex. Murder. Art.,Q2,restored,True,True,True,-1
+MT0028623145,MT0028623145,Nuclear Assault,The Plague,Q2,restored,True,True,True,-1
+MT0028750297,MT0028750297,Dimmu Borgir,Reptile,Q2,restored,True,True,True,-1
+MT0028753982,MT0028753982,Tony Bennett,I Love the Winter Weather/I've Got My Love to Keep Me Warm,Q4,restored,True,True,True,-1
+MT0028758101,MT0028758101,Loreena McKennitt,All Souls Night,Q4,restored,True,True,True,-1
+MT0028772639,MT0028772639,Sex Pistols,I Wanna Be Me,Q2,restored,True,True,True,-1
+MT0028790582,MT0028790582,Project Pat,Elbow a Nigga,Q2,restored,True,True,False,-1
+MT0028798502,MT0028798502,Earl Klugh,You Make Me Feel So Young,Q4,restored,True,True,True,-1
+MT0028810869,MT0028810869,Slayer,Can't Stand You,Q2,restored,True,True,True,-1
+MT0028813190,MT0028813190,Slayer,Live Undead,Q2,restored,True,True,True,-1
+MT0028942506,MT0028942506,Cassandra Wilson,The Very Thought of You,Q4,restored,True,True,True,-1
+MT0029091265,MT0029091265,Patsy Cline,Just a Closer Walk with The,Q4,restored,True,True,True,-1
+MT0029196396,MT0029196396,Megadeth,Seven,Q2,restored,True,True,True,-1
+MT0029772184,MT0029772184,Eater,Get Raped,Q2,restored,True,True,True,-1
+MT0030006612,MT0030006612,Michael Franti,I Wish That I Could Be You,Q4,restored,True,True,True,-1
+MT0030007733,MT0030007733,Peter Tosh,Creation,Q4,restored,True,True,True,-1
+MT0030097602,MT0030097602,Donovan,Sand and Foam,Q4,restored,True,True,True,-1
+MT0030177407,MT0030177407,Crux,Suspicion,Q2,restored,True,True,False,-1
+MT0030184605,MT0030184605,The Cure,Give Me It,Q2,restored,True,True,True,-1
+MT0030203729,MT0030203729,Sloppy Seconds,So Fucked Up,Q2,restored,True,True,True,-1
+MT0030212531,MT0030212531,Joan Baez,Long Black Veil,Q4,restored,True,True,True,-1
+MT0030319227,MT0030319227,Wayne Newton,Danke Schoen,Q4,restored,True,True,True,-1
+MT0030324011,MT0030324011,Marilyn Manson,Dope Hat,Q2,restored,True,True,True,-1
+MT0030327630,MT0030327630,Pop Will Eat Itself,Their Law,Q2,restored,True,True,True,-1
+MT0030362174,MT0030362174,Lee Greenwood,Someone,Q4,restored,True,True,True,-1
+MT0030369896,MT0030369896,Nick Drake,The Thoughts of Mary Jane,Q4,restored,True,True,True,-1
+MT0030438262,MT0030438262,The Pogues,London You're a Lady,Q4,restored,True,True,True,-1
+MT0030481692,MT0030481692,Jimmy Reed,"Baby, What You Want Me to Do",Q4,restored,True,True,True,-1
+MT0030489320,MT0030489320,Company Flow,Legends,Q2,restored,True,True,True,-1
+MT0030499533,MT0030499533,Tyrese,Lately,Q4,restored,True,True,True,-1
+MT0030646708,MT0030646708,The Monkees,What Am I Doing Hangin' 'Round,Q4,restored,True,True,True,-1
+MT0031024722,MT0031024722,Joan Baez,Pretty Boy Floyd,Q4,restored,True,True,True,-1
+MT0031375281,MT0031375281,The Louvin Brothers,Born Again,Q4,restored,True,True,True,-1
+MT0031555265,MT0031555265,Hilltop Hoods,City of Light Restrung,Q2,restored,True,True,True,-1
+MT0031626819,MT0031626819,The Everly Brothers,Walk Right Back,Q4,restored,True,True,True,-1
+MT0031661393,MT0031661393,Lloyd Banks,Gilmore's,Q2,restored,True,True,True,-1
+MT0031733848,MT0031733848,Teddy Wilson,You Go to My Head,Q4,restored,True,True,True,-1
+MT0031826774,MT0031826774,Rosemary Clooney,God Rest Ye Merry Gentlemen,Q4,restored,True,True,True,-1
+MT0031861483,MT0031861483,The Stranglers,(Get A) Grip (On Yourself) '89,Q2,restored,True,True,False,-1
+MT0031912859,MT0031912859,Sergio Mendes,The Fool on the Hill,Q4,restored,True,True,True,-1
+MT0031924755,MT0031924755,MC Ren,Kizz My Black Azz,Q2,restored,True,True,True,-1
+MT0031996487,MT0031996487,Dennis Brown,Blood Sun,Q4,restored,True,True,True,-1
+MT0032001427,MT0032001427,James Taylor,Another Day,Q4,restored,True,True,True,-1
+MT0032048707,MT0032048707,The Kinks,Waterloo Sunset,Q4,restored,True,True,True,-1
+MT0032060949,MT0032060949,Charlie Rich,Rollin' With the Flow,Q4,restored,True,True,True,-1
+MT0032093528,MT0032093528,Ella Fitzgerald,East of the Sun,Q4,restored,True,True,True,-1
+MT0032405359,MT0032405359,John Tesh,Concetta,Q4,restored,True,True,True,-1
+MT0032651589,MT0032651589,Black Child,Last of the Mohicans,Q2,restored,True,True,True,-1
+MT0032665811,MT0032665811,Nuclear Assault,Critical Mass,Q2,restored,True,True,True,-1
+MT0032682675,MT0032682675,John Lennon,You Are Here,Q4,restored,True,True,True,-1
+MT0032723940,MT0032723940,Lionel Richie,Still,Q4,restored,True,True,True,-1
+MT0032768117,MT0032768117,Gregory Isaacs,Loving Pauper,Q4,restored,True,True,True,-1
+MT0032957418,MT0032957418,C-Rayz Walz,Still Grimey,Q2,restored,True,True,False,-1
+MT0033061162,MT0033061162,The Kinks,Animal Farm [Mono Version],Q4,restored,True,True,True,-1
+MT0033097471,MT0033097471,DMZ,It's Murda,Q2,restored,True,True,False,-1
+MT0033155511,MT0033155511,Revolting Cocks,Dirt,Q2,restored,True,True,True,-1
+MT0033218453,MT0033218453,The Corrs,Dimming of the Day,Q4,restored,True,True,True,-1
+MT0033252621,MT0033252621,Paris,Scarface Groove,Q2,restored,True,True,True,-1
+MT0033258989,MT0033258989,Chris Brown,Young Love,Q4,restored,True,True,True,-1
+MT0033262547,MT0033262547,John Denver,"Take Me Home, Country Roads",Q4,restored,True,True,True,-1
+MT0033287096,MT0033287096,Proletariat,Allegiance,Q2,restored,True,True,True,-1
+MT0033376569,MT0033376569,Matisyahu,Unique Is My Dove,Q4,restored,True,True,True,-1
+MT0033391277,MT0033391277,Simon & Garfunkel,April Come She Will,Q4,restored,True,True,True,-1
+MT0033410438,MT0033410438,Peggy Lee,You Brought a New Kind of Love to Me,Q4,restored,True,True,True,-1
+MT0033470806,MT0033470806,Mobb Deep,More Trife Life,Q2,restored,True,True,True,-1
+MT0033473090,MT0033473090,Duke Ellington,Sunny,Q4,restored,True,True,True,-1
+MT0033493473,MT0033493473,The Temptations,Silent Night,Q4,restored,True,True,True,-1
+MT0033733581,MT0033733581,Sinï¿½ad O'Connor,Door Peep,Q4,restored,True,True,False,-1
+MT0033987987,MT0033987987,Biz Markie,Young Girl Bluez,Q4,restored,True,True,True,-1
+MT0033993440,MT0033993440,Garnett Silk,Zion in a Vision,Q4,restored,True,True,True,-1
+MT0034013916,MT0034013916,Frankenstein Drag Queens from the Planet 13,Kung Fu You,Q2,restored,True,True,True,-1
+MT0034113973,MT0034113973,Dead Kennedys,Your Emotions,Q2,restored,True,True,True,-1
+MT0034138322,MT0034138322,Robben Ford,I'm Gonna Move to the Outskirts of Town,Q4,restored,True,True,False,-1
+MT0034191542,MT0034191542,Toni Braxton,Snowflakes of Love,Q4,restored,True,True,True,-1
+MT0034225020,MT0034225020,Billy Joel,You're My Home,Q4,restored,True,True,True,-1
+MT0034230990,MT0034230990,Van Morrison,Celtic Ray,Q4,restored,True,True,True,-1
+MT0034403951,MT0034403951,Effigies,Strong Box,Q2,restored,True,True,True,-1
+MT0034422157,MT0034422157,Donovan,Writer in the Sun,Q4,restored,True,True,True,-1
+MT0034426806,MT0034426806,Obituary,I'm in Pain,Q2,restored,True,True,True,-1
+MT0034429136,MT0034429136,Saint Etienne,Wood Cabin,Q4,restored,True,True,True,-1
+MT0034551604,MT0034551604,The Louvin Brothers,He Set Me Free,Q4,restored,True,True,True,-1
+MT0034577404,MT0034577404,Paul Simon,Spirit Voices,Q4,restored,True,True,True,-1
+MT0034670435,MT0034670435,Twilight Opera,Charagma,Q2,restored,True,True,False,-1
+MT0034706827,MT0034706827,Oscar Peterson,Prelude to a Kiss,Q4,restored,True,True,True,-1
+MT0034992204,MT0034992204,John Denver,Farewell Andromeda (Welcome to My Morning),Q4,restored,True,True,True,-1
+MT0034992958,MT0034992958,Burning Spear,Slavery Days,Q4,restored,True,True,True,-1
+MT0034996484,MT0034996484,Crucifucks,You Give Me the Creeps,Q2,restored,True,True,True,-1
+MT0035108409,MT0035108409,Great Lake Swimmers,Your Rocky Spine,Q4,restored,True,True,True,-1
+MT0035119161,MT0035119161,Elton John,Dixie Lily,Q4,restored,True,True,True,-1
+MT0035285414,MT0035285414,From Autumn to Ashes,Deth Kult Social Club,Q2,restored,True,True,True,-1
+MT0035322836,MT0035322836,Bad Brains,Pay to Cum,Q2,restored,True,True,True,-1
+MT0036111757,MT0036111757,Subhumans,Drugs Of Youth,Q2,restored,True,True,True,-1
+MT0039250520,MT0039250520,Public Enemy,Fight the Power [Flavor Flav Meets Spike Lee],Q2,restored,True,True,True,-1
+MT0041030749,MT0041030749,Vince Gill,A Cradle in Bethlehem,Q4,restored,True,True,True,-1

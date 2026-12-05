@@ -184,8 +184,9 @@ for ax, column in zip(axes_.ravel(), best.index):
 fig.suptitle("The eight engineered features with the largest F statistic, by quadrant (training songs)")
 save(fig, "s10_best_features_by_class.png")
 
-fig, axes_ = plt.subplots(1, 4, figsize=(18, 4.6))
-for ax, domain in zip(axes_, ("audio", "lyrics", "covers", "metadata")):
+# The colour bar gets an axis of its own: drawn with ax=axes_, tight_layout puts it over the last panel.
+fig, axes_ = plt.subplots(1, 5, figsize=(18, 4.6), gridspec_kw={"width_ratios": [1, 1, 1, 1, 0.05]})
+for ax, domain in zip(axes_[:4], ("audio", "lyrics", "covers", "metadata")):
     block = engineered[blocks[f"e_{domain}"]]
     corr = block.corr(method="spearman")
     image = ax.imshow(corr, cmap="RdBu_r", vmin=-1, vmax=1)
@@ -193,15 +194,26 @@ for ax, domain in zip(axes_, ("audio", "lyrics", "covers", "metadata")):
     ax.set_xticks([]); ax.set_yticks([])
     high = (corr.abs().where(~np.eye(len(corr), dtype=bool)) > 0.8).sum().sum() // 2
     print(f"{domain:9s} pairs with |Spearman| > 0.8: {high}")
-fig.colorbar(image, ax=axes_, shrink=0.8)
+fig.colorbar(image, cax=axes_[4], label="Spearman correlation")
 save(fig, "s10_correlation_by_domain.png")
 """))
     add(code(r"""
 def seconds_per_song(log_file, domain):
-    # the last progress line of that domain in the build log: "  lyrics: 2216/2216  0.03s/song  eta 0.0 min"
-    lines = [l for l in (ROOT / "outputs" / "logs" / log_file).read_text(errors="ignore").splitlines()
-             if l.strip().startswith(f"{domain}:") and "s/song" in l]
-    return float(lines[-1].split("s/song")[0].split()[-1]) if lines else np.nan
+    # The build log is the direct evidence: its last progress line of the domain reads
+    # "  lyrics: 2216/2216  0.03s/song  eta 0.0 min". build_matrix.py also records the
+    # rate of every matrix it computes in features/feature_costs.json, read when the log is absent.
+    path = ROOT / "outputs" / "logs" / log_file
+    if path.is_file():
+        lines = [l for l in path.read_text(errors="ignore").splitlines()
+                 if l.strip().startswith(f"{domain}:") and "s/song" in l]
+        if lines:
+            return float(lines[-1].split("s/song")[0].split()[-1])
+    recorded = FEATURES / "feature_costs.json"
+    if recorded.is_file():
+        costs = _json.loads(recorded.read_text())
+        if domain in costs:
+            return float(costs[domain]["seconds_per_song"])
+    return np.nan
 
 used = _json.loads((FEATURES / "models_used.json").read_text())
 cost = pd.DataFrame([
@@ -309,6 +321,9 @@ fitted step sees are the 910 fitting songs, and the 409 test songs are never amo
     add(code(r"""
 sys.path.insert(0, str(ROOT / "base_app"))
 from ecac_extractors import AudioEmbedder, CoverEmbedder, LyricsEmbedder
+from transformers.utils import logging as transformers_logging
+
+transformers_logging.disable_progress_bar()          # no download or loading bars in the report (also the hub's)
 
 test_rows = data.test_songs()
 probe = test_rows[test_rows["Audio_Song"].isin(pd.read_csv(TABLES_OUT / "manifest.csv").query("has_cover")["song_id"])].head(2)
@@ -371,7 +386,7 @@ print(table.to_string(index=False))
 print(f"\nfilter vs mutual information: {len(filter_set & mi_set)} of {KEEP} in common")
 print(f"filter & wrapper {len(filter_set & wrapper_set)}, filter & embedded {len(filter_set & embedded_set)}, "
       f"wrapper & embedded {len(wrapper_set & embedded_set)}, all three {len(filter_set & wrapper_set & embedded_set)}")
-print("kept by all three:", sorted(filter_set & wrapper_set & embedded_set))
+print("kept by all three:", ", ".join(sorted(map(str, filter_set & wrapper_set & embedded_set))))
 print(f"wrapper time: {wrapper_seconds:.0f} s for {sum(len(names) - i for i in range(KEEP))} subsets x 3 folds")
 """))
     add(answer("11.1"))
@@ -383,8 +398,8 @@ from scipy.stats import spearmanr as _rho
 rank = pd.DataFrame({"F": F, "MI": mi, "|L1 coefficient|": weight}, index=names)
 print("Spearman correlation between the rankings:")
 print(rank.corr(method="spearman").round(2).to_string())
-only_wrapper = sorted(wrapper_set - filter_set - embedded_set)
-print("\nkept by the wrapper only:", only_wrapper)
+only_wrapper = sorted(map(str, wrapper_set - filter_set - embedded_set))
+print("\nkept by the wrapper only:", ", ".join(only_wrapper))
 print(rank.loc[only_wrapper].round(3).to_string() if only_wrapper else "")
 """))
     add(answer("11.2"))
@@ -638,6 +653,12 @@ grid["columns"] = grid["representation"].map({"engineered": engineered.shape[1],
 grid["nested CV seconds"] = grid["seconds"]
 view = grid.sort_values("f1_macro_mean", ascending=False)[["condition", "f1_macro_mean", "columns", "extraction s/song", "nested CV seconds"]]
 print(view.to_string(index=False, float_format=lambda v: f"{v:.3f}" if v < 10 else f"{v:.0f}"))
+
+# What the learned representation needs to run: the weights of the three models loaded in 10.6.
+weights = {name: sum(p.numel() * p.element_size() for p in module.parameters()) / 1e6
+           for name, module in (("PANNs CNN14", audio_model.model), ("MiniLM", lyrics_model.model), ("ResNet-50", cover_model.net))}
+print("\nweights the learned representation loads, MB:", {name: round(size) for name, size in weights.items()},
+      f"total {sum(weights.values()):.0f}")
 """))
     add(answer("12.7"))
     return notebook(cells)

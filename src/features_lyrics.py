@@ -101,7 +101,9 @@ def _load_lexicon() -> dict:
             try:
                 import pandas as pd
 
-                frame = pd.read_csv(candidate)
+                # keep_default_na=False: the norms include the word "null", which pandas
+                # would otherwise read as a missing value.
+                frame = pd.read_csv(candidate, keep_default_na=False)
                 columns = {c.lower(): c for c in frame.columns}
                 word_col = columns.get("word") or columns.get("term")
                 val_col = columns.get("valence") or columns.get("v")

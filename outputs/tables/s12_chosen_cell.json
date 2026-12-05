@@ -1,0 +1,8 @@
+{
+ "representation": "learned",
+ "treatment": "LDA",
+ "d": 3,
+ "f1_macro_mean": 0.7004983447607112,
+ "f1_macro_sd": 0.05245053048428963,
+ "best_condition": "learned | LDA | d=3"
+}

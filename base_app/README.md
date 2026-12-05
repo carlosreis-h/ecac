@@ -7,20 +7,31 @@ and 14 of the report, and `model.joblib` holds the fitted pipeline, so the page 
 it is. The sections below describe the layout, how to run it, and what the delivered
 implementation does.
 
-The app reads only the `dataset` folder you already have, and only when `base_app` sits next to it. It does not use any other directory. Training and the song list both come from that `dataset` folder.
+The app reads the `dataset` folder you already have and runs the project's code in
+`../src`, so `base_app` stays inside the project folder, next to `src/` and `dataset/`.
+Training and the song list both come from that `dataset` folder; `train` reads the
+feature matrices of `../features` when they are there, which were computed from it.
 
 ## Folder layout
 
-Put this `base_app` folder next to the `dataset` folder you already have. The two folders must share the same parent. Paths inside the code are built from that layout, so leaving `base_app` somewhere else, or putting it inside `dataset`, makes training fail with a message that shows this tree.
+Keep this `base_app` folder where it is delivered, inside the project folder, and put the
+`dataset` folder you already have next to it. Paths inside the code are built from that
+layout, so moving `base_app` somewhere else, or putting it inside `dataset`, makes
+training fail with a message that shows this tree.
 
 ```text
-app_project/
+projeto/
   base_app/
-    app.py 
+    app.py
     contract.py
     student_pipeline.py
     requirements.txt
     README.md
+    MODEL_CARD.md
+    model.joblib
+    ecac_extractors/
+  src/               the project's code: cleaning, features, final pipeline
+  features/          optional: the precomputed matrices, used by train() when present
   dataset/
     build/MERGE_ECAC/merge_ecac/metadata.csv
     build/MERGE_ECAC/merge_ecac/test_songs.csv
@@ -41,7 +52,9 @@ The folder name `Q1`–`Q4` is the label. Do not use that folder name as a featu
 
 ## Install
 
-Python 3.12 or newer. From this folder:
+Python 3.12, the version `model.joblib` was written with. The page runs the project's
+final pipeline, so it needs the project's environment: use the one made in `../README.md`
+(`..\.venv`), or make one here. From this folder:
 
 ```bash
 cd base_app
@@ -52,6 +65,7 @@ macOS and Linux:
 
 ```bash
 source .venv/bin/activate
+pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 ```
 
@@ -59,13 +73,16 @@ Windows:
 
 ```bash
 .venv\Scripts\activate
+pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 ```
 
+PyTorch comes first, from its CPU index. `requirements.txt` then installs
+`../requirements.txt`, where every other version is pinned. On Windows, keep the project
+in a short path: pip stops with `WinError 206` when a path inside the environment passes
+260 characters, and some file names in the PyTorch package are long.
 
-Add any package your pipeline needs to this same environment, and add it to `requirements.txt`. The model has to import and run here.
-
-`requirements.txt` pins the versions this prototype was run with. `model.joblib` was written by scikit-learn 1.9.1. A different scikit-learn can change a prediction even when the stored parameters are the ones fitted on the training songs. Streamlit is pinned at 1.67.0: `st.dataframe(width="stretch")` raises in every release before 1.49.
+`requirements.txt` pins the versions the pipeline was fitted with. `model.joblib` was written by scikit-learn 1.9.1. A different scikit-learn can change a prediction even when the stored parameters are the ones fitted on the training songs. Streamlit is pinned at 1.67.0: `st.dataframe(width="stretch")` raises in every release before 1.49.
 
 ## Run the page
 
@@ -75,11 +92,11 @@ From `base_app`, with the environment activated:
 streamlit run app.py
 ```
 
-The page, as shipped, asks for an artist, a title, a duration and a year, plus an optional audio file (`.mp3`), lyrics file (`.txt`) and cover (`.jpg`, `.jpeg` or `.png`). Those four boxes are the prototype. **Predict** calls `predict` in `student_pipeline.py`. The page does not fit a model.
+The page, as shipped, asks for an artist, a title, a duration and a year, plus an optional audio file (`.mp3`), lyrics file (`.txt`) and cover (`.jpg`, `.jpeg` or `.png`). **Predict** calls `predict` in `student_pipeline.py`. The page does not fit a model.
 
 The observation menu is the song list in `metadata.csv`. Choosing one fills the boxes on the page and also sends the rest of that row, except `Quadrant`. The menu does not show the quadrant. Audio, lyrics and the cover are still files you upload. A file you do not upload is absent, and the page says so.
 
-**Type the fields** sends only the boxes on the page. A column that is not a box is then absent, even if your model uses it. Add every column you consider relevant to `METADATA_FIELDS` in `contract.py`, using the column name from `metadata.csv`. The page draws one box per name. 
+**Type the fields** sends only the boxes on the page. A column that is not a box is then absent. The page draws one box per name in `METADATA_FIELDS` (`contract.py`). The final model uses no metadata column (16.4), so no box was added.
 
 ## What the delivered pipeline does
 
@@ -106,49 +123,23 @@ Only the blocks the stored model uses are computed at prediction time, and each
 embedding is cached by file content under `cache/`, so a song scored twice costs the
 second time only a lookup.
 
-Each function returns a dictionary with the same keys for every song. Use each feature name in only one function.
+Each function returns a dictionary with the same keys for every song: the column names
+of the notebooks' matrices. A missing number is `float("nan")`. A file that is not
+supplied (`None`) gives NaN in every column of its block; the training medians stored in
+the pipeline fill them, and `predict` adds a note that says which file was missing.
 
-A missing number is `float("nan")`, so the imputer can fill it. A text column that an encoder in the pipeline will read is a string, and `""` when the value is missing. `CountVectorizer` and `TfidfVectorizer` reject `NaN`. The vocabulary is then inside `model.joblib`. Converting the text to columns yourself, before `fit`, leaves that vocabulary outside the stored model.
+`train` fits on the 910 fitting songs. The songs of `test_songs.csv` are left out, and so
+are the four duplicates of Section 4.1 (`../outputs/tables/training_exclusions.csv`). With
+`../features` present it reads the precomputed matrices. Without it, it passes each
+song's files and its metadata row (without `Quadrant`) through `song_features.song_row`,
+the function the matrices were built with, which takes more than an hour. The quadrant is the
+target, never an input of a feature function.
 
-```python
-def genres_text(metadata) -> dict:
-    text = (metadata or {}).get("Genres") or ""
-    return {"genres_text": str(text)}
-```
+The metadata values are cleaned by the rules of Section 4.3 (`../src/cleaning.py`) before
+they become numbers. The final model uses none of them (16.4).
 
-```python
-from sklearn.compose import ColumnTransformer
-from sklearn.feature_extraction.text import CountVectorizer
-from sklearn.impute import SimpleImputer
-from sklearn.neighbors import KNeighborsClassifier
-from sklearn.pipeline import Pipeline
-
-def make_pipeline():
-    columns = ColumnTransformer(
-        [
-            ("numbers", SimpleImputer(strategy="median"), ["duration_sec", "year"]),
-            ("tags", CountVectorizer(), "genres_text"),
-        ]
-    )
-    return Pipeline([
-        ("columns", columns),
-        ("knn", KNeighborsClassifier(n_neighbors=5)),
-    ])
-```
-
-`genres_text` is one column of strings. The vectorizer is fit on the training songs and applied again, with that same vocabulary, when the page calls `predict`.
-
-A pre-trained embedding of a whole file is expensive to repeat for every training song. Keep the model loaded, and keep a result you have already computed for a file. `cached_vector` in `student_pipeline.py` is one way to do that: it stores a vector by the file contents and by a name you choose for the model. You can use it or write your own. The number of columns is the length of the vector the model returns, including for a song that has no file.
-
-The embedders you were given live in `ecac_extractors`. That package has to be importable from `base_app`, and the packages it needs have to be installed in this environment. One way is to copy the `ecac_extractors` folder into `base_app` and add its requirements to `requirements.txt`.
-
-`train` passes each training song's files from the dataset into those functions. A missing cover is `None`. The page does the same with the files you upload. The quadrant is the target. It is not one of the inputs to the feature functions.
-
-The baseline is a prototype. It reads four columns, and it only turns Duration and Year into numbers. Artist and Title are passed through and ignored. During training, and when a song is chosen from the menu, `metadata_features` also receives the rest of that row: Relevance, Genres, ActualYear, and the others listed in `dataset/build/MERGE_ECAC/merge_ecac/DATA_DICTIONARY.md`. Keep the columns you consider relevant, and add a box for each of them, as described under Run the page. A column you turn into a feature but leave off the form exists for a song picked from the menu and is missing for a song typed by hand. `Quadrant` is the label and is not in the dict.
-
-Metadata values can be missing, repeated, or written in odd units. Cleaning that is part of the work. Return the same keys for every song. A blank number is `float("nan")`. A blank text column is `""`.
-
-Songs listed in `test_songs.csv` are left out of fitting. Do not train on them.
+The three frozen models of 10.2 are in `ecac_extractors/`, inside this folder, and the
+packages they need are pinned in `../requirements.txt`.
 
 ## Refit after a change
 
@@ -171,7 +162,7 @@ def predict(metadata, audio_path=None, lyrics_path=None, cover_path=None) -> dic
     }
 ```
 
-`metadata` holds raw strings. A blank cell is omitted. The shipped page shows four boxes: `Artist`, `Title`, `Duration` and `Year`. That is the handwritten form, not the full table. Choosing a song also sends the other columns of that row. Typing the fields yourself sends only the boxes on the page, so add a box in `METADATA_FIELDS` for each extra column you keep. The page does not parse those strings into numbers. Your code does. `Quadrant` is never included.
+`metadata` holds raw strings. A blank cell is omitted. The shipped page shows four boxes: `Artist`, `Title`, `Duration` and `Year`. That is the handwritten form, not the full table. Choosing a song also sends the other columns of that row. Typing the fields yourself sends only the boxes on the page. The page does not parse those strings into numbers: `metadata_features` does, with the rules of Section 4.3. `Quadrant` is never included.
 
 `audio_path`, `lyrics_path` and `cover_path` are `pathlib.Path` objects, or `None` when that file was not supplied. Uploaded bytes are written to a temporary file unchanged.
 
@@ -186,3 +177,9 @@ with scikit-learn 1.9.1; loading it with a different version can change a predic
 The page reports the kNN probabilities (0 or 1 with a single neighbour) and, as the
 confidence, the share of the 15 nearest training songs that carry the predicted quadrant,
 with the count of each quadrant among them (16.1).
+
+With the pipeline, `model.joblib` stores under the key `card` the record of the artefact
+(Lecture 13, slide 26): library versions and a hash of the code, hashes of the training
+data, the input schema with the training range of every column, the decision rule (no
+threshold) and the evaluation record. `MODEL_CARD.md` is the model card: what the model
+is for, how it was evaluated and where it must not be used.

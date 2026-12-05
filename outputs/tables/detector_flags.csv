@@ -1,0 +1,2150 @@
+song_id,split,detector,kind,columns
+MT0011870505,train,duration_not_positive,rule,Duration
+MT0000325093,train,duration_not_positive,rule,Duration
+MT0005774267,train,duration_not_positive,rule,Duration
+MT0033159895,train,duration_not_positive,rule,Duration
+MT0010310891,train,duration_not_positive,rule,Duration
+MT0002366291,test,duration_not_positive,rule,Duration
+MT0033397942,train,duration_not_positive,rule,Duration
+MT0008276763,train,duration_not_positive,rule,Duration
+MT0012854734,train,duration_not_positive,rule,Duration
+MT0004683099,test,duration_not_positive,rule,Duration
+MT0010506192,train,duration_not_positive,rule,Duration
+MT0004890000,train,duration_not_positive,rule,Duration
+MT0035316286,test,duration_not_positive,rule,Duration
+MT0034560618,train,duration_not_positive,rule,Duration
+MT0012634038,train,duration_not_positive,rule,Duration
+MT0003117846,test,duration_not_positive,rule,Duration
+MT0002277261,train,duration_not_positive,rule,Duration
+MT0036368550,train,duration_not_positive,rule,Duration
+MT0012666474,train,duration_not_positive,rule,Duration
+MT0003362617,train,duration_not_positive,rule,Duration
+MT0000066236,train,duration_not_positive,rule,Duration
+MT0012823048,train,duration_not_positive,rule,Duration
+MT0011739779,test,duration_not_positive,rule,Duration
+MT0012811141,test,duration_not_positive,rule,Duration
+MT0007057303,test,duration_not_positive,rule,Duration
+MT0010850805,train,duration_not_positive,rule,Duration
+MT0028081047,test,duration_not_positive,rule,Duration
+MT0002810052,train,duration_not_positive,rule,Duration
+MT0011711878,train,duration_not_positive,rule,Duration
+MT0000712071,train,duration_not_positive,rule,Duration
+MT0004425744,train,duration_not_positive,rule,Duration
+MT0033430737,train,duration_not_positive,rule,Duration
+MT0011881944,train,duration_not_positive,rule,Duration
+MT0035241675,train,duration_not_positive,rule,Duration
+MT0028888763,train,duration_not_positive,rule,Duration
+MT0012459878,train,duration_not_positive,rule,Duration
+MT0012844418,test,duration_not_positive,rule,Duration
+MT0016913402,train,duration_not_positive,rule,Duration
+MT0026972072,train,duration_not_positive,rule,Duration
+MT0026826094,train,duration_not_positive,rule,Duration
+MT0014665693,train,duration_not_positive,rule,Duration
+MT0004287283,test,duration_not_positive,rule,Duration
+MT0011869625,test,duration_not_positive,rule,Duration
+MT0006778622,train,duration_not_positive,rule,Duration
+MT0028694655,train,duration_not_positive,rule,Duration
+MT0001795697,train,duration_not_positive,rule,Duration
+MT0013746403,train,duration_not_positive,rule,Duration
+MT0010702898,train,duration_not_positive,rule,Duration
+MT0011914836,train,duration_not_positive,rule,Duration
+MT0013305827,train,duration_not_positive,rule,Duration
+MT0011772341,train,duration_not_positive,rule,Duration
+MT0002602057,test,duration_not_positive,rule,Duration
+MT0000369188,train,duration_not_positive,rule,Duration
+MT0004798790,train,duration_not_positive,rule,Duration
+MT0011510700,train,duration_not_positive,rule,Duration
+MT0013283837,train,duration_not_positive,rule,Duration
+MT0013764945,train,duration_not_positive,rule,Duration
+MT0006833696,train,duration_not_positive,rule,Duration
+MT0031574394,train,duration_not_positive,rule,Duration
+MT0010552303,train,duration_not_positive,rule,Duration
+MT0011162069,train,duration_not_positive,rule,Duration
+MT0001518335,test,duration_not_positive,rule,Duration
+MT0011767762,train,duration_not_positive,rule,Duration
+MT0002538335,test,duration_not_positive,rule,Duration
+MT0028569169,train,duration_not_positive,rule,Duration
+MT0011924283,train,duration_not_positive,rule,Duration
+MT0002294387,train,duration_not_positive,rule,Duration
+MT0011861922,test,duration_not_positive,rule,Duration
+A130-162,train,duration_not_positive,rule,Duration
+MT0026930415,train,duration_not_positive,rule,Duration
+MT0013349760,train,duration_not_positive,rule,Duration
+MT0008236217,train,duration_not_positive,rule,Duration
+MT0001639011,train,duration_not_positive,rule,Duration
+MT0006114773,train,duration_not_positive,rule,Duration
+MT0000080053,train,duration_not_positive,rule,Duration
+MT0012067911,train,duration_not_positive,rule,Duration
+MT0011894681,train,duration_not_positive,rule,Duration
+MT0015665796,test,duration_not_positive,rule,Duration
+MT0005033429,test,duration_not_positive,rule,Duration
+MT0011800641,test,duration_not_positive,rule,Duration
+A028,test,duration_not_positive,rule,Duration
+MT0000169836,train,duration_not_positive,rule,Duration
+MT0011398970,test,duration_not_positive,rule,Duration
+MT0016770768,test,duration_not_positive,rule,Duration
+MT0031868141,train,duration_not_positive,rule,Duration
+MT0010482550,train,duration_not_positive,rule,Duration
+MT0034988131,test,duration_not_positive,rule,Duration
+MT0002460914,train,duration_not_positive,rule,Duration
+MT0001510617,train,duration_not_positive,rule,Duration
+A160-149,train,duration_not_positive,rule,Duration
+MT0006880936,train,duration_not_positive,rule,Duration
+MT0032757175,train,duration_not_positive,rule,Duration
+MT0013184611,train,duration_not_positive,rule,Duration
+MT0031726825,train,duration_not_positive,rule,Duration
+MT0006633147,train,duration_not_positive,rule,Duration
+MT0031548988,train,duration_not_positive,rule,Duration
+MT0008138963,train,duration_not_positive,rule,Duration
+MT0014664637,test,duration_not_positive,rule,Duration
+MT0000526867,test,duration_not_positive,rule,Duration
+MT0029065626,test,duration_not_positive,rule,Duration
+MT0004551480,train,duration_not_positive,rule,Duration
+MT0001292451,train,duration_not_positive,rule,Duration
+MT0004844832,train,duration_not_positive,rule,Duration
+MT0012988776,test,duration_not_positive,rule,Duration
+MT0010777106,train,duration_not_positive,rule,Duration
+MT0011862487,test,duration_not_positive,rule,Duration
+MT0013070871,train,duration_not_positive,rule,Duration
+MT0002634024,test,duration_not_positive,rule,Duration
+MT0012023721,train,duration_not_positive,rule,Duration
+MT0004400843,test,duration_sentinel_9999,rule,Duration
+MT0003420996,test,duration_sentinel_9999,rule,Duration
+MT0014936205,train,duration_sentinel_9999,rule,Duration
+MT0003669917,train,duration_sentinel_9999,rule,Duration
+MT0015511866,test,duration_sentinel_9999,rule,Duration
+MT0000811743,train,duration_sentinel_9999,rule,Duration
+MT0008794071,train,duration_sentinel_9999,rule,Duration
+MT0030248025,train,duration_sentinel_9999,rule,Duration
+MT0004550434,train,duration_sentinel_9999,rule,Duration
+MT0011403548,train,duration_sentinel_9999,rule,Duration
+MT0004028719,test,duration_sentinel_9999,rule,Duration
+MT0013881862,train,duration_in_minutes,rule,Duration
+MT0015599764,test,duration_in_minutes,rule,Duration
+MT0013464231,train,duration_in_minutes,rule,Duration
+MT0033459750,train,duration_in_minutes,rule,Duration
+MT0000829531,train,duration_in_minutes,rule,Duration
+MT0005155949,test,duration_in_minutes,rule,Duration
+MT0009188643,test,duration_in_minutes,rule,Duration
+MT0015005100,train,duration_in_minutes,rule,Duration
+MT0012933678,train,duration_in_minutes,rule,Duration
+MT0001152664,train,duration_in_minutes,rule,Duration
+MT0004540242,train,duration_in_minutes,rule,Duration
+MT0002580064,train,duration_in_minutes,rule,Duration
+MT0000271454,train,duration_in_minutes,rule,Duration
+MT0003791678,test,duration_in_minutes,rule,Duration
+MT0010617945,test,duration_in_minutes,rule,Duration
+MT0000146966,train,duration_in_minutes,rule,Duration
+MT0030487841,train,duration_in_minutes,rule,Duration
+MT0008963540,test,duration_in_minutes,rule,Duration
+MT0001305550,test,duration_in_minutes,rule,Duration
+MT0013900095,train,duration_in_minutes,rule,Duration
+MT0003402538,train,duration_in_minutes,rule,Duration
+MT0008363189,train,duration_in_minutes,rule,Duration
+MT0001486960,train,duration_in_minutes,rule,Duration
+MT0003934644,train,duration_in_minutes,rule,Duration
+MT0009740290,train,duration_in_minutes,rule,Duration
+MT0015541501,train,duration_in_milliseconds,rule,Duration
+MT0000638634,test,duration_in_milliseconds,rule,Duration
+MT0028698324,test,duration_in_milliseconds,rule,Duration
+MT0010630017,train,duration_in_milliseconds,rule,Duration
+MT0005951020,train,duration_in_milliseconds,rule,Duration
+MT0002585767,train,duration_in_milliseconds,rule,Duration
+MT0001153847,test,duration_in_milliseconds,rule,Duration
+A085-69,train,duration_in_milliseconds,rule,Duration
+MT0002951872,train,duration_in_milliseconds,rule,Duration
+MT0000829765,train,duration_in_milliseconds,rule,Duration
+MT0000875199,test,duration_in_milliseconds,rule,Duration
+MT0010363782,train,duration_in_milliseconds,rule,Duration
+MT0002510318,train,duration_in_milliseconds,rule,Duration
+MT0014790813,train,duration_in_milliseconds,rule,Duration
+MT0034136847,test,duration_in_milliseconds,rule,Duration
+MT0026963572,train,duration_in_milliseconds,rule,Duration
+MT0034410340,train,duration_in_milliseconds,rule,Duration
+MT0001053268,train,duration_in_milliseconds,rule,Duration
+MT0003603497,train,duration_in_milliseconds,rule,Duration
+MT0012317309,train,duration_in_milliseconds,rule,Duration
+MT0007433643,test,duration_in_milliseconds,rule,Duration
+MT0001115644,train,duration_in_milliseconds,rule,Duration
+MT0001566152,train,duration_in_milliseconds,rule,Duration
+MT0031834881,train,duration_in_milliseconds,rule,Duration
+MT0000119987,test,duration_in_milliseconds,rule,Duration
+A103-99,test,duration_in_milliseconds,rule,Duration
+MT0004869271,train,duration_in_milliseconds,rule,Duration
+MT0003435704,train,duration_in_milliseconds,rule,Duration
+MT0026682960,train,duration_in_milliseconds,rule,Duration
+MT0000463371,train,duration_in_milliseconds,rule,Duration
+MT0014650360,train,duration_in_milliseconds,rule,Duration
+MT0001531856,train,duration_in_milliseconds,rule,Duration
+MT0000556349,train,duration_in_milliseconds,rule,Duration
+MT0004001989,train,duration_in_milliseconds,rule,Duration
+A025,test,duration_in_milliseconds,rule,Duration
+MT0030097307,train,duration_in_milliseconds,rule,Duration
+MT0000185453,test,duration_in_milliseconds,rule,Duration
+MT0008105399,train,duration_in_milliseconds,rule,Duration
+MT0027149420,train,duration_in_milliseconds,rule,Duration
+MT0000992846,test,duration_in_milliseconds,rule,Duration
+MT0001988811,train,duration_in_milliseconds,rule,Duration
+MT0034549623,train,duration_in_milliseconds,rule,Duration
+MT0000192982,test,duration_in_milliseconds,rule,Duration
+MT0008672387,train,duration_in_milliseconds,rule,Duration
+MT0000135916,train,duration_in_milliseconds,rule,Duration
+MT0008966305,train,duration_in_milliseconds,rule,Duration
+MT0013260233,train,duration_in_milliseconds,rule,Duration
+MT0003496132,train,duration_in_milliseconds,rule,Duration
+MT0028372740,train,duration_in_milliseconds,rule,Duration
+MT0009378909,test,duration_in_milliseconds,rule,Duration
+MT0004936799,train,duration_in_milliseconds,rule,Duration
+A152-108,train,duration_in_milliseconds,rule,Duration
+MT0002057142,train,duration_in_milliseconds,rule,Duration
+MT0005023904,train,duration_in_milliseconds,rule,Duration
+MT0000197431,train,duration_in_milliseconds,rule,Duration
+MT0005330350,train,duration_in_milliseconds,rule,Duration
+MT0011776369,train,duration_in_milliseconds,rule,Duration
+MT0000672880,train,duration_in_milliseconds,rule,Duration
+MT0026790435,train,duration_in_milliseconds,rule,Duration
+MT0012863101,test,duration_in_milliseconds,rule,Duration
+MT0000638634,test,actual_year_sentinel,rule,ActualYear
+MT0002585767,train,actual_year_sentinel,rule,ActualYear
+MT0007329488,train,actual_year_sentinel,rule,ActualYear
+MT0034410340,train,actual_year_sentinel,rule,ActualYear
+MT0003352308,test,actual_year_sentinel,rule,ActualYear
+MT0007057303,test,actual_year_sentinel,rule,ActualYear
+MT0001542457,train,actual_year_sentinel,rule,ActualYear
+MT0016976154,train,actual_year_sentinel,rule,ActualYear
+MT0003542756,test,actual_year_sentinel,rule,ActualYear
+MT0000829531,train,actual_year_sentinel,rule,ActualYear
+A196,train,actual_year_sentinel,rule,ActualYear
+MT0001032211,test,actual_year_sentinel,rule,ActualYear
+MT0010753520,test,actual_year_sentinel,rule,ActualYear
+MT0001661022,test,actual_year_sentinel,rule,ActualYear
+MT0008905908,train,actual_year_sentinel,rule,ActualYear
+MT0002595792,test,actual_year_sentinel,rule,ActualYear
+MT0003536193,train,actual_year_sentinel,rule,ActualYear
+MT0001193331,train,actual_year_sentinel,rule,ActualYear
+MT0014804830,test,actual_year_sentinel,rule,ActualYear
+MT0001152664,train,actual_year_sentinel,rule,ActualYear
+MT0031664726,train,actual_year_sentinel,rule,ActualYear
+MT0029825641,train,actual_year_sentinel,rule,ActualYear
+MT0004290389,train,actual_year_sentinel,rule,ActualYear
+A195,train,actual_year_sentinel,rule,ActualYear
+MT0014619583,train,actual_year_sentinel,rule,ActualYear
+MT0001929641,train,actual_year_sentinel,rule,ActualYear
+MT0026930415,train,actual_year_sentinel,rule,ActualYear
+MT0000848769,train,actual_year_sentinel,rule,ActualYear
+MT0013658337,train,actual_year_sentinel,rule,ActualYear
+MT0001972380,test,actual_year_sentinel,rule,ActualYear
+MT0003878494,train,actual_year_sentinel,rule,ActualYear
+MT0007906518,train,actual_year_sentinel,rule,ActualYear
+MT0009153900,test,actual_year_sentinel,rule,ActualYear
+MT0004692317,test,actual_year_sentinel,rule,ActualYear
+MT0000197431,train,actual_year_sentinel,rule,ActualYear
+MT0004131260,train,actual_year_sentinel,rule,ActualYear
+MT0004683099,test,actual_year_future,rule,ActualYear
+MT0002351905,test,actual_year_future,rule,ActualYear
+A052,train,actual_year_future,rule,ActualYear
+MT0008345160,train,actual_year_future,rule,ActualYear
+MT0006723128,train,actual_year_future,rule,ActualYear
+MT0005540907,train,actual_year_future,rule,ActualYear
+MT0000685538,train,actual_year_future,rule,ActualYear
+MT0006367176,train,actual_year_future,rule,ActualYear
+MT0003869539,train,actual_year_future,rule,ActualYear
+MT0012658386,train,actual_year_future,rule,ActualYear
+MT0006929157,test,actual_year_future,rule,ActualYear
+MT0000169836,train,actual_year_future,rule,ActualYear
+MT0035332435,train,actual_year_future,rule,ActualYear
+MT0030211400,train,actual_year_future,rule,ActualYear
+MT0001062700,test,actual_year_future,rule,ActualYear
+MT0001638394,test,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0009321428,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0011950450,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0007438571,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0005740567,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0003362617,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0014798420,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0030289937,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0000456939,test,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0001673884,test,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0026753827,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0001899447,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0035241675,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0006406298,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0004776609,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0011869625,test,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0000556349,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0013746403,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0010620026,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0001741017,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0006737689,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0001217651,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0004025604,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0002915967,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0028569169,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0001313815,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0001646256,test,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0031939057,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0000497520,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0008813307,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0003402538,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0004232099,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0001608499,test,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0026753145,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0007067293,test,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0006633147,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0010815151,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0005304966,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0030233759,train,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0009117202,test,actual_year_before_lowest,rule,ActualYear|LowestYear
+MT0000097948,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0001385947,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0011878109,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0001230298,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0003362617,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0000066236,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0011739779,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0009635394,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0000293345,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0001284282,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0028603801,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0003762220,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0004625127,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0033381821,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0008029439,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0001594582,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+A052,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+A103-99,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0007412921,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0005593407,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0031979912,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0008428932,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0007132421,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0007663424,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0004025604,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0010883435,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0000764951,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0014554353,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0005404111,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0012067911,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0030074137,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0000008995,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0003649209,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0002858390,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+A063-90,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+A152-108,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0028172888,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0010482550,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+A191,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0001058887,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0011487003,train,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0012988776,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0004850406,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0012863101,test,weights_count_mismatch,rule,MoodsAllWeights|GenreWeights|ThemeWeights|StyleWeights
+MT0032061091,train,count_column_mismatch,rule,num_Genres|num_MoodsAll
+A170,train,allmusic_id_sentinel,rule,AllMusic Id
+A179,train,allmusic_id_sentinel,rule,AllMusic Id
+A109-138,train,allmusic_id_sentinel,rule,AllMusic Id
+A165,train,allmusic_id_sentinel,rule,AllMusic Id
+MT0002007417,train,year_wrong_format,rule,Year
+MT0000097948,train,year_wrong_format,rule,Year
+MT0000092637,test,year_wrong_format,rule,Year
+MT0007860263,train,year_wrong_format,rule,Year
+MT0010100278,train,year_wrong_format,rule,Year
+MT0004397754,train,year_wrong_format,rule,Year
+MT0001590644,train,year_wrong_format,rule,Year
+MT0000325093,train,year_wrong_format,rule,Year
+MT0015541501,train,year_wrong_format,rule,Year
+MT0000638634,test,year_wrong_format,rule,Year
+MT0001610102,train,year_wrong_format,rule,Year
+MT0001266436,train,year_wrong_format,rule,Year
+MT0004400843,test,year_wrong_format,rule,Year
+MT0008953247,test,year_wrong_format,rule,Year
+MT0014953592,test,year_wrong_format,rule,Year
+MT0012004929,train,year_wrong_format,rule,Year
+MT0006475970,train,year_wrong_format,rule,Year
+MT0008891523,test,year_wrong_format,rule,Year
+MT0001638394,test,year_wrong_format,rule,Year
+MT0026933516,train,year_wrong_format,rule,Year
+MT0010065686,train,year_wrong_format,rule,Year
+MT0004212108,train,year_wrong_format,rule,Year
+MT0014974957,test,year_wrong_format,rule,Year
+MT0007401605,test,year_wrong_format,rule,Year
+MT0010630017,train,year_wrong_format,rule,Year
+MT0006635536,train,year_wrong_format,rule,Year
+MT0005951020,train,year_wrong_format,rule,Year
+MT0002585767,train,year_wrong_format,rule,Year
+MT0002006862,train,year_wrong_format,rule,Year
+MT0000685324,test,year_wrong_format,rule,Year
+MT0019766193,train,year_wrong_format,rule,Year
+MT0010100279,test,year_wrong_format,rule,Year
+MT0013881862,train,year_wrong_format,rule,Year
+MT0002366291,test,year_wrong_format,rule,Year
+MT0028593700,train,year_wrong_format,rule,Year
+MT0009008051,train,year_wrong_format,rule,Year
+MT0006742179,train,year_wrong_format,rule,Year
+MT0011924930,test,year_wrong_format,rule,Year
+MT0002052101,train,year_wrong_format,rule,Year
+MT0000011357,train,year_wrong_format,rule,Year
+MT0001385947,test,year_wrong_format,rule,Year
+MT0015599764,test,year_wrong_format,rule,Year
+MT0004444570,test,year_wrong_format,rule,Year
+MT0002142155,test,year_wrong_format,rule,Year
+MT0014693814,test,year_wrong_format,rule,Year
+MT0006773580,test,year_wrong_format,rule,Year
+MT0005409948,test,year_wrong_format,rule,Year
+MT0001356476,train,year_wrong_format,rule,Year
+MT0011878109,train,year_wrong_format,rule,Year
+MT0004896738,test,year_wrong_format,rule,Year
+MT0009495284,test,year_wrong_format,rule,Year
+MT0002390941,test,year_wrong_format,rule,Year
+MT0007493575,train,year_wrong_format,rule,Year
+MT0002840704,train,year_wrong_format,rule,Year
+MT0003304271,train,year_wrong_format,rule,Year
+MT0012976100,train,year_wrong_format,rule,Year
+MT0001230298,train,year_wrong_format,rule,Year
+MT0008276763,train,year_wrong_format,rule,Year
+MT0008327012,train,year_wrong_format,rule,Year
+MT0012159808,train,year_wrong_format,rule,Year
+MT0003109823,train,year_wrong_format,rule,Year
+MT0000082188,test,year_wrong_format,rule,Year
+MT0027696140,train,year_wrong_format,rule,Year
+MT0008690776,test,year_wrong_format,rule,Year
+MT0015139461,train,year_wrong_format,rule,Year
+MT0003286463,train,year_wrong_format,rule,Year
+MT0010054305,train,year_wrong_format,rule,Year
+MT0001297031,train,year_wrong_format,rule,Year
+MT0004683099,test,year_wrong_format,rule,Year
+MT0010506192,train,year_wrong_format,rule,Year
+MT0001370627,train,year_wrong_format,rule,Year
+MT0000059269,test,year_wrong_format,rule,Year
+MT0001523435,test,year_wrong_format,rule,Year
+MT0009321428,train,year_wrong_format,rule,Year
+MT0004890000,train,year_wrong_format,rule,Year
+MT0007329488,train,year_wrong_format,rule,Year
+MT0006919273,test,year_wrong_format,rule,Year
+MT0002239079,test,year_wrong_format,rule,Year
+MT0002951872,train,year_wrong_format,rule,Year
+MT0018031959,train,year_wrong_format,rule,Year
+MT0000829765,train,year_wrong_format,rule,Year
+MT0003213835,train,year_wrong_format,rule,Year
+MT0000875199,test,year_wrong_format,rule,Year
+MT0011950450,train,year_wrong_format,rule,Year
+MT0026900439,train,year_wrong_format,rule,Year
+MT0004558203,train,year_wrong_format,rule,Year
+MT0014005525,train,year_wrong_format,rule,Year
+MT0006431184,test,year_wrong_format,rule,Year
+MT0010363782,train,year_wrong_format,rule,Year
+MT0002510318,train,year_wrong_format,rule,Year
+MT0004692456,test,year_wrong_format,rule,Year
+MT0014790813,train,year_wrong_format,rule,Year
+MT0003909053,train,year_wrong_format,rule,Year
+MT0004489039,test,year_wrong_format,rule,Year
+MT0001134958,train,year_wrong_format,rule,Year
+MT0003117846,test,year_wrong_format,rule,Year
+MT0034136847,test,year_wrong_format,rule,Year
+MT0003970870,train,year_wrong_format,rule,Year
+MT0002277261,train,year_wrong_format,rule,Year
+MT0001954919,train,year_wrong_format,rule,Year
+MT0013464231,train,year_wrong_format,rule,Year
+MT0036368550,train,year_wrong_format,rule,Year
+MT0003503243,train,year_wrong_format,rule,Year
+MT0013590244,train,year_wrong_format,rule,Year
+MT0007438571,train,year_wrong_format,rule,Year
+MT0005740567,train,year_wrong_format,rule,Year
+MT0006022752,train,year_wrong_format,rule,Year
+MT0000886390,train,year_wrong_format,rule,Year
+MT0003362617,train,year_wrong_format,rule,Year
+MT0004020993,train,year_wrong_format,rule,Year
+MT0034410340,train,year_wrong_format,rule,Year
+MT0014781093,train,year_wrong_format,rule,Year
+MT0001323755,train,year_wrong_format,rule,Year
+MT0006036535,train,year_wrong_format,rule,Year
+MT0003352308,test,year_wrong_format,rule,Year
+MT0002351905,test,year_wrong_format,rule,Year
+MT0008211502,test,year_wrong_format,rule,Year
+MT0003402994,test,year_wrong_format,rule,Year
+MT0009781899,train,year_wrong_format,rule,Year
+MT0016933152,train,year_wrong_format,rule,Year
+MT0012521149,test,year_wrong_format,rule,Year
+MT0006078896,train,year_wrong_format,rule,Year
+MT0000540286,test,year_wrong_format,rule,Year
+MT0006522591,test,year_wrong_format,rule,Year
+MT0007276457,train,year_wrong_format,rule,Year
+MT0000615489,train,year_wrong_format,rule,Year
+MT0008371251,train,year_wrong_format,rule,Year
+MT0008307409,train,year_wrong_format,rule,Year
+MT0014703649,test,year_wrong_format,rule,Year
+MT0002714093,test,year_wrong_format,rule,Year
+MT0007057303,test,year_wrong_format,rule,Year
+MT0011933875,train,year_wrong_format,rule,Year
+MT0007410187,test,year_wrong_format,rule,Year
+MT0004772896,test,year_wrong_format,rule,Year
+MT0014798420,train,year_wrong_format,rule,Year
+MT0003081304,train,year_wrong_format,rule,Year
+MT0004500770,train,year_wrong_format,rule,Year
+MT0014439055,test,year_wrong_format,rule,Year
+MT0002532237,test,year_wrong_format,rule,Year
+MT0004829377,train,year_wrong_format,rule,Year
+MT0000832464,train,year_wrong_format,rule,Year
+MT0030289937,train,year_wrong_format,rule,Year
+MT0004816612,train,year_wrong_format,rule,Year
+MT0018793776,train,year_wrong_format,rule,Year
+MT0009635394,train,year_wrong_format,rule,Year
+MT0007280044,train,year_wrong_format,rule,Year
+MT0026236933,train,year_wrong_format,rule,Year
+MT0010290775,test,year_wrong_format,rule,Year
+MT0006434833,train,year_wrong_format,rule,Year
+MT0034800740,train,year_wrong_format,rule,Year
+MT0001016068,train,year_wrong_format,rule,Year
+MT0003603497,train,year_wrong_format,rule,Year
+MT0034852831,train,year_wrong_format,rule,Year
+MT0002360219,train,year_wrong_format,rule,Year
+MT0000105492,test,year_wrong_format,rule,Year
+MT0004113262,train,year_wrong_format,rule,Year
+MT0028081047,test,year_wrong_format,rule,Year
+MT0001277283,test,year_wrong_format,rule,Year
+MT0001284282,train,year_wrong_format,rule,Year
+MT0035974809,train,year_wrong_format,rule,Year
+MT0003025373,test,year_wrong_format,rule,Year
+MT0018288135,train,year_wrong_format,rule,Year
+MT0028603801,train,year_wrong_format,rule,Year
+MT0007766156,test,year_wrong_format,rule,Year
+MT0005072543,train,year_wrong_format,rule,Year
+MT0001542457,train,year_wrong_format,rule,Year
+MT0002909109,train,year_wrong_format,rule,Year
+MT0001927015,train,year_wrong_format,rule,Year
+MT0000169174,train,year_wrong_format,rule,Year
+MT0008649724,train,year_wrong_format,rule,Year
+MT0012317309,train,year_wrong_format,rule,Year
+MT0002810052,train,year_wrong_format,rule,Year
+MT0016976154,train,year_wrong_format,rule,Year
+MT0000456939,test,year_wrong_format,rule,Year
+MT0005294278,train,year_wrong_format,rule,Year
+MT0011451296,train,year_wrong_format,rule,Year
+MT0005974256,train,year_wrong_format,rule,Year
+MT0028338292,train,year_wrong_format,rule,Year
+MT0007795217,train,year_wrong_format,rule,Year
+MT0004512063,train,year_wrong_format,rule,Year
+MT0002709704,train,year_wrong_format,rule,Year
+MT0010723658,train,year_wrong_format,rule,Year
+MT0001115644,train,year_wrong_format,rule,Year
+MT0003542756,test,year_wrong_format,rule,Year
+MT0001566152,train,year_wrong_format,rule,Year
+MT0009968194,train,year_wrong_format,rule,Year
+MT0005001966,test,year_wrong_format,rule,Year
+MT0011503204,test,year_wrong_format,rule,Year
+MT0009418269,train,year_wrong_format,rule,Year
+MT0026753827,train,year_wrong_format,rule,Year
+MT0028615001,train,year_wrong_format,rule,Year
+MT0000829531,train,year_wrong_format,rule,Year
+MT0013064857,train,year_wrong_format,rule,Year
+MT0005155949,test,year_wrong_format,rule,Year
+MT0016971741,train,year_wrong_format,rule,Year
+MT0000119987,test,year_wrong_format,rule,Year
+MT0008029439,test,year_wrong_format,rule,Year
+MT0001117815,train,year_wrong_format,rule,Year
+MT0000186467,train,year_wrong_format,rule,Year
+MT0010676114,train,year_wrong_format,rule,Year
+MT0000177878,train,year_wrong_format,rule,Year
+MT0000042939,train,year_wrong_format,rule,Year
+MT0032332758,test,year_wrong_format,rule,Year
+MT0001594582,test,year_wrong_format,rule,Year
+MT0000408441,train,year_wrong_format,rule,Year
+MT0002099419,train,year_wrong_format,rule,Year
+MT0000044741,test,year_wrong_format,rule,Year
+MT0033319941,train,year_wrong_format,rule,Year
+MT0003345751,train,year_wrong_format,rule,Year
+MT0006587635,train,year_wrong_format,rule,Year
+MT0007644103,test,year_wrong_format,rule,Year
+MT0003629164,train,year_wrong_format,rule,Year
+MT0000426880,train,year_wrong_format,rule,Year
+MT0004425744,train,year_wrong_format,rule,Year
+MT0007757097,train,year_wrong_format,rule,Year
+MT0003420996,test,year_wrong_format,rule,Year
+MT0007659703,test,year_wrong_format,rule,Year
+MT0014936205,train,year_wrong_format,rule,Year
+MT0005387539,test,year_wrong_format,rule,Year
+MT0001194164,test,year_wrong_format,rule,Year
+MT0006391732,train,year_wrong_format,rule,Year
+MT0015883602,train,year_wrong_format,rule,Year
+MT0001899447,train,year_wrong_format,rule,Year
+MT0005331755,train,year_wrong_format,rule,Year
+MT0009041848,train,year_wrong_format,rule,Year
+MT0004869271,train,year_wrong_format,rule,Year
+MT0028293340,train,year_wrong_format,rule,Year
+MT0003435704,train,year_wrong_format,rule,Year
+MT0012895822,train,year_wrong_format,rule,Year
+MT0010257371,train,year_wrong_format,rule,Year
+MT0010611876,test,year_wrong_format,rule,Year
+MT0006813360,train,year_wrong_format,rule,Year
+MT0026682960,train,year_wrong_format,rule,Year
+MT0033430737,train,year_wrong_format,rule,Year
+MT0011308097,train,year_wrong_format,rule,Year
+MT0002014752,test,year_wrong_format,rule,Year
+MT0013416300,train,year_wrong_format,rule,Year
+MT0003587042,train,year_wrong_format,rule,Year
+MT0035037927,train,year_wrong_format,rule,Year
+MT0030484925,test,year_wrong_format,rule,Year
+MT0033818006,train,year_wrong_format,rule,Year
+MT0012004909,train,year_wrong_format,rule,Year
+MT0001661022,test,year_wrong_format,rule,Year
+MT0009495283,train,year_wrong_format,rule,Year
+MT0005752234,test,year_wrong_format,rule,Year
+MT0002485672,test,year_wrong_format,rule,Year
+MT0008345160,train,year_wrong_format,rule,Year
+MT0034064577,train,year_wrong_format,rule,Year
+MT0009495285,train,year_wrong_format,rule,Year
+MT0007412921,train,year_wrong_format,rule,Year
+MT0000670865,test,year_wrong_format,rule,Year
+MT0033841575,train,year_wrong_format,rule,Year
+MT0000315392,test,year_wrong_format,rule,Year
+MT0005253065,train,year_wrong_format,rule,Year
+MT0000619767,train,year_wrong_format,rule,Year
+MT0007828167,train,year_wrong_format,rule,Year
+MT0010510852,train,year_wrong_format,rule,Year
+MT0003263304,train,year_wrong_format,rule,Year
+MT0003085925,train,year_wrong_format,rule,Year
+MT0001757676,test,year_wrong_format,rule,Year
+MT0005593407,train,year_wrong_format,rule,Year
+MT0008883788,train,year_wrong_format,rule,Year
+MT0031841471,train,year_wrong_format,rule,Year
+MT0034991842,train,year_wrong_format,rule,Year
+MT0003748227,train,year_wrong_format,rule,Year
+MT0000720686,train,year_wrong_format,rule,Year
+MT0005625762,test,year_wrong_format,rule,Year
+MT0000277633,test,year_wrong_format,rule,Year
+MT0007037296,train,year_wrong_format,rule,Year
+MT0001332899,train,year_wrong_format,rule,Year
+MT0008308461,train,year_wrong_format,rule,Year
+MT0011677264,train,year_wrong_format,rule,Year
+MT0008184180,train,year_wrong_format,rule,Year
+MT0008905908,train,year_wrong_format,rule,Year
+MT0002894033,train,year_wrong_format,rule,Year
+MT0003362542,test,year_wrong_format,rule,Year
+MT0006723128,train,year_wrong_format,rule,Year
+MT0001276044,train,year_wrong_format,rule,Year
+MT0005426130,train,year_wrong_format,rule,Year
+MT0003570082,test,year_wrong_format,rule,Year
+MT0010574326,train,year_wrong_format,rule,Year
+MT0015511866,test,year_wrong_format,rule,Year
+MT0026330298,train,year_wrong_format,rule,Year
+MT0003965796,test,year_wrong_format,rule,Year
+MT0003501434,train,year_wrong_format,rule,Year
+MT0004087145,test,year_wrong_format,rule,Year
+MT0000353361,train,year_wrong_format,rule,Year
+MT0008113039,train,year_wrong_format,rule,Year
+MT0031875986,train,year_wrong_format,rule,Year
+MT0000441552,test,year_wrong_format,rule,Year
+MT0006406298,train,year_wrong_format,rule,Year
+MT0028813196,test,year_wrong_format,rule,Year
+MT0015428521,train,year_wrong_format,rule,Year
+MT0033717316,train,year_wrong_format,rule,Year
+MT0000315363,test,year_wrong_format,rule,Year
+MT0000027422,test,year_wrong_format,rule,Year
+MT0014082915,train,year_wrong_format,rule,Year
+MT0006683875,train,year_wrong_format,rule,Year
+MT0028752173,train,year_wrong_format,rule,Year
+MT0015715008,train,year_wrong_format,rule,Year
+MT0006188933,test,year_wrong_format,rule,Year
+MT0010695865,train,year_wrong_format,rule,Year
+MT0005540907,train,year_wrong_format,rule,Year
+MT0003402178,train,year_wrong_format,rule,Year
+MT0008237717,train,year_wrong_format,rule,Year
+MT0002595792,test,year_wrong_format,rule,Year
+MT0003037754,train,year_wrong_format,rule,Year
+MT0014650360,train,year_wrong_format,rule,Year
+MT0006877397,train,year_wrong_format,rule,Year
+MT0000318206,train,year_wrong_format,rule,Year
+MT0001157069,train,year_wrong_format,rule,Year
+MT0000780401,train,year_wrong_format,rule,Year
+MT0000685538,train,year_wrong_format,rule,Year
+MT0007607008,train,year_wrong_format,rule,Year
+MT0000095414,test,year_wrong_format,rule,Year
+MT0006778622,train,year_wrong_format,rule,Year
+MT0002362108,train,year_wrong_format,rule,Year
+MT0009400121,train,year_wrong_format,rule,Year
+MT0000162219,train,year_wrong_format,rule,Year
+MT0015587436,train,year_wrong_format,rule,Year
+MT0000487439,train,year_wrong_format,rule,Year
+MT0007282148,train,year_wrong_format,rule,Year
+MT0003536193,train,year_wrong_format,rule,Year
+MT0000811743,train,year_wrong_format,rule,Year
+MT0006232679,train,year_wrong_format,rule,Year
+MT0001531856,train,year_wrong_format,rule,Year
+MT0006612877,train,year_wrong_format,rule,Year
+MT0005029328,train,year_wrong_format,rule,Year
+MT0029166572,train,year_wrong_format,rule,Year
+MT0010261588,test,year_wrong_format,rule,Year
+MT0009312856,train,year_wrong_format,rule,Year
+MT0007508173,train,year_wrong_format,rule,Year
+MT0001810607,test,year_wrong_format,rule,Year
+MT0010169019,train,year_wrong_format,rule,Year
+MT0008554680,train,year_wrong_format,rule,Year
+MT0028228337,train,year_wrong_format,rule,Year
+MT0004001989,train,year_wrong_format,rule,Year
+MT0014586720,train,year_wrong_format,rule,Year
+MT0010739708,test,year_wrong_format,rule,Year
+MT0012637285,train,year_wrong_format,rule,Year
+MT0008515901,train,year_wrong_format,rule,Year
+MT0001284801,train,year_wrong_format,rule,Year
+MT0018651126,test,year_wrong_format,rule,Year
+MT0007477802,train,year_wrong_format,rule,Year
+MT0030349080,train,year_wrong_format,rule,Year
+MT0012933678,train,year_wrong_format,rule,Year
+MT0014964772,train,year_wrong_format,rule,Year
+MT0001152664,train,year_wrong_format,rule,Year
+MT0004469135,train,year_wrong_format,rule,Year
+MT0004609722,test,year_wrong_format,rule,Year
+MT0031664726,train,year_wrong_format,rule,Year
+MT0007384768,train,year_wrong_format,rule,Year
+MT0000446304,test,year_wrong_format,rule,Year
+MT0001829666,train,year_wrong_format,rule,Year
+MT0008734186,test,year_wrong_format,rule,Year
+MT0001634305,test,year_wrong_format,rule,Year
+MT0001362313,train,year_wrong_format,rule,Year
+MT0000268576,test,year_wrong_format,rule,Year
+MT0006367176,train,year_wrong_format,rule,Year
+MT0002477987,train,year_wrong_format,rule,Year
+MT0000255724,test,year_wrong_format,rule,Year
+MT0005265641,test,year_wrong_format,rule,Year
+MT0002771537,train,year_wrong_format,rule,Year
+MT0010620026,train,year_wrong_format,rule,Year
+MT0008972801,test,year_wrong_format,rule,Year
+MT0004514306,train,year_wrong_format,rule,Year
+MT0009164591,train,year_wrong_format,rule,Year
+MT0011914836,train,year_wrong_format,rule,Year
+MT0012619690,train,year_wrong_format,rule,Year
+MT0007961100,train,year_wrong_format,rule,Year
+MT0018044514,train,year_wrong_format,rule,Year
+MT0013328261,train,year_wrong_format,rule,Year
+MT0006737689,train,year_wrong_format,rule,Year
+MT0001644811,train,year_wrong_format,rule,Year
+MT0009010830,test,year_wrong_format,rule,Year
+MT0008632122,train,year_wrong_format,rule,Year
+MT0002343207,train,year_wrong_format,rule,Year
+MT0003023886,train,year_wrong_format,rule,Year
+MT0003859252,train,year_wrong_format,rule,Year
+MT0004497478,train,year_wrong_format,rule,Year
+MT0004240748,test,year_wrong_format,rule,Year
+MT0004540242,train,year_wrong_format,rule,Year
+MT0017971951,test,year_wrong_format,rule,Year
+MT0008899266,train,year_wrong_format,rule,Year
+MT0005523766,train,year_wrong_format,rule,Year
+MT0001453285,test,year_wrong_format,rule,Year
+MT0008105399,train,year_wrong_format,rule,Year
+MT0001862892,train,year_wrong_format,rule,Year
+MT0004963809,test,year_wrong_format,rule,Year
+MT0003907045,train,year_wrong_format,rule,Year
+MT0007132421,train,year_wrong_format,rule,Year
+MT0001521543,test,year_wrong_format,rule,Year
+MT0011772341,train,year_wrong_format,rule,Year
+MT0000721873,test,year_wrong_format,rule,Year
+MT0002602057,test,year_wrong_format,rule,Year
+MT0027149420,train,year_wrong_format,rule,Year
+MT0000369188,train,year_wrong_format,rule,Year
+MT0004798790,train,year_wrong_format,rule,Year
+MT0006417602,train,year_wrong_format,rule,Year
+MT0007797719,train,year_wrong_format,rule,Year
+MT0001671399,train,year_wrong_format,rule,Year
+MT0001256033,train,year_wrong_format,rule,Year
+MT0028627699,test,year_wrong_format,rule,Year
+MT0013637631,train,year_wrong_format,rule,Year
+MT0006937715,train,year_wrong_format,rule,Year
+MT0032235381,train,year_wrong_format,rule,Year
+MT0003868390,train,year_wrong_format,rule,Year
+MT0014992356,train,year_wrong_format,rule,Year
+MT0000992846,test,year_wrong_format,rule,Year
+MT0004073991,train,year_wrong_format,rule,Year
+MT0007556029,test,year_wrong_format,rule,Year
+MT0005802574,train,year_wrong_format,rule,Year
+MT0002113056,train,year_wrong_format,rule,Year
+MT0007113915,train,year_wrong_format,rule,Year
+MT0010674859,train,year_wrong_format,rule,Year
+MT0003329820,train,year_wrong_format,rule,Year
+MT0001217651,train,year_wrong_format,rule,Year
+MT0005241287,test,year_wrong_format,rule,Year
+MT0000643201,train,year_wrong_format,rule,Year
+MT0009390091,train,year_wrong_format,rule,Year
+MT0004290389,train,year_wrong_format,rule,Year
+MT0001397431,train,year_wrong_format,rule,Year
+MT0014498396,train,year_wrong_format,rule,Year
+MT0013209458,train,year_wrong_format,rule,Year
+MT0008794071,train,year_wrong_format,rule,Year
+MT0030504803,train,year_wrong_format,rule,Year
+MT0003175531,test,year_wrong_format,rule,Year
+MT0034549623,train,year_wrong_format,rule,Year
+MT0000638424,train,year_wrong_format,rule,Year
+MT0003729518,train,year_wrong_format,rule,Year
+MT0007663424,train,year_wrong_format,rule,Year
+MT0002701422,train,year_wrong_format,rule,Year
+MT0009169626,test,year_wrong_format,rule,Year
+MT0009206381,test,year_wrong_format,rule,Year
+MT0005486154,train,year_wrong_format,rule,Year
+MT0008863436,test,year_wrong_format,rule,Year
+MT0002604697,train,year_wrong_format,rule,Year
+MT0031925901,train,year_wrong_format,rule,Year
+MT0002139311,train,year_wrong_format,rule,Year
+MT0000766316,test,year_wrong_format,rule,Year
+MT0000747666,test,year_wrong_format,rule,Year
+MT0000380971,train,year_wrong_format,rule,Year
+MT0004025604,train,year_wrong_format,rule,Year
+MT0007728545,train,year_wrong_format,rule,Year
+MT0000271454,train,year_wrong_format,rule,Year
+MT0027859587,train,year_wrong_format,rule,Year
+MT0010706869,train,year_wrong_format,rule,Year
+MT0014619583,train,year_wrong_format,rule,Year
+MT0000764951,test,year_wrong_format,rule,Year
+MT0014554353,train,year_wrong_format,rule,Year
+MT0013289749,train,year_wrong_format,rule,Year
+MT0013960578,train,year_wrong_format,rule,Year
+MT0002006203,train,year_wrong_format,rule,Year
+MT0009174874,test,year_wrong_format,rule,Year
+A014,train,year_wrong_format,rule,Year
+MT0000950090,test,year_wrong_format,rule,Year
+MT0028452849,train,year_wrong_format,rule,Year
+MT0010100283,train,year_wrong_format,rule,Year
+MT0001298241,test,year_wrong_format,rule,Year
+MT0001920501,train,year_wrong_format,rule,Year
+MT0027535695,test,year_wrong_format,rule,Year
+MT0008596537,train,year_wrong_format,rule,Year
+MT0000854722,train,year_wrong_format,rule,Year
+MT0015477550,train,year_wrong_format,rule,Year
+MT0003504525,train,year_wrong_format,rule,Year
+MT0016918508,train,year_wrong_format,rule,Year
+MT0001528638,train,year_wrong_format,rule,Year
+MT0001518335,test,year_wrong_format,rule,Year
+MT0003320924,train,year_wrong_format,rule,Year
+MT0003869539,train,year_wrong_format,rule,Year
+MT0001109401,test,year_wrong_format,rule,Year
+MT0011957429,train,year_wrong_format,rule,Year
+MT0010617945,test,year_wrong_format,rule,Year
+MT0008279825,test,year_wrong_format,rule,Year
+MT0002538335,test,year_wrong_format,rule,Year
+MT0001309422,train,year_wrong_format,rule,Year
+MT0000807741,train,year_wrong_format,rule,Year
+MT0000225806,test,year_wrong_format,rule,Year
+MT0008363839,train,year_wrong_format,rule,Year
+MT0000245808,test,year_wrong_format,rule,Year
+MT0001547111,train,year_wrong_format,rule,Year
+MT0000171852,train,year_wrong_format,rule,Year
+MT0004840819,train,year_wrong_format,rule,Year
+MT0002915967,train,year_wrong_format,rule,Year
+MT0002479795,test,year_wrong_format,rule,Year
+MT0032050779,train,year_wrong_format,rule,Year
+MT0005262725,test,year_wrong_format,rule,Year
+MT0009220462,test,year_wrong_format,rule,Year
+MT0000151529,test,year_wrong_format,rule,Year
+MT0003354468,test,year_wrong_format,rule,Year
+MT0000546446,train,year_wrong_format,rule,Year
+MT0003144898,test,year_wrong_format,rule,Year
+MT0015929505,train,year_wrong_format,rule,Year
+MT0032782452,train,year_wrong_format,rule,Year
+MT0002034238,test,year_wrong_format,rule,Year
+MT0035974819,train,year_wrong_format,rule,Year
+MT0000146966,train,year_wrong_format,rule,Year
+MT0008672387,train,year_wrong_format,rule,Year
+MT0003603772,train,year_wrong_format,rule,Year
+MT0001313815,train,year_wrong_format,rule,Year
+MT0000135916,train,year_wrong_format,rule,Year
+MT0000475876,test,year_wrong_format,rule,Year
+MT0026378461,train,year_wrong_format,rule,Year
+MT0009693151,train,year_wrong_format,rule,Year
+MT0013868618,train,year_wrong_format,rule,Year
+MT0007390015,test,year_wrong_format,rule,Year
+MT0011374266,train,year_wrong_format,rule,Year
+MT0002294387,train,year_wrong_format,rule,Year
+MT0015465230,train,year_wrong_format,rule,Year
+MT0000119701,test,year_wrong_format,rule,Year
+MT0009360971,test,year_wrong_format,rule,Year
+MT0012658386,train,year_wrong_format,rule,Year
+MT0031939057,train,year_wrong_format,rule,Year
+MT0001899867,train,year_wrong_format,rule,Year
+MT0005660001,train,year_wrong_format,rule,Year
+MT0002962258,test,year_wrong_format,rule,Year
+MT0000299291,test,year_wrong_format,rule,Year
+MT0013678986,train,year_wrong_format,rule,Year
+MT0012697686,train,year_wrong_format,rule,Year
+MT0013929650,train,year_wrong_format,rule,Year
+MT0008966305,train,year_wrong_format,rule,Year
+MT0000045345,train,year_wrong_format,rule,Year
+MT0013800071,train,year_wrong_format,rule,Year
+MT0018669856,train,year_wrong_format,rule,Year
+MT0001095298,train,year_wrong_format,rule,Year
+MT0000850050,train,year_wrong_format,rule,Year
+MT0030487841,train,year_wrong_format,rule,Year
+MT0010956902,train,year_wrong_format,rule,Year
+MT0032628164,train,year_wrong_format,rule,Year
+MT0027182657,train,year_wrong_format,rule,Year
+MT0004293364,train,year_wrong_format,rule,Year
+MT0008236217,train,year_wrong_format,rule,Year
+MT0001639011,train,year_wrong_format,rule,Year
+MT0006114773,train,year_wrong_format,rule,Year
+MT0001770136,train,year_wrong_format,rule,Year
+MT0030248025,train,year_wrong_format,rule,Year
+MT0003216840,train,year_wrong_format,rule,Year
+MT0000124779,test,year_wrong_format,rule,Year
+MT0004440606,train,year_wrong_format,rule,Year
+MT0002179342,train,year_wrong_format,rule,Year
+MT0000080053,train,year_wrong_format,rule,Year
+MT0001404677,train,year_wrong_format,rule,Year
+MT0010862394,train,year_wrong_format,rule,Year
+MT0030074137,train,year_wrong_format,rule,Year
+MT0004842694,train,year_wrong_format,rule,Year
+MT0005715715,train,year_wrong_format,rule,Year
+MT0000848769,train,year_wrong_format,rule,Year
+MT0002784741,train,year_wrong_format,rule,Year
+MT0015665796,test,year_wrong_format,rule,Year
+MT0007142175,train,year_wrong_format,rule,Year
+MT0005621435,train,year_wrong_format,rule,Year
+MT0006397809,test,year_wrong_format,rule,Year
+MT0004883551,train,year_wrong_format,rule,Year
+MT0010305995,test,year_wrong_format,rule,Year
+MT0000497520,train,year_wrong_format,rule,Year
+MT0009164605,train,year_wrong_format,rule,Year
+MT0002222944,train,year_wrong_format,rule,Year
+MT0004352104,train,year_wrong_format,rule,Year
+MT0008960612,train,year_wrong_format,rule,Year
+MT0003496132,train,year_wrong_format,rule,Year
+MT0005241699,train,year_wrong_format,rule,Year
+MT0003300388,test,year_wrong_format,rule,Year
+MT0026795261,test,year_wrong_format,rule,Year
+MT0010203716,test,year_wrong_format,rule,Year
+MT0028372740,train,year_wrong_format,rule,Year
+MT0015950558,train,year_wrong_format,rule,Year
+MT0009741521,test,year_wrong_format,rule,Year
+MT0028798040,test,year_wrong_format,rule,Year
+MT0006929157,test,year_wrong_format,rule,Year
+MT0000287921,train,year_wrong_format,rule,Year
+MT0026697228,train,year_wrong_format,rule,Year
+MT0009521580,test,year_wrong_format,rule,Year
+MT0013658337,train,year_wrong_format,rule,Year
+MT0004725405,train,year_wrong_format,rule,Year
+MT0001972380,test,year_wrong_format,rule,Year
+MT0010085729,test,year_wrong_format,rule,Year
+MT0008813307,train,year_wrong_format,rule,Year
+MT0002760912,test,year_wrong_format,rule,Year
+MT0030362299,train,year_wrong_format,rule,Year
+MT0005404247,train,year_wrong_format,rule,Year
+MT0002347246,train,year_wrong_format,rule,Year
+MT0010344415,train,year_wrong_format,rule,Year
+MT0034677542,train,year_wrong_format,rule,Year
+MT0006654122,train,year_wrong_format,rule,Year
+MT0003878494,train,year_wrong_format,rule,Year
+MT0001305550,test,year_wrong_format,rule,Year
+MT0000169836,train,year_wrong_format,rule,Year
+MT0005083885,train,year_wrong_format,rule,Year
+MT0006640142,test,year_wrong_format,rule,Year
+MT0035833639,train,year_wrong_format,rule,Year
+MT0013101577,train,year_wrong_format,rule,Year
+MT0007419064,train,year_wrong_format,rule,Year
+MT0013900095,train,year_wrong_format,rule,Year
+MT0001526514,train,year_wrong_format,rule,Year
+MT0002858390,train,year_wrong_format,rule,Year
+MT0011204639,train,year_wrong_format,rule,Year
+MT0001265984,test,year_wrong_format,rule,Year
+MT0006771406,train,year_wrong_format,rule,Year
+MT0009075362,test,year_wrong_format,rule,Year
+MT0005030845,train,year_wrong_format,rule,Year
+MT0006431807,train,year_wrong_format,rule,Year
+MT0012930833,test,year_wrong_format,rule,Year
+MT0031868141,train,year_wrong_format,rule,Year
+MT0009208842,train,year_wrong_format,rule,Year
+MT0000901959,test,year_wrong_format,rule,Year
+MT0005417719,train,year_wrong_format,rule,Year
+MT0010100333,train,year_wrong_format,rule,Year
+MT0018024152,train,year_wrong_format,rule,Year
+MT0001435061,train,year_wrong_format,rule,Year
+MT0010674530,test,year_wrong_format,rule,Year
+MT0005944471,train,year_wrong_format,rule,Year
+MT0008147388,test,year_wrong_format,rule,Year
+MT0001779167,test,year_wrong_format,rule,Year
+MT0028172888,test,year_wrong_format,rule,Year
+MT0011448773,train,year_wrong_format,rule,Year
+MT0002903697,test,year_wrong_format,rule,Year
+MT0001497786,train,year_wrong_format,rule,Year
+MT0003402538,train,year_wrong_format,rule,Year
+MT0012030591,test,year_wrong_format,rule,Year
+MT0011069243,train,year_wrong_format,rule,Year
+MT0009464817,train,year_wrong_format,rule,Year
+MT0008806305,train,year_wrong_format,rule,Year
+MT0014948707,test,year_wrong_format,rule,Year
+MT0002645049,train,year_wrong_format,rule,Year
+MT0004033010,train,year_wrong_format,rule,Year
+MT0001193202,test,year_wrong_format,rule,Year
+MT0007906518,train,year_wrong_format,rule,Year
+MT0006492385,train,year_wrong_format,rule,Year
+MT0005189351,train,year_wrong_format,rule,Year
+MT0008636271,train,year_wrong_format,rule,Year
+MT0005916227,train,year_wrong_format,rule,Year
+MT0002844771,train,year_wrong_format,rule,Year
+MT0004317784,train,year_wrong_format,rule,Year
+MT0004550434,train,year_wrong_format,rule,Year
+MT0001058887,test,year_wrong_format,rule,Year
+MT0003935299,train,year_wrong_format,rule,Year
+MT0032892262,test,year_wrong_format,rule,Year
+MT0003428477,train,year_wrong_format,rule,Year
+MT0000954088,train,year_wrong_format,rule,Year
+MT0000664362,train,year_wrong_format,rule,Year
+MT0011594970,test,year_wrong_format,rule,Year
+MT0000900387,train,year_wrong_format,rule,Year
+MT0010236541,train,year_wrong_format,rule,Year
+MT0008363189,train,year_wrong_format,rule,Year
+MT0003903675,train,year_wrong_format,rule,Year
+MT0002999366,train,year_wrong_format,rule,Year
+MT0015760726,train,year_wrong_format,rule,Year
+MT0008166431,train,year_wrong_format,rule,Year
+MT0001608499,test,year_wrong_format,rule,Year
+MT0010902792,train,year_wrong_format,rule,Year
+MT0002371970,test,year_wrong_format,rule,Year
+MT0026753145,train,year_wrong_format,rule,Year
+MT0002057142,train,year_wrong_format,rule,Year
+MT0027053023,train,year_wrong_format,rule,Year
+MT0004485367,test,year_wrong_format,rule,Year
+MT0000031210,test,year_wrong_format,rule,Year
+MT0001321861,test,year_wrong_format,rule,Year
+MT0026712161,train,year_wrong_format,rule,Year
+MT0001841416,train,year_wrong_format,rule,Year
+MT0011487003,train,year_wrong_format,rule,Year
+MT0010468178,train,year_wrong_format,rule,Year
+MT0015546206,train,year_wrong_format,rule,Year
+MT0034197846,train,year_wrong_format,rule,Year
+MT0005023904,train,year_wrong_format,rule,Year
+MT0010261584,train,year_wrong_format,rule,Year
+MT0005630273,train,year_wrong_format,rule,Year
+MT0013280170,test,year_wrong_format,rule,Year
+MT0029861029,train,year_wrong_format,rule,Year
+MT0001889244,train,year_wrong_format,rule,Year
+MT0009904717,test,year_wrong_format,rule,Year
+MT0006843007,train,year_wrong_format,rule,Year
+MT0003880691,train,year_wrong_format,rule,Year
+MT0014664637,test,year_wrong_format,rule,Year
+MT0005763004,train,year_wrong_format,rule,Year
+MT0010815151,train,year_wrong_format,rule,Year
+MT0003796752,train,year_wrong_format,rule,Year
+MT0005304966,train,year_wrong_format,rule,Year
+MT0001891260,test,year_wrong_format,rule,Year
+MT0002068648,train,year_wrong_format,rule,Year
+MT0030233759,train,year_wrong_format,rule,Year
+MT0016469828,train,year_wrong_format,rule,Year
+MT0005478759,test,year_wrong_format,rule,Year
+MT0002986568,train,year_wrong_format,rule,Year
+A105-117,train,year_wrong_format,rule,Year
+MT0002698706,train,year_wrong_format,rule,Year
+MT0001583214,test,year_wrong_format,rule,Year
+MT0012005920,test,year_wrong_format,rule,Year
+MT0001137053,test,year_wrong_format,rule,Year
+MT0018029465,test,year_wrong_format,rule,Year
+MT0001193971,test,year_wrong_format,rule,Year
+MT0008149831,train,year_wrong_format,rule,Year
+MT0007147603,test,year_wrong_format,rule,Year
+MT0001195535,test,year_wrong_format,rule,Year
+MT0009495280,test,year_wrong_format,rule,Year
+MT0002549047,train,year_wrong_format,rule,Year
+MT0014845647,test,year_wrong_format,rule,Year
+MT0030211400,train,year_wrong_format,rule,Year
+MT0000727738,train,year_wrong_format,rule,Year
+MT0003934644,train,year_wrong_format,rule,Year
+MT0015028144,test,year_wrong_format,rule,Year
+MT0004551480,train,year_wrong_format,rule,Year
+MT0009368615,test,year_wrong_format,rule,Year
+MT0004548391,train,year_wrong_format,rule,Year
+MT0001972829,test,year_wrong_format,rule,Year
+MT0003788939,train,year_wrong_format,rule,Year
+MT0004476235,train,year_wrong_format,rule,Year
+MT0009213083,test,year_wrong_format,rule,Year
+MT0002700026,train,year_wrong_format,rule,Year
+MT0003353794,train,year_wrong_format,rule,Year
+MT0006357085,train,year_wrong_format,rule,Year
+MT0020034314,test,year_wrong_format,rule,Year
+MT0001292451,train,year_wrong_format,rule,Year
+MT0005330350,train,year_wrong_format,rule,Year
+MT0000214287,test,year_wrong_format,rule,Year
+MT0001331047,train,year_wrong_format,rule,Year
+MT0007730975,test,year_wrong_format,rule,Year
+MT0001514284,train,year_wrong_format,rule,Year
+MT0001102610,train,year_wrong_format,rule,Year
+MT0009239443,train,year_wrong_format,rule,Year
+MT0009117202,test,year_wrong_format,rule,Year
+MT0004091857,train,year_wrong_format,rule,Year
+MT0018450519,test,year_wrong_format,rule,Year
+MT0010777106,train,year_wrong_format,rule,Year
+MT0031618741,train,year_wrong_format,rule,Year
+MT0004137658,train,year_wrong_format,rule,Year
+MT0010100285,train,year_wrong_format,rule,Year
+MT0005666606,train,year_wrong_format,rule,Year
+MT0033974184,train,year_wrong_format,rule,Year
+MT0028445777,train,year_wrong_format,rule,Year
+MT0009740290,train,year_wrong_format,rule,Year
+MT0006879985,train,year_wrong_format,rule,Year
+MT0002907679,train,year_wrong_format,rule,Year
+MT0009233872,test,year_wrong_format,rule,Year
+MT0004850406,test,year_wrong_format,rule,Year
+MT0006514225,test,year_wrong_format,rule,Year
+MT0030247926,train,year_wrong_format,rule,Year
+MT0008431795,train,year_wrong_format,rule,Year
+MT0026790435,train,year_wrong_format,rule,Year
+MT0034552648,train,year_wrong_format,rule,Year
+MT0006713730,train,year_wrong_format,rule,Year
+MT0001062700,test,year_wrong_format,rule,Year
+MT0004131260,train,year_wrong_format,rule,Year
+MT0002007417,train,lowest_year_wrong_format,rule,LowestYear
+MT0030214520,test,lowest_year_wrong_format,rule,LowestYear
+MT0009005900,test,lowest_year_wrong_format,rule,LowestYear
+MT0010715611,train,lowest_year_wrong_format,rule,LowestYear
+MT0001610102,train,lowest_year_wrong_format,rule,LowestYear
+MT0006169551,train,lowest_year_wrong_format,rule,LowestYear
+MT0028698324,test,lowest_year_wrong_format,rule,LowestYear
+MT0005774267,train,lowest_year_wrong_format,rule,LowestYear
+MT0031049140,train,lowest_year_wrong_format,rule,LowestYear
+MT0033159895,train,lowest_year_wrong_format,rule,LowestYear
+MT0007412399,test,lowest_year_wrong_format,rule,LowestYear
+MT0000011357,train,lowest_year_wrong_format,rule,LowestYear
+MT0014693814,test,lowest_year_wrong_format,rule,LowestYear
+MT0012398546,train,lowest_year_wrong_format,rule,LowestYear
+MT0001356476,train,lowest_year_wrong_format,rule,LowestYear
+MT0009469599,train,lowest_year_wrong_format,rule,LowestYear
+MT0031964947,train,lowest_year_wrong_format,rule,LowestYear
+MT0006708402,train,lowest_year_wrong_format,rule,LowestYear
+MT0000419956,train,lowest_year_wrong_format,rule,LowestYear
+MT0012909507,train,lowest_year_wrong_format,rule,LowestYear
+MT0004395306,train,lowest_year_wrong_format,rule,LowestYear
+MT0012854734,train,lowest_year_wrong_format,rule,LowestYear
+MT0033512773,train,lowest_year_wrong_format,rule,LowestYear
+MT0006919273,test,lowest_year_wrong_format,rule,LowestYear
+MT0006400514,test,lowest_year_wrong_format,rule,LowestYear
+MT0012634038,train,lowest_year_wrong_format,rule,LowestYear
+MT0010363782,train,lowest_year_wrong_format,rule,LowestYear
+MT0003117846,test,lowest_year_wrong_format,rule,LowestYear
+MT0003970870,train,lowest_year_wrong_format,rule,LowestYear
+MT0005469880,train,lowest_year_wrong_format,rule,LowestYear
+MT0026963572,train,lowest_year_wrong_format,rule,LowestYear
+MT0004422924,train,lowest_year_wrong_format,rule,LowestYear
+MT0006196650,test,lowest_year_wrong_format,rule,LowestYear
+MT0000066236,train,lowest_year_wrong_format,rule,LowestYear
+MT0012823048,train,lowest_year_wrong_format,rule,LowestYear
+MT0001509368,train,lowest_year_wrong_format,rule,LowestYear
+MT0033345959,train,lowest_year_wrong_format,rule,LowestYear
+MT0002087541,train,lowest_year_wrong_format,rule,LowestYear
+MT0003402994,test,lowest_year_wrong_format,rule,LowestYear
+MT0009781899,train,lowest_year_wrong_format,rule,LowestYear
+MT0009619048,test,lowest_year_wrong_format,rule,LowestYear
+MT0000534539,test,lowest_year_wrong_format,rule,LowestYear
+MT0026811443,train,lowest_year_wrong_format,rule,LowestYear
+MT0010850805,train,lowest_year_wrong_format,rule,LowestYear
+MT0004194402,train,lowest_year_wrong_format,rule,LowestYear
+MT0027797339,train,lowest_year_wrong_format,rule,LowestYear
+MT0004970058,train,lowest_year_wrong_format,rule,LowestYear
+MT0003328491,train,lowest_year_wrong_format,rule,LowestYear
+MT0005519111,train,lowest_year_wrong_format,rule,LowestYear
+MT0006876450,train,lowest_year_wrong_format,rule,LowestYear
+MT0005761702,train,lowest_year_wrong_format,rule,LowestYear
+MT0001509615,test,lowest_year_wrong_format,rule,LowestYear
+MT0007859380,test,lowest_year_wrong_format,rule,LowestYear
+MT0000293345,test,lowest_year_wrong_format,rule,LowestYear
+MT0001277283,test,lowest_year_wrong_format,rule,LowestYear
+MT0005072543,train,lowest_year_wrong_format,rule,LowestYear
+MT0010710874,train,lowest_year_wrong_format,rule,LowestYear
+MT0034211183,train,lowest_year_wrong_format,rule,LowestYear
+MT0033459750,train,lowest_year_wrong_format,rule,LowestYear
+MT0002078701,train,lowest_year_wrong_format,rule,LowestYear
+MT0010392442,test,lowest_year_wrong_format,rule,LowestYear
+MT0010007882,train,lowest_year_wrong_format,rule,LowestYear
+MT0001673884,test,lowest_year_wrong_format,rule,LowestYear
+MT0001267997,train,lowest_year_wrong_format,rule,LowestYear
+MT0004625127,train,lowest_year_wrong_format,rule,LowestYear
+MT0005001966,test,lowest_year_wrong_format,rule,LowestYear
+MT0028615001,train,lowest_year_wrong_format,rule,LowestYear
+MT0005155949,test,lowest_year_wrong_format,rule,LowestYear
+MT0016971741,train,lowest_year_wrong_format,rule,LowestYear
+MT0001594582,test,lowest_year_wrong_format,rule,LowestYear
+MT0002099419,train,lowest_year_wrong_format,rule,LowestYear
+MT0013649307,train,lowest_year_wrong_format,rule,LowestYear
+MT0008673460,train,lowest_year_wrong_format,rule,LowestYear
+MT0007644103,test,lowest_year_wrong_format,rule,LowestYear
+MT0001189913,test,lowest_year_wrong_format,rule,LowestYear
+MT0028937743,train,lowest_year_wrong_format,rule,LowestYear
+MT0011920419,train,lowest_year_wrong_format,rule,LowestYear
+MT0000853072,test,lowest_year_wrong_format,rule,LowestYear
+MT0005451862,train,lowest_year_wrong_format,rule,LowestYear
+MT0005331755,train,lowest_year_wrong_format,rule,LowestYear
+MT0007071481,train,lowest_year_wrong_format,rule,LowestYear
+MT0002762445,train,lowest_year_wrong_format,rule,LowestYear
+MT0009188643,test,lowest_year_wrong_format,rule,LowestYear
+MT0026898936,test,lowest_year_wrong_format,rule,LowestYear
+MT0010611876,test,lowest_year_wrong_format,rule,LowestYear
+MT0033430737,train,lowest_year_wrong_format,rule,LowestYear
+MT0008999898,test,lowest_year_wrong_format,rule,LowestYear
+MT0030203700,train,lowest_year_wrong_format,rule,LowestYear
+MT0011922905,test,lowest_year_wrong_format,rule,LowestYear
+MT0008368311,train,lowest_year_wrong_format,rule,LowestYear
+MT0035241675,train,lowest_year_wrong_format,rule,LowestYear
+MT0009385684,train,lowest_year_wrong_format,rule,LowestYear
+MT0006171393,test,lowest_year_wrong_format,rule,LowestYear
+MT0032643023,train,lowest_year_wrong_format,rule,LowestYear
+MT0004781165,train,lowest_year_wrong_format,rule,LowestYear
+MT0005253065,train,lowest_year_wrong_format,rule,LowestYear
+MT0012459878,train,lowest_year_wrong_format,rule,LowestYear
+MT0006528309,train,lowest_year_wrong_format,rule,LowestYear
+MT0002472723,train,lowest_year_wrong_format,rule,LowestYear
+MT0001757676,test,lowest_year_wrong_format,rule,LowestYear
+MT0005593407,train,lowest_year_wrong_format,rule,LowestYear
+MT0012844418,test,lowest_year_wrong_format,rule,LowestYear
+MT0000720686,train,lowest_year_wrong_format,rule,LowestYear
+MT0007051057,train,lowest_year_wrong_format,rule,LowestYear
+MT0010705334,train,lowest_year_wrong_format,rule,LowestYear
+MT0016913402,train,lowest_year_wrong_format,rule,LowestYear
+MT0007037296,train,lowest_year_wrong_format,rule,LowestYear
+MT0030160582,test,lowest_year_wrong_format,rule,LowestYear
+MT0010823031,train,lowest_year_wrong_format,rule,LowestYear
+MT0006421356,train,lowest_year_wrong_format,rule,LowestYear
+MT0003669917,train,lowest_year_wrong_format,rule,LowestYear
+MT0031979912,train,lowest_year_wrong_format,rule,LowestYear
+MT0005426130,train,lowest_year_wrong_format,rule,LowestYear
+MT0000252574,test,lowest_year_wrong_format,rule,LowestYear
+MT0000763275,train,lowest_year_wrong_format,rule,LowestYear
+MT0000353361,train,lowest_year_wrong_format,rule,LowestYear
+MT0004776609,train,lowest_year_wrong_format,rule,LowestYear
+MT0031919561,train,lowest_year_wrong_format,rule,LowestYear
+MT0014082915,train,lowest_year_wrong_format,rule,LowestYear
+MT0030407300,train,lowest_year_wrong_format,rule,LowestYear
+MT0026999750,test,lowest_year_wrong_format,rule,LowestYear
+MT0003025883,train,lowest_year_wrong_format,rule,LowestYear
+MT0013161246,test,lowest_year_wrong_format,rule,LowestYear
+MT0005540907,train,lowest_year_wrong_format,rule,LowestYear
+MT0011741035,test,lowest_year_wrong_format,rule,LowestYear
+MT0005912220,train,lowest_year_wrong_format,rule,LowestYear
+MT0000723464,train,lowest_year_wrong_format,rule,LowestYear
+MT0004287283,test,lowest_year_wrong_format,rule,LowestYear
+MT0000661250,train,lowest_year_wrong_format,rule,LowestYear
+MT0010755212,train,lowest_year_wrong_format,rule,LowestYear
+MT0008241153,train,lowest_year_wrong_format,rule,LowestYear
+MT0005760259,train,lowest_year_wrong_format,rule,LowestYear
+MT0011869625,test,lowest_year_wrong_format,rule,LowestYear
+MT0002307435,train,lowest_year_wrong_format,rule,LowestYear
+MT0000487439,train,lowest_year_wrong_format,rule,LowestYear
+MT0000320757,train,lowest_year_wrong_format,rule,LowestYear
+MT0005029328,train,lowest_year_wrong_format,rule,LowestYear
+MT0001193331,train,lowest_year_wrong_format,rule,LowestYear
+MT0031917087,train,lowest_year_wrong_format,rule,LowestYear
+MT0008428932,train,lowest_year_wrong_format,rule,LowestYear
+MT0011659985,train,lowest_year_wrong_format,rule,LowestYear
+MT0000556349,train,lowest_year_wrong_format,rule,LowestYear
+MT0014804830,test,lowest_year_wrong_format,rule,LowestYear
+MT0002177145,test,lowest_year_wrong_format,rule,LowestYear
+MT0013746403,train,lowest_year_wrong_format,rule,LowestYear
+MT0007136180,test,lowest_year_wrong_format,rule,LowestYear
+MT0001284801,train,lowest_year_wrong_format,rule,LowestYear
+MT0004337195,train,lowest_year_wrong_format,rule,LowestYear
+MT0007013069,test,lowest_year_wrong_format,rule,LowestYear
+MT0013104929,train,lowest_year_wrong_format,rule,LowestYear
+MT0010394619,train,lowest_year_wrong_format,rule,LowestYear
+MT0002477987,train,lowest_year_wrong_format,rule,LowestYear
+MT0035332835,test,lowest_year_wrong_format,rule,LowestYear
+MT0014584473,train,lowest_year_wrong_format,rule,LowestYear
+MT0001741017,train,lowest_year_wrong_format,rule,LowestYear
+MT0030097307,train,lowest_year_wrong_format,rule,LowestYear
+MT0033958450,test,lowest_year_wrong_format,rule,LowestYear
+MT0000570966,test,lowest_year_wrong_format,rule,LowestYear
+MT0005963165,test,lowest_year_wrong_format,rule,LowestYear
+MT0002928993,train,lowest_year_wrong_format,rule,LowestYear
+MT0000185453,test,lowest_year_wrong_format,rule,LowestYear
+MT0001862892,train,lowest_year_wrong_format,rule,LowestYear
+MT0003906833,train,lowest_year_wrong_format,rule,LowestYear
+MT0005656534,test,lowest_year_wrong_format,rule,LowestYear
+MT0013305827,train,lowest_year_wrong_format,rule,LowestYear
+MT0006410285,test,lowest_year_wrong_format,rule,LowestYear
+MT0000369188,train,lowest_year_wrong_format,rule,LowestYear
+MT0011510700,train,lowest_year_wrong_format,rule,LowestYear
+MT0012013969,train,lowest_year_wrong_format,rule,LowestYear
+MT0033226848,test,lowest_year_wrong_format,rule,LowestYear
+MT0013764945,train,lowest_year_wrong_format,rule,LowestYear
+MT0011827018,train,lowest_year_wrong_format,rule,LowestYear
+MT0002580064,train,lowest_year_wrong_format,rule,LowestYear
+MT0032235381,train,lowest_year_wrong_format,rule,LowestYear
+MT0007886392,test,lowest_year_wrong_format,rule,LowestYear
+MT0000547065,train,lowest_year_wrong_format,rule,LowestYear
+MT0010751134,test,lowest_year_wrong_format,rule,LowestYear
+MT0007556029,test,lowest_year_wrong_format,rule,LowestYear
+MT0006833696,train,lowest_year_wrong_format,rule,LowestYear
+MT0000688115,test,lowest_year_wrong_format,rule,LowestYear
+MT0034574251,test,lowest_year_wrong_format,rule,LowestYear
+MT0007117290,train,lowest_year_wrong_format,rule,LowestYear
+MT0010007881,train,lowest_year_wrong_format,rule,LowestYear
+MT0001988811,train,lowest_year_wrong_format,rule,LowestYear
+MT0003044417,test,lowest_year_wrong_format,rule,LowestYear
+MT0008394478,train,lowest_year_wrong_format,rule,LowestYear
+MT0012014382,test,lowest_year_wrong_format,rule,LowestYear
+MT0005625323,train,lowest_year_wrong_format,rule,LowestYear
+MT0004338270,train,lowest_year_wrong_format,rule,LowestYear
+MT0000685552,train,lowest_year_wrong_format,rule,LowestYear
+MT0001980613,test,lowest_year_wrong_format,rule,LowestYear
+MT0006553309,train,lowest_year_wrong_format,rule,LowestYear
+MT0006747288,train,lowest_year_wrong_format,rule,LowestYear
+MT0003246728,train,lowest_year_wrong_format,rule,LowestYear
+MT0031925901,train,lowest_year_wrong_format,rule,LowestYear
+MT0011916674,test,lowest_year_wrong_format,rule,LowestYear
+MT0014118699,test,lowest_year_wrong_format,rule,LowestYear
+MT0005115042,test,lowest_year_wrong_format,rule,LowestYear
+MT0003663435,test,lowest_year_wrong_format,rule,LowestYear
+MT0010670378,train,lowest_year_wrong_format,rule,LowestYear
+MT0001528638,train,lowest_year_wrong_format,rule,LowestYear
+MT0008279825,test,lowest_year_wrong_format,rule,LowestYear
+MT0003131369,train,lowest_year_wrong_format,rule,LowestYear
+MT0032768122,train,lowest_year_wrong_format,rule,LowestYear
+MT0028569169,train,lowest_year_wrong_format,rule,LowestYear
+MT0003280103,test,lowest_year_wrong_format,rule,LowestYear
+MT0002291660,train,lowest_year_wrong_format,rule,LowestYear
+MT0028915582,train,lowest_year_wrong_format,rule,LowestYear
+MT0026905937,test,lowest_year_wrong_format,rule,LowestYear
+MT0009220462,test,lowest_year_wrong_format,rule,LowestYear
+MT0001929641,train,lowest_year_wrong_format,rule,LowestYear
+MT0005713768,train,lowest_year_wrong_format,rule,LowestYear
+MT0013583287,train,lowest_year_wrong_format,rule,LowestYear
+MT0006357849,train,lowest_year_wrong_format,rule,LowestYear
+MT0011924283,train,lowest_year_wrong_format,rule,LowestYear
+MT0001646256,test,lowest_year_wrong_format,rule,LowestYear
+MT0008131425,train,lowest_year_wrong_format,rule,LowestYear
+MT0003617309,train,lowest_year_wrong_format,rule,LowestYear
+MT0005660001,train,lowest_year_wrong_format,rule,LowestYear
+MT0002619035,train,lowest_year_wrong_format,rule,LowestYear
+MT0026930415,train,lowest_year_wrong_format,rule,LowestYear
+MT0014665667,test,lowest_year_wrong_format,rule,LowestYear
+MT0010956902,train,lowest_year_wrong_format,rule,LowestYear
+MT0013260233,train,lowest_year_wrong_format,rule,LowestYear
+MT0013349760,train,lowest_year_wrong_format,rule,LowestYear
+MT0010723756,train,lowest_year_wrong_format,rule,LowestYear
+MT0008578405,train,lowest_year_wrong_format,rule,LowestYear
+MT0004085907,train,lowest_year_wrong_format,rule,LowestYear
+MT0031693432,test,lowest_year_wrong_format,rule,LowestYear
+MT0012067911,train,lowest_year_wrong_format,rule,LowestYear
+MT0011894681,train,lowest_year_wrong_format,rule,LowestYear
+MT0008548050,train,lowest_year_wrong_format,rule,LowestYear
+MT0008709705,train,lowest_year_wrong_format,rule,LowestYear
+MT0007190016,train,lowest_year_wrong_format,rule,LowestYear
+MT0001335920,test,lowest_year_wrong_format,rule,LowestYear
+MT0000567692,train,lowest_year_wrong_format,rule,LowestYear
+MT0011800641,test,lowest_year_wrong_format,rule,LowestYear
+MT0005723257,train,lowest_year_wrong_format,rule,LowestYear
+MT0001972380,test,lowest_year_wrong_format,rule,LowestYear
+MT0008963540,test,lowest_year_wrong_format,rule,LowestYear
+MT0009253379,train,lowest_year_wrong_format,rule,LowestYear
+MT0006164654,test,lowest_year_wrong_format,rule,LowestYear
+MT0009378909,test,lowest_year_wrong_format,rule,LowestYear
+MT0005822463,train,lowest_year_wrong_format,rule,LowestYear
+MT0010007878,train,lowest_year_wrong_format,rule,LowestYear
+MT0012016955,train,lowest_year_wrong_format,rule,LowestYear
+MT0004936799,train,lowest_year_wrong_format,rule,LowestYear
+MT0000093583,train,lowest_year_wrong_format,rule,LowestYear
+MT0003649209,train,lowest_year_wrong_format,rule,LowestYear
+MT0000776108,train,lowest_year_wrong_format,rule,LowestYear
+MT0013219857,test,lowest_year_wrong_format,rule,LowestYear
+MT0034094847,train,lowest_year_wrong_format,rule,LowestYear
+MT0011398970,test,lowest_year_wrong_format,rule,LowestYear
+MT0008296972,train,lowest_year_wrong_format,rule,LowestYear
+MT0000871290,train,lowest_year_wrong_format,rule,LowestYear
+MT0006536592,train,lowest_year_wrong_format,rule,LowestYear
+MT0003274067,train,lowest_year_wrong_format,rule,LowestYear
+MT0034125967,test,lowest_year_wrong_format,rule,LowestYear
+MT0007186714,test,lowest_year_wrong_format,rule,LowestYear
+MT0005655655,train,lowest_year_wrong_format,rule,LowestYear
+MT0032157716,train,lowest_year_wrong_format,rule,LowestYear
+MT0002325544,train,lowest_year_wrong_format,rule,LowestYear
+MT0004306521,train,lowest_year_wrong_format,rule,LowestYear
+MT0004263301,test,lowest_year_wrong_format,rule,LowestYear
+MT0010482550,train,lowest_year_wrong_format,rule,LowestYear
+MT0034988131,test,lowest_year_wrong_format,rule,LowestYear
+MT0004711079,test,lowest_year_wrong_format,rule,LowestYear
+MT0004033010,train,lowest_year_wrong_format,rule,LowestYear
+MT0002460914,train,lowest_year_wrong_format,rule,LowestYear
+MT0008493270,test,lowest_year_wrong_format,rule,LowestYear
+MT0034563474,train,lowest_year_wrong_format,rule,LowestYear
+MT0003863509,test,lowest_year_wrong_format,rule,LowestYear
+MT0001510617,train,lowest_year_wrong_format,rule,LowestYear
+MT0006492385,train,lowest_year_wrong_format,rule,LowestYear
+MT0004550434,train,lowest_year_wrong_format,rule,LowestYear
+MT0001058887,test,lowest_year_wrong_format,rule,LowestYear
+MT0004232099,train,lowest_year_wrong_format,rule,LowestYear
+A160-149,train,lowest_year_wrong_format,rule,LowestYear
+MT0032757175,train,lowest_year_wrong_format,rule,LowestYear
+MT0011095825,test,lowest_year_wrong_format,rule,LowestYear
+MT0012396528,train,lowest_year_wrong_format,rule,LowestYear
+MT0013184611,train,lowest_year_wrong_format,rule,LowestYear
+MT0026712161,train,lowest_year_wrong_format,rule,LowestYear
+MT0007067293,test,lowest_year_wrong_format,rule,LowestYear
+MT0028691865,train,lowest_year_wrong_format,rule,LowestYear
+MT0001831738,train,lowest_year_wrong_format,rule,LowestYear
+MT0031726825,train,lowest_year_wrong_format,rule,LowestYear
+MT0001486960,train,lowest_year_wrong_format,rule,LowestYear
+MT0006633147,train,lowest_year_wrong_format,rule,LowestYear
+MT0031548988,train,lowest_year_wrong_format,rule,LowestYear
+MT0003189890,train,lowest_year_wrong_format,rule,LowestYear
+MT0029861029,train,lowest_year_wrong_format,rule,LowestYear
+MT0011403548,train,lowest_year_wrong_format,rule,LowestYear
+MT0009996318,train,lowest_year_wrong_format,rule,LowestYear
+MT0000526867,test,lowest_year_wrong_format,rule,LowestYear
+MT0006137372,train,lowest_year_wrong_format,rule,LowestYear
+MT0002250135,train,lowest_year_wrong_format,rule,LowestYear
+MT0004551480,train,lowest_year_wrong_format,rule,LowestYear
+MT0012430736,train,lowest_year_wrong_format,rule,LowestYear
+MT0004028719,test,lowest_year_wrong_format,rule,LowestYear
+MT0008313843,train,lowest_year_wrong_format,rule,LowestYear
+MT0002700026,train,lowest_year_wrong_format,rule,LowestYear
+MT0005094727,train,lowest_year_wrong_format,rule,LowestYear
+MT0032673223,train,lowest_year_wrong_format,rule,LowestYear
+MT0008537015,train,lowest_year_wrong_format,rule,LowestYear
+MT0000214287,test,lowest_year_wrong_format,rule,LowestYear
+MT0011776369,train,lowest_year_wrong_format,rule,LowestYear
+MT0010777106,train,lowest_year_wrong_format,rule,LowestYear
+MT0009025845,train,lowest_year_wrong_format,rule,LowestYear
+MT0009278329,train,lowest_year_wrong_format,rule,LowestYear
+MT0001609615,train,lowest_year_wrong_format,rule,LowestYear
+MT0001356637,train,lowest_year_wrong_format,rule,LowestYear
+MT0011862487,test,lowest_year_wrong_format,rule,LowestYear
+MT0002088249,train,lowest_year_wrong_format,rule,LowestYear
+MT0034694413,test,lowest_year_wrong_format,rule,LowestYear
+MT0026790435,train,lowest_year_wrong_format,rule,LowestYear
+MT0001395462,train,lowest_year_wrong_format,rule,LowestYear
+MT0002634024,test,lowest_year_wrong_format,rule,LowestYear
+MT0012023721,train,lowest_year_wrong_format,rule,LowestYear
+MT0009005900,test,artist_spelling_variant,rule,Artist
+MT0031826295,train,artist_spelling_variant,rule,Artist
+MT0011870505,train,artist_spelling_variant,rule,Artist
+MT0000325093,train,artist_spelling_variant,rule,Artist
+MT0014953592,test,artist_spelling_variant,rule,Artist
+MT0008604277,train,artist_spelling_variant,rule,Artist
+MT0001385947,test,artist_spelling_variant,rule,Artist
+MT0004444570,test,artist_spelling_variant,rule,Artist
+MT0003336370,train,artist_spelling_variant,rule,Artist
+MT0003304271,train,artist_spelling_variant,rule,Artist
+MT0001230298,train,artist_spelling_variant,rule,Artist
+MT0008327012,train,artist_spelling_variant,rule,Artist
+MT0027696140,train,artist_spelling_variant,rule,Artist
+MT0008690776,test,artist_spelling_variant,rule,Artist
+MT0007329488,train,artist_spelling_variant,rule,Artist
+MT0003440957,test,artist_spelling_variant,rule,Artist
+MT0034403159,train,artist_spelling_variant,rule,Artist
+MT0006431184,test,artist_spelling_variant,rule,Artist
+MT0004489039,test,artist_spelling_variant,rule,Artist
+MT0006196650,test,artist_spelling_variant,rule,Artist
+MT0003362617,train,artist_spelling_variant,rule,Artist
+MT0012823048,train,artist_spelling_variant,rule,Artist
+MT0008211502,test,artist_spelling_variant,rule,Artist
+MT0008371251,train,artist_spelling_variant,rule,Artist
+MT0000289116,train,artist_spelling_variant,rule,Artist
+MT0004194402,train,artist_spelling_variant,rule,Artist
+MT0004816612,train,artist_spelling_variant,rule,Artist
+MT0010290775,test,artist_spelling_variant,rule,Artist
+MT0034852831,train,artist_spelling_variant,rule,Artist
+A117-76,train,artist_spelling_variant,rule,Artist
+MT0008649724,train,artist_spelling_variant,rule,Artist
+MT0012317309,train,artist_spelling_variant,rule,Artist
+MT0001934726,test,artist_spelling_variant,rule,Artist
+MT0005974256,train,artist_spelling_variant,rule,Artist
+MT0009968194,train,artist_spelling_variant,rule,Artist
+MT0028615001,train,artist_spelling_variant,rule,Artist
+MT0031834881,train,artist_spelling_variant,rule,Artist
+MT0016971741,train,artist_spelling_variant,rule,Artist
+MT0001117815,train,artist_spelling_variant,rule,Artist
+A052,train,artist_spelling_variant,rule,Artist
+MT0028937743,train,artist_spelling_variant,rule,Artist
+MT0028293340,train,artist_spelling_variant,rule,Artist
+MT0013416300,train,artist_spelling_variant,rule,Artist
+MT0001661022,test,artist_spelling_variant,rule,Artist
+A004,test,artist_spelling_variant,rule,Artist
+MT0007412921,train,artist_spelling_variant,rule,Artist
+MT0000315392,test,artist_spelling_variant,rule,Artist
+MT0000312152,train,artist_spelling_variant,rule,Artist
+MT0007051057,train,artist_spelling_variant,rule,Artist
+MT0002894033,train,artist_spelling_variant,rule,Artist
+MT0006723128,train,artist_spelling_variant,rule,Artist
+MT0003965796,test,artist_spelling_variant,rule,Artist
+MT0010582452,train,artist_spelling_variant,rule,Artist
+MT0003025883,train,artist_spelling_variant,rule,Artist
+MT0006188933,test,artist_spelling_variant,rule,Artist
+MT0004287283,test,artist_spelling_variant,rule,Artist
+MT0008241153,train,artist_spelling_variant,rule,Artist
+MT0000811743,train,artist_spelling_variant,rule,Artist
+MT0029166572,train,artist_spelling_variant,rule,Artist
+MT0031917087,train,artist_spelling_variant,rule,Artist
+MT0000744293,train,artist_spelling_variant,rule,Artist
+MT0007477802,train,artist_spelling_variant,rule,Artist
+MT0013795989,test,artist_spelling_variant,rule,Artist
+A045,train,artist_spelling_variant,rule,Artist
+MT0017971951,test,artist_spelling_variant,rule,Artist
+MT0027149420,train,artist_spelling_variant,rule,Artist
+MT0006937715,train,artist_spelling_variant,rule,Artist
+MT0014992356,train,artist_spelling_variant,rule,Artist
+MT0002113056,train,artist_spelling_variant,rule,Artist
+MT0027112893,train,artist_spelling_variant,rule,Artist
+MT0010674859,train,artist_spelling_variant,rule,Artist
+MT0000643201,train,artist_spelling_variant,rule,Artist
+MT0011162069,train,artist_spelling_variant,rule,Artist
+MT0008794071,train,artist_spelling_variant,rule,Artist
+MT0007106784,train,artist_spelling_variant,rule,Artist
+MT0011999773,test,artist_spelling_variant,rule,Artist
+A081-67,train,artist_spelling_variant,rule,Artist
+MT0000851865,test,artist_spelling_variant,rule,Artist
+MT0000192982,test,artist_spelling_variant,rule,Artist
+MT0008863436,test,artist_spelling_variant,rule,Artist
+MT0031925901,train,artist_spelling_variant,rule,Artist
+MT0005115042,test,artist_spelling_variant,rule,Artist
+MT0003869539,train,artist_spelling_variant,rule,Artist
+MT0000151529,test,artist_spelling_variant,rule,Artist
+MT0008672387,train,artist_spelling_variant,rule,Artist
+MT0000475876,test,artist_spelling_variant,rule,Artist
+MT0012041920,train,artist_spelling_variant,rule,Artist
+MT0015465230,train,artist_spelling_variant,rule,Artist
+A114-120,train,artist_spelling_variant,rule,Artist
+MT0011861922,test,artist_spelling_variant,rule,Artist
+MT0008236217,train,artist_spelling_variant,rule,Artist
+MT0015665796,test,artist_spelling_variant,rule,Artist
+MT0010305995,test,artist_spelling_variant,rule,Artist
+MT0008813307,train,artist_spelling_variant,rule,Artist
+MT0007102148,train,artist_spelling_variant,rule,Artist
+MT0004936799,train,artist_spelling_variant,rule,Artist
+MT0003248394,train,artist_spelling_variant,rule,Artist
+MT0010674530,test,artist_spelling_variant,rule,Artist
+MT0005655655,train,artist_spelling_variant,rule,Artist
+MT0004033010,train,artist_spelling_variant,rule,Artist
+A005,test,artist_spelling_variant,rule,Artist
+MT0000954088,train,artist_spelling_variant,rule,Artist
+MT0003903675,train,artist_spelling_variant,rule,Artist
+MT0001608499,test,artist_spelling_variant,rule,Artist
+MT0012396528,train,artist_spelling_variant,rule,Artist
+MT0011487003,train,artist_spelling_variant,rule,Artist
+MT0013280170,test,artist_spelling_variant,rule,Artist
+MT0031548988,train,artist_spelling_variant,rule,Artist
+A105-117,train,artist_spelling_variant,rule,Artist
+MT0000526867,test,artist_spelling_variant,rule,Artist
+MT0004028719,test,artist_spelling_variant,rule,Artist
+MT0008313843,train,artist_spelling_variant,rule,Artist
+MT0003788939,train,artist_spelling_variant,rule,Artist
+MT0007074655,train,artist_spelling_variant,rule,Artist
+MT0012988776,test,artist_spelling_variant,rule,Artist
+MT0004091857,train,artist_spelling_variant,rule,Artist
+MT0005666606,train,artist_spelling_variant,rule,Artist
+MT0009233872,test,artist_spelling_variant,rule,Artist
+A084-75,train,artist_spelling_variant,rule,Artist
+MT0011961925,test,artist_spelling_variant,rule,Artist
+MT0012023721,train,artist_spelling_variant,rule,Artist
+MT0008953247,test,title_formatting,rule,Title
+MT0010065686,train,title_formatting,rule,Title
+MT0002585767,train,title_formatting,rule,Title
+MT0000685324,test,title_formatting,rule,Title
+MT0003304271,train,title_formatting,rule,Title
+MT0008276763,train,title_formatting,rule,Title
+MT0006708402,train,title_formatting,rule,Title
+MT0010506192,train,title_formatting,rule,Title
+MT0007329488,train,title_formatting,rule,Title
+MT0004558203,train,title_formatting,rule,Title
+MT0002360219,train,title_formatting,rule,Title
+MT0015026293,test,title_formatting,rule,Title
+MT0005072543,train,title_formatting,rule,Title
+MT0015883602,train,title_formatting,rule,Title
+MT0007412921,train,title_formatting,rule,Title
+MT0000312152,train,title_formatting,rule,Title
+MT0010346228,train,title_formatting,rule,Title
+A188,train,title_formatting,rule,Title
+A147-169,train,title_formatting,rule,Title
+MT0002307435,train,title_formatting,rule,Title
+MT0002362108,train,title_formatting,rule,Title
+MT0005134466,train,title_formatting,rule,Title
+MT0008554680,train,title_formatting,rule,Title
+MT0005265641,test,title_formatting,rule,Title
+MT0013305827,train,title_formatting,rule,Title
+MT0001256033,train,title_formatting,rule,Title
+MT0013637631,train,title_formatting,rule,Title
+MT0034549623,train,title_formatting,rule,Title
+MT0005486154,train,title_formatting,rule,Title
+MT0007728545,train,title_formatting,rule,Title
+MT0003354468,test,title_formatting,rule,Title
+MT0001929641,train,title_formatting,rule,Title
+A148-102,train,title_formatting,rule,Title
+MT0001313815,train,title_formatting,rule,Title
+MT0012041920,train,title_formatting,rule,Title
+MT0013868618,train,title_formatting,rule,Title
+MT0013800071,train,title_formatting,rule,Title
+MT0004293364,train,title_formatting,rule,Title
+MT0005621435,train,title_formatting,rule,Title
+A063-90,train,title_formatting,rule,Title
+MT0010674530,test,title_formatting,rule,Title
+MT0006540794,test,title_formatting,rule,Title
+MT0010482550,train,title_formatting,rule,Title
+MT0002645049,train,title_formatting,rule,Title
+A005,test,title_formatting,rule,Title
+MT0010236541,train,title_formatting,rule,Title
+MT0016469828,train,title_formatting,rule,Title
+A105-117,train,title_formatting,rule,Title
+MT0014553025,train,title_formatting,rule,Title
+MT0000526867,test,title_formatting,rule,Title
+MT0018029465,test,title_formatting,rule,Title
+MT0001195535,test,title_formatting,rule,Title
+MT0015028144,test,title_formatting,rule,Title
+MT0003788939,train,title_formatting,rule,Title
+MT0009239443,train,title_formatting,rule,Title
+MT0005666606,train,title_formatting,rule,Title
+MT0011961925,test,title_formatting,rule,Title
+MT0001153847,test,z > 3 on duration_sec,outlier,duration_sec
+MT0000863543,train,z > 3 on duration_sec,outlier,duration_sec
+MT0000603187,test,z > 3 on duration_sec,outlier,duration_sec
+MT0000105492,test,z > 3 on duration_sec,outlier,duration_sec
+MT0001453285,test,z > 3 on duration_sec,outlier,duration_sec
+MT0007663424,train,z > 3 on duration_sec,outlier,duration_sec
+MT0012777233,train,z > 3 on duration_sec,outlier,duration_sec
+MT0004725405,train,z > 3 on duration_sec,outlier,duration_sec
+MT0001435061,train,z > 3 on duration_sec,outlier,duration_sec
+MT0003390733,test,z > 3 on duration_sec,outlier,duration_sec
+MT0011069243,train,z > 3 on duration_sec,outlier,duration_sec
+MT0008493270,test,z > 3 on duration_sec,outlier,duration_sec
+MT0002250135,train,z > 3 on duration_sec,outlier,duration_sec
+A035,train,z > 3 on duration_sec,outlier,duration_sec
+MT0001153847,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0009495284,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0008690776,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0000863543,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0000603187,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0000105492,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0001453285,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0012014382,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0007663424,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0000271454,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0009693151,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0008578405,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0012777233,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0028798040,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0004725405,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0001435061,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0003390733,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0011069243,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0008493270,test,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0002250135,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+A035,train,modified z > 3.5 on duration_sec,outlier,duration_sec
+MT0001153847,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0009495284,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0008690776,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0000863543,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0007329488,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0000603187,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0006434833,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0000105492,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0001284282,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0028338292,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0005001966,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0031834881,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0005451862,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0007071481,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0009495283,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0006683875,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0000175597,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0001152664,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0011808566,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+A025,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0006737689,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0001453285,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+A064-116,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0012014382,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0007663424,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0000271454,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0009693151,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0008578405,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0003496132,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0012777233,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0028798040,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0004725405,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0008401073,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0010754290,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0001435061,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0003390733,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0011069243,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0008493270,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0001137053,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0002250135,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0011776369,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0007730975,test,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+A035,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0008431795,train,Tukey 1.5 IQR on duration_sec,outlier,duration_sec
+MT0011870505,train,z > 3 on relevance,outlier,relevance
+MT0000325093,train,z > 3 on relevance,outlier,relevance
+MT0008953247,test,z > 3 on relevance,outlier,relevance
+MT0008891523,test,z > 3 on relevance,outlier,relevance
+MT0010100279,test,z > 3 on relevance,outlier,relevance
+MT0011878109,train,z > 3 on relevance,outlier,relevance
+MT0008690776,test,z > 3 on relevance,outlier,relevance
+MT0006431184,test,z > 3 on relevance,outlier,relevance
+MT0031893087,train,z > 3 on relevance,outlier,relevance
+MT0004489039,test,z > 3 on relevance,outlier,relevance
+MT0011739779,test,z > 3 on relevance,outlier,relevance
+MT0002219182,train,z > 3 on relevance,outlier,relevance
+MT0003402994,test,z > 3 on relevance,outlier,relevance
+MT0011933875,train,z > 3 on relevance,outlier,relevance
+MT0028617657,test,z > 3 on relevance,outlier,relevance
+MT0001202986,test,z > 3 on relevance,outlier,relevance
+MT0007795217,train,z > 3 on relevance,outlier,relevance
+MT0000712071,train,z > 3 on relevance,outlier,relevance
+MT0011503204,test,z > 3 on relevance,outlier,relevance
+MT0031834881,train,z > 3 on relevance,outlier,relevance
+MT0008029439,test,z > 3 on relevance,outlier,relevance
+MT0004184616,train,z > 3 on relevance,outlier,relevance
+MT0010611876,test,z > 3 on relevance,outlier,relevance
+MT0000277633,test,z > 3 on relevance,outlier,relevance
+MT0003965796,test,z > 3 on relevance,outlier,relevance
+MT0006683875,train,z > 3 on relevance,outlier,relevance
+MT0006188933,test,z > 3 on relevance,outlier,relevance
+MT0015005100,train,z > 3 on relevance,outlier,relevance
+MT0000268576,test,z > 3 on relevance,outlier,relevance
+MT0011808566,test,z > 3 on relevance,outlier,relevance
+MT0010702898,train,z > 3 on relevance,outlier,relevance
+MT0009164591,train,z > 3 on relevance,outlier,relevance
+MT0011914836,train,z > 3 on relevance,outlier,relevance
+MT0001741017,train,z > 3 on relevance,outlier,relevance
+MT0011772341,train,z > 3 on relevance,outlier,relevance
+MT0027149420,train,z > 3 on relevance,outlier,relevance
+MT0013637631,train,z > 3 on relevance,outlier,relevance
+MT0014992356,train,z > 3 on relevance,outlier,relevance
+MT0028116568,train,z > 3 on relevance,outlier,relevance
+MT0027535695,test,z > 3 on relevance,outlier,relevance
+MT0002675791,test,z > 3 on relevance,outlier,relevance
+MT0000807741,train,z > 3 on relevance,outlier,relevance
+MT0000225806,test,z > 3 on relevance,outlier,relevance
+MT0032050779,train,z > 3 on relevance,outlier,relevance
+A148-102,train,z > 3 on relevance,outlier,relevance
+MT0002034238,test,z > 3 on relevance,outlier,relevance
+MT0002619035,train,z > 3 on relevance,outlier,relevance
+MT0000948111,train,z > 3 on relevance,outlier,relevance
+MT0030362299,train,z > 3 on relevance,outlier,relevance
+MT0013101577,train,z > 3 on relevance,outlier,relevance
+MT0006431807,train,z > 3 on relevance,outlier,relevance
+MT0010100333,train,z > 3 on relevance,outlier,relevance
+MT0012005920,test,z > 3 on relevance,outlier,relevance
+MT0004091857,train,z > 3 on relevance,outlier,relevance
+MT0010100285,train,z > 3 on relevance,outlier,relevance
+MT0005666606,train,z > 3 on relevance,outlier,relevance
+MT0006514225,test,z > 3 on relevance,outlier,relevance
+MT0011870505,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000325093,train,modified z > 3.5 on relevance,outlier,relevance
+MT0001610102,train,modified z > 3.5 on relevance,outlier,relevance
+MT0008953247,test,modified z > 3.5 on relevance,outlier,relevance
+MT0008891523,test,modified z > 3.5 on relevance,outlier,relevance
+MT0010100279,test,modified z > 3.5 on relevance,outlier,relevance
+MT0011924930,test,modified z > 3.5 on relevance,outlier,relevance
+MT0012398546,train,modified z > 3.5 on relevance,outlier,relevance
+MT0011878109,train,modified z > 3.5 on relevance,outlier,relevance
+MT0002672499,test,modified z > 3.5 on relevance,outlier,relevance
+MT0008690776,test,modified z > 3.5 on relevance,outlier,relevance
+MT0014005525,train,modified z > 3.5 on relevance,outlier,relevance
+MT0006431184,test,modified z > 3.5 on relevance,outlier,relevance
+MT0004692456,test,modified z > 3.5 on relevance,outlier,relevance
+MT0031893087,train,modified z > 3.5 on relevance,outlier,relevance
+MT0004489039,test,modified z > 3.5 on relevance,outlier,relevance
+MT0013464231,train,modified z > 3.5 on relevance,outlier,relevance
+MT0010548963,train,modified z > 3.5 on relevance,outlier,relevance
+MT0011739779,test,modified z > 3.5 on relevance,outlier,relevance
+MT0002219182,train,modified z > 3.5 on relevance,outlier,relevance
+MT0003402994,test,modified z > 3.5 on relevance,outlier,relevance
+MT0009781899,train,modified z > 3.5 on relevance,outlier,relevance
+MT0006522591,test,modified z > 3.5 on relevance,outlier,relevance
+MT0011933875,train,modified z > 3.5 on relevance,outlier,relevance
+MT0028617657,test,modified z > 3.5 on relevance,outlier,relevance
+MT0002360219,train,modified z > 3.5 on relevance,outlier,relevance
+MT0001202986,test,modified z > 3.5 on relevance,outlier,relevance
+MT0001277283,test,modified z > 3.5 on relevance,outlier,relevance
+MT0001927015,train,modified z > 3.5 on relevance,outlier,relevance
+MT0007795217,train,modified z > 3.5 on relevance,outlier,relevance
+MT0001566152,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000712071,train,modified z > 3.5 on relevance,outlier,relevance
+MT0011503204,test,modified z > 3.5 on relevance,outlier,relevance
+MT0028615001,train,modified z > 3.5 on relevance,outlier,relevance
+MT0031834881,train,modified z > 3.5 on relevance,outlier,relevance
+MT0016971741,train,modified z > 3.5 on relevance,outlier,relevance
+MT0008029439,test,modified z > 3.5 on relevance,outlier,relevance
+MT0004184616,train,modified z > 3.5 on relevance,outlier,relevance
+MT0010753520,test,modified z > 3.5 on relevance,outlier,relevance
+MT0010611876,test,modified z > 3.5 on relevance,outlier,relevance
+MT0002014752,test,modified z > 3.5 on relevance,outlier,relevance
+MT0003085925,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000277633,test,modified z > 3.5 on relevance,outlier,relevance
+MT0008308461,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000252574,test,modified z > 3.5 on relevance,outlier,relevance
+MT0003965796,test,modified z > 3.5 on relevance,outlier,relevance
+MT0008113039,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000315363,test,modified z > 3.5 on relevance,outlier,relevance
+MT0006683875,train,modified z > 3.5 on relevance,outlier,relevance
+MT0006188933,test,modified z > 3.5 on relevance,outlier,relevance
+MT0011741035,test,modified z > 3.5 on relevance,outlier,relevance
+MT0000685538,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000162219,train,modified z > 3.5 on relevance,outlier,relevance
+MT0015005100,train,modified z > 3.5 on relevance,outlier,relevance
+MT0003343422,test,modified z > 3.5 on relevance,outlier,relevance
+MT0003795778,train,modified z > 3.5 on relevance,outlier,relevance
+MT0002177145,test,modified z > 3.5 on relevance,outlier,relevance
+MT0000268576,test,modified z > 3.5 on relevance,outlier,relevance
+MT0011808566,test,modified z > 3.5 on relevance,outlier,relevance
+MT0010702898,train,modified z > 3.5 on relevance,outlier,relevance
+MT0009164591,train,modified z > 3.5 on relevance,outlier,relevance
+MT0011914836,train,modified z > 3.5 on relevance,outlier,relevance
+MT0001741017,train,modified z > 3.5 on relevance,outlier,relevance
+MT0008105399,train,modified z > 3.5 on relevance,outlier,relevance
+MT0011772341,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000721873,test,modified z > 3.5 on relevance,outlier,relevance
+MT0027149420,train,modified z > 3.5 on relevance,outlier,relevance
+MT0013637631,train,modified z > 3.5 on relevance,outlier,relevance
+MT0014992356,train,modified z > 3.5 on relevance,outlier,relevance
+MT0010674859,train,modified z > 3.5 on relevance,outlier,relevance
+MT0010552303,train,modified z > 3.5 on relevance,outlier,relevance
+MT0009390091,train,modified z > 3.5 on relevance,outlier,relevance
+MT0008394478,train,modified z > 3.5 on relevance,outlier,relevance
+MT0028116568,train,modified z > 3.5 on relevance,outlier,relevance
+MT0003175531,test,modified z > 3.5 on relevance,outlier,relevance
+MT0009206381,test,modified z > 3.5 on relevance,outlier,relevance
+MT0006747288,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000271454,train,modified z > 3.5 on relevance,outlier,relevance
+MT0012001684,train,modified z > 3.5 on relevance,outlier,relevance
+MT0003663435,test,modified z > 3.5 on relevance,outlier,relevance
+MT0027535695,test,modified z > 3.5 on relevance,outlier,relevance
+MT0003131369,train,modified z > 3.5 on relevance,outlier,relevance
+MT0002675791,test,modified z > 3.5 on relevance,outlier,relevance
+MT0000807741,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000225806,test,modified z > 3.5 on relevance,outlier,relevance
+MT0000245808,test,modified z > 3.5 on relevance,outlier,relevance
+MT0013201347,test,modified z > 3.5 on relevance,outlier,relevance
+MT0032050779,train,modified z > 3.5 on relevance,outlier,relevance
+A148-102,train,modified z > 3.5 on relevance,outlier,relevance
+MT0002034238,test,modified z > 3.5 on relevance,outlier,relevance
+MT0000135916,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000475876,test,modified z > 3.5 on relevance,outlier,relevance
+MT0008131425,train,modified z > 3.5 on relevance,outlier,relevance
+MT0002962258,test,modified z > 3.5 on relevance,outlier,relevance
+MT0002619035,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000948111,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000848769,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000258223,train,modified z > 3.5 on relevance,outlier,relevance
+MT0028798040,test,modified z > 3.5 on relevance,outlier,relevance
+MT0011558921,test,modified z > 3.5 on relevance,outlier,relevance
+MT0030362299,train,modified z > 3.5 on relevance,outlier,relevance
+MT0013101577,train,modified z > 3.5 on relevance,outlier,relevance
+MT0007419064,train,modified z > 3.5 on relevance,outlier,relevance
+MT0002858390,train,modified z > 3.5 on relevance,outlier,relevance
+MT0006431807,train,modified z > 3.5 on relevance,outlier,relevance
+MT0031868141,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000871290,train,modified z > 3.5 on relevance,outlier,relevance
+MT0010100333,train,modified z > 3.5 on relevance,outlier,relevance
+MT0001193202,test,modified z > 3.5 on relevance,outlier,relevance
+MT0001058887,test,modified z > 3.5 on relevance,outlier,relevance
+MT0004588191,test,modified z > 3.5 on relevance,outlier,relevance
+MT0003428477,train,modified z > 3.5 on relevance,outlier,relevance
+MT0027053023,train,modified z > 3.5 on relevance,outlier,relevance
+MT0011487003,train,modified z > 3.5 on relevance,outlier,relevance
+MT0000518591,test,modified z > 3.5 on relevance,outlier,relevance
+MT0012005920,test,modified z > 3.5 on relevance,outlier,relevance
+MT0029065626,test,modified z > 3.5 on relevance,outlier,relevance
+MT0004091857,train,modified z > 3.5 on relevance,outlier,relevance
+MT0010100285,train,modified z > 3.5 on relevance,outlier,relevance
+MT0005666606,train,modified z > 3.5 on relevance,outlier,relevance
+MT0006514225,test,modified z > 3.5 on relevance,outlier,relevance
+MT0000128573,test,modified z > 3.5 on relevance,outlier,relevance
+MT0000097948,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011870505,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000325093,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000638634,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001610102,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008953247,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008891523,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010100279,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011924930,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0014693814,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0012398546,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011878109,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0009495284,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002672499,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008690776,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008969183,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0014005525,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0006431184,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0004692456,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0031893087,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0004489039,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0013464231,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0036368550,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010548963,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011739779,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002219182,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003402994,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0009781899,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0006522591,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011933875,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0028617657,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002360219,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001202986,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001277283,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001927015,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0007795217,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002709704,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001566152,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000712071,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011503204,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0028615001,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0031834881,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0016971741,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008029439,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0004184616,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0028937743,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010753520,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010611876,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002014752,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0009495283,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0009495285,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003085925,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000277633,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008308461,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000252574,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0012639323,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003965796,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008113039,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010346228,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000315363,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0006683875,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0026999750,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0006188933,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010695865,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011741035,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010755212,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000685538,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000162219,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010261588,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0005134466,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0015005100,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003343422,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003795778,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002177145,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0030349080,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000268576,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011808566,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010702898,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0009164591,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011914836,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001741017,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008105399,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0029825641,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011772341,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000721873,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0027149420,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0013637631,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0006937715,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0014992356,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0005802574,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010674859,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010552303,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001217651,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0009390091,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008394478,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0028116568,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003175531,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000638424,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0009206381,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002604697,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0006747288,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000271454,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0012001684,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003663435,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0027535695,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0016918508,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003131369,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002675791,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000807741,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000225806,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000245808,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0013201347,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0032050779,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003354468,test,Tukey 1.5 IQR on relevance,outlier,relevance
+A148-102,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002034238,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008672387,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000135916,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000475876,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008131425,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011861922,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002962258,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002619035,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000948111,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000848769,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000258223,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0028798040,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011558921,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0008813307,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0030362299,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010344415,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0013101577,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0007419064,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003649209,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0002858390,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010741386,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0006431807,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0031868141,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000871290,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010100333,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010674530,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001779167,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0012030591,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001193202,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0001058887,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0004588191,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003428477,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0027053023,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011487003,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000518591,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0003796752,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0012005920,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0009495280,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0029065626,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0004091857,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0010100285,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0005666606,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0006514225,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0034552648,train,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0000128573,test,Tukey 1.5 IQR on relevance,outlier,relevance
+MT0011870505,train,modified z > 3.5 on year,outlier,year
+MT0001230298,train,modified z > 3.5 on year,outlier,year
+MT0031903528,train,modified z > 3.5 on year,outlier,year
+MT0011886864,train,modified z > 3.5 on year,outlier,year
+MT0034560618,train,modified z > 3.5 on year,outlier,year
+MT0003909053,train,modified z > 3.5 on year,outlier,year
+MT0002336535,train,modified z > 3.5 on year,outlier,year
+MT0032061091,train,modified z > 3.5 on year,outlier,year
+MT0002219182,train,modified z > 3.5 on year,outlier,year
+MT0001202986,test,modified z > 3.5 on year,outlier,year
+MT0010710874,train,modified z > 3.5 on year,outlier,year
+MT0001934726,test,modified z > 3.5 on year,outlier,year
+MT0000712071,train,modified z > 3.5 on year,outlier,year
+MT0007051057,train,modified z > 3.5 on year,outlier,year
+MT0026972072,train,modified z > 3.5 on year,outlier,year
+MT0026826094,train,modified z > 3.5 on year,outlier,year
+MT0014665693,train,modified z > 3.5 on year,outlier,year
+MT0013350034,test,modified z > 3.5 on year,outlier,year
+MT0028694655,train,modified z > 3.5 on year,outlier,year
+MT0031917087,train,modified z > 3.5 on year,outlier,year
+MT0015005100,train,modified z > 3.5 on year,outlier,year
+MT0003343422,test,modified z > 3.5 on year,outlier,year
+MT0018376280,train,modified z > 3.5 on year,outlier,year
+MT0002905185,train,modified z > 3.5 on year,outlier,year
+MT0007106784,train,modified z > 3.5 on year,outlier,year
+MT0012509093,train,modified z > 3.5 on year,outlier,year
+MT0005115042,test,modified z > 3.5 on year,outlier,year
+MT0032768122,train,modified z > 3.5 on year,outlier,year
+MT0028569169,train,modified z > 3.5 on year,outlier,year
+MT0000621840,train,modified z > 3.5 on year,outlier,year
+MT0000948111,train,modified z > 3.5 on year,outlier,year
+MT0005727783,train,modified z > 3.5 on year,outlier,year
+MT0031693432,test,modified z > 3.5 on year,outlier,year
+MT0011894681,train,modified z > 3.5 on year,outlier,year
+MT0003300388,test,modified z > 3.5 on year,outlier,year
+MT0030362299,train,modified z > 3.5 on year,outlier,year
+MT0007102148,train,modified z > 3.5 on year,outlier,year
+MT0013219857,test,modified z > 3.5 on year,outlier,year
+MT0011937271,test,modified z > 3.5 on year,outlier,year
+MT0007081433,train,modified z > 3.5 on year,outlier,year
+MT0004232099,train,modified z > 3.5 on year,outlier,year
+MT0004588191,test,modified z > 3.5 on year,outlier,year
+MT0031548988,train,modified z > 3.5 on year,outlier,year
+MT0009996318,train,modified z > 3.5 on year,outlier,year
+MT0000128573,test,modified z > 3.5 on year,outlier,year
+MT0011870505,train,Tukey 1.5 IQR on year,outlier,year
+MT0011886864,train,Tukey 1.5 IQR on year,outlier,year
+MT0034560618,train,Tukey 1.5 IQR on year,outlier,year
+MT0002336535,train,Tukey 1.5 IQR on year,outlier,year
+MT0032061091,train,Tukey 1.5 IQR on year,outlier,year
+MT0002219182,train,Tukey 1.5 IQR on year,outlier,year
+MT0001202986,test,Tukey 1.5 IQR on year,outlier,year
+MT0001934726,test,Tukey 1.5 IQR on year,outlier,year
+MT0000712071,train,Tukey 1.5 IQR on year,outlier,year
+MT0007051057,train,Tukey 1.5 IQR on year,outlier,year
+MT0026972072,train,Tukey 1.5 IQR on year,outlier,year
+MT0026826094,train,Tukey 1.5 IQR on year,outlier,year
+MT0014665693,train,Tukey 1.5 IQR on year,outlier,year
+MT0013350034,test,Tukey 1.5 IQR on year,outlier,year
+MT0028694655,train,Tukey 1.5 IQR on year,outlier,year
+MT0031917087,train,Tukey 1.5 IQR on year,outlier,year
+MT0015005100,train,Tukey 1.5 IQR on year,outlier,year
+MT0003343422,test,Tukey 1.5 IQR on year,outlier,year
+MT0018376280,train,Tukey 1.5 IQR on year,outlier,year
+MT0002905185,train,Tukey 1.5 IQR on year,outlier,year
+MT0007106784,train,Tukey 1.5 IQR on year,outlier,year
+MT0005115042,test,Tukey 1.5 IQR on year,outlier,year
+MT0032768122,train,Tukey 1.5 IQR on year,outlier,year
+MT0028569169,train,Tukey 1.5 IQR on year,outlier,year
+MT0000621840,train,Tukey 1.5 IQR on year,outlier,year
+MT0000948111,train,Tukey 1.5 IQR on year,outlier,year
+MT0005727783,train,Tukey 1.5 IQR on year,outlier,year
+MT0003300388,test,Tukey 1.5 IQR on year,outlier,year
+MT0030362299,train,Tukey 1.5 IQR on year,outlier,year
+MT0007102148,train,Tukey 1.5 IQR on year,outlier,year
+MT0011937271,test,Tukey 1.5 IQR on year,outlier,year
+MT0007081433,train,Tukey 1.5 IQR on year,outlier,year
+MT0004232099,train,Tukey 1.5 IQR on year,outlier,year
+MT0031548988,train,Tukey 1.5 IQR on year,outlier,year
+MT0009996318,train,Tukey 1.5 IQR on year,outlier,year
+MT0000128573,test,Tukey 1.5 IQR on year,outlier,year
+MT0007051057,train,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0005540907,train,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0031917087,train,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0001169715,train,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0005115042,test,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0032768122,train,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0028569169,train,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0003300388,test,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0004232099,train,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0031548988,train,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0009996318,train,modified z > 3.5 on lowest_year,outlier,lowest_year
+MT0007051057,train,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0005540907,train,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0031917087,train,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0001169715,train,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0005115042,test,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0032768122,train,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0028569169,train,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0003300388,test,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0004232099,train,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0031548988,train,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0009996318,train,Tukey 1.5 IQR on lowest_year,outlier,lowest_year
+MT0028569169,train,z > 3 on actual_year,outlier,actual_year
+A107-115,train,z > 3 on actual_year,outlier,actual_year
+MT0001153847,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0011886864,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0034560618,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0002336535,train,modified z > 3.5 on actual_year,outlier,actual_year
+A018,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0032061091,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0002219182,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0000753074,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0001202986,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0001934726,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0000091401,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0000712071,train,modified z > 3.5 on actual_year,outlier,actual_year
+A004,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0007051057,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0014665693,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0013350034,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0028694655,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0031917087,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0015005100,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0003343422,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0018376280,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0011928183,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0002905185,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0007106784,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0005115042,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0028569169,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0000621840,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0000948111,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0003300388,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0008813307,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0030362299,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0007102148,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0011937271,test,modified z > 3.5 on actual_year,outlier,actual_year
+A107-115,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0007081433,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0004232099,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0013186132,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0031548988,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0009996318,train,modified z > 3.5 on actual_year,outlier,actual_year
+MT0000128573,test,modified z > 3.5 on actual_year,outlier,actual_year
+MT0028569169,train,Tukey 1.5 IQR on actual_year,outlier,actual_year
+A107-115,train,Tukey 1.5 IQR on actual_year,outlier,actual_year

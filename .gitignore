@@ -25,3 +25,8 @@ base_app/cache/
 Thumbs.db
 outputs/executed/
 outputs/tables/experiments_log.lock
+
+# working copies and run logs; only the feature build logs are read by notebook 03 (10.1)
+outputs/_backup_notebooks/
+outputs/logs/*
+!outputs/logs/build_*.log

@@ -22,7 +22,7 @@ reflects how many songs of the same class lie close to a song, and how much of a
 distance is noise.
 
 The baseline is the clearest case. Its score falls steadily as k grows, from 0.316 at
-k = 1 to about 0.24 from k = 13 on (the score-against-k plot below). The only useful
+k = 1 to about 0.24 from k = 13 on (the table and the score-against-k plot below). The only useful
 neighbour is the nearest one, which is what happens when the signal lies in songs that
 share an exact value (the same code, the same relevance score) and not in a region of
 the space. Every extra neighbour adds a vote from somewhere else, and with Q1 the most
@@ -196,7 +196,7 @@ the score by more than the noise of the folds:
 | sentinel codes to missing | 0.306 | −0.001 | [−0.018, +0.017] |
 | units converted | 0.308 | +0.001 | [−0.017, +0.019] |
 | tag counts rebuilt | 0.299 | −0.008 | [−0.093, +0.077] |
-| duplicates and copies of test songs removed (914 → 910) | 0.307 | −0.006 | different songs, not paired |
+| duplicates and copies of test songs removed (914 → 910) | 0.307 | −0.006, against the 914 songs of 8.1 | different songs, not paired |
 
 On this pipeline no family pays for itself in score. The reason is the same as in
 9.1: the metadata columns hold little of the information this kNN can use, so
