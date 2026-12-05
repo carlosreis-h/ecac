@@ -132,8 +132,9 @@ the pipeline fill them, and `predict` adds a note that says which file was missi
 are the four duplicates of Section 4.1 (`../outputs/tables/training_exclusions.csv`). With
 `../features` present it reads the precomputed matrices. Without it, it passes each
 song's files and its metadata row (without `Quadrant`) through `song_features.song_row`,
-the function the matrices were built with, which takes more than an hour. The quadrant is the
-target, never an input of a feature function.
+the function the matrices were built with, for the blocks the model reads only: about half
+an hour on a laptop CPU (1.82 s per song, 12.7). The quadrant is the target, never an
+input of a feature function.
 
 The metadata values are cleaned by the rules of Section 4.3 (`../src/cleaning.py`) before
 they become numbers. The final model uses none of them (16.4).

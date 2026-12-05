@@ -67,8 +67,9 @@ cd base_app
 `student_pipeline.py` computes the features with the project's code in `src/`, the
 same functions that built the matrices of the notebooks, and loads the fitted pipeline
 from `model.joblib`. It fits nothing when it predicts. With `features/` present, the
-fit takes under a minute (the cell of 16.1 prints its time); without it, every feature
-of the 910 songs is computed from the media, which takes more than an hour.
+fit takes under a minute (the cell of 16.1 prints its time); without it, the features
+the model reads (the three embeddings) are computed from the media of the 910 songs,
+about half an hour on a laptop CPU (1.82 s per song, 12.7).
 
 The page shows the predicted quadrant and the kNN's probabilities. The final kNN votes
 with one neighbour, so those probabilities are 0 or 1. The confidence it reports is the

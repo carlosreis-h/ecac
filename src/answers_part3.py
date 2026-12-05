@@ -181,8 +181,8 @@ In three ways, each one checked.
    weights of `BlockScaler`, the selection, PCA, LDA and the kNN itself (the step list
    printed above). They are fitted on the training part of each fold, inside
    cross-validation, and on the 910 fitting songs for the final model.
-3. **The fitting songs contain no test song** (0 in common, checked). The test songs are
-   read by `score_test.py` only, once, in 14.2.
+3. **The fitting songs contain no test song** (0 in common, checked). The test songs
+   enter no fit, and their predictions are scored by `score_test.py` only, once, in 14.2.
 
 The axis check of 10.1 reads `Arousal` and `Valence`, but only for the training songs,
 and only to describe features, never as an input.
@@ -432,18 +432,21 @@ Three costs, in the table above:
 - **Running a cell.** When the grid was run, the nested cross-validation of an engineered
   cell took 11 to 18 s, and a learned or joined one 85 to 121 s (the last column). The difference is the width of the input
   (91 against 4480 columns) that the scaler and the reduction handle in every fit.
-- **What the model needs to run.** The kNN stores its training songs: 910 × 4480 numbers
-  for the learned cell against 910 × 91 for the engineered one. And the learned
-  representation needs PyTorch and 512 MB of model weights (PANNs 327, MiniLM 91,
-  ResNet-50 94, printed above), where the engineered one needs librosa and
-  scikit-image.
+- **What the model needs to run.** After the LDA, the kNN stores each of its 910
+  training songs as at most three numbers, whatever the representation. What grows with
+  the input is the rest of the pipeline: the statistics of the imputation and the
+  scaling, and the LDA projection, one set per input column, 4480 for the learned cell
+  against 91 for the engineered one. And the learned representation needs PyTorch and
+  512 MB of model weights (PANNs 327, MiniLM 91, ResNet-50 94, printed above), where the
+  engineered one needs librosa and scikit-image.
 
 **At what price is the cheaper option still preferable?** Here the comparison is
 between engineered | LDA (0.645 ± 0.056) and learned | LDA (0.700 ± 0.052). The
 difference is +0.055, interval [+0.000, +0.110], at the edge of significance. The
 engineered model is preferable when interpretability or a lightweight deployment matters
 more than 0.055 of macro F1: every feature has a name and an expected axis, it runs
-without PyTorch, and it stores 50 times fewer numbers. For this project, whose
+without PyTorch, and the part of its pipeline that grows with the input is about 50
+times smaller (91 columns against 4480). For this project, whose
 application already ships the three frozen models, the gain of the learned
 representation is worth its weight, and the rule of D016 chose it.
 """

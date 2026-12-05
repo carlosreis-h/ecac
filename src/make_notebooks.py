@@ -470,10 +470,17 @@ train_keys = set(all_keys[songs["split"] == "train"])
 test_rows = songs[songs["split"] == "test"]
 test_keys = test_rows["Artist"].map(cleaning.canonical_artist)
 shared = test_keys.isin(train_keys)
-majority = train.groupby(train["Artist"].map(cleaning.canonical_artist))["Quadrant"].agg(lambda s: s.value_counts().idxmax())
-agrees = (test_keys[shared].map(majority) == test_rows.loc[shared, "Quadrant"]).mean()
 print(f"\ntest songs whose artist also has training songs: {int(shared.sum())} of {len(test_rows)} ({shared.mean():.1%})")
-print(f"for those, the artist's majority quadrant in training is right {agrees:.1%} of the time")
+
+# What knowing the artist is worth, measured on the training songs only (the test labels wait for 14):
+# each training song whose artist has other training songs, answered by their most frequent quadrant.
+right = []
+for _, quadrants in train.groupby(train["Artist"].map(cleaning.canonical_artist))["Quadrant"]:
+    for position in range(len(quadrants) if len(quadrants) > 1 else 0):
+        others = quadrants.drop(quadrants.index[position])
+        right.append(others.value_counts().idxmax() == quadrants.iloc[position])
+print(f"training songs whose artist has other training songs: {len(right)}; the most frequent quadrant "
+      f"of those other songs is right for {np.mean(right):.1%} of them")
 
 fig, ax = plt.subplots(figsize=(6, 3.5))
 ax.hist(per_key["songs"], bins=range(1, int(per_key["songs"].max()) + 2), color="#555", align="left")

@@ -306,8 +306,9 @@ predictions.
 The help from a shared artist is not the model finding that artist's songs: the nearest
 training song of a test song is by the same artist for 3 of the 409 (15.3). The
 validation of 8 was right to exclude shared artists. The test, which includes them, is
-the more optimistic of the two numbers, and the honest estimate for a song by an artist
-never heard is the 0.700 of the validation, or the 0.704 of the new artists of the test.
+the more optimistic of the two numbers. For a song by an artist never heard, the
+estimates are the 0.700 of the validation, a little high if the first force acts, and
+the 0.704 of the new artists of the test, measured once.
 """
 
 ANSWERS["14.5"] = """
@@ -445,22 +446,24 @@ worse by the amount in the table.
 
 ANSWERS["15.2"] = """
 The final kNN decides with one neighbour, so each explanation is one training song, its
-quadrant and its distance. For scale, a training song's nearest training song lies at a
-median 0.165, and a held-out song's at 2.66 (13.3).
+quadrant and its distance. The four distances are measured where the kNN measures them,
+in the three LDA axes of the final model and with the Manhattan distance, so they
+compare with each other. They do not compare with the medians of 13.3, which were
+measured with the Euclidean distance in the LDA of one fold.
 
 **Right: Elvis Presley, "Welcome to My World" (Q4, predicted Q4).** Its nearest training
-song is Rosanne Cash, "One Step Over the Line", Q4, at 3.20. It is a different artist, at
-an ordinary distance for a new song. The model places the song in the region of calm,
-positive songs, and its neighbour there is of the same class.
+song is Rosanne Cash, "One Step Over the Line", Q4, at 3.20. It is a different artist,
+and not a close one. The model places the song in the region of calm, positive songs,
+and its neighbour there is of the same class.
 
 **Right: Madonna, "Deeper and Deeper" (Q1, predicted Q1).** Its nearest is Christina
-Aguilera, "Come on Over (All I Want Is You)", Q1, at 0.233, about ten times closer than
-the typical new song. Two pop songs, close in the joint space of audio, lyrics and
-cover, and of the same class: the case where a kNN is most convincing.
+Aguilera, "Come on Over (All I Want Is You)", Q1, at 0.233, more than ten times closer
+than the neighbours of the other three songs. Two pop songs, close in the joint space of
+audio, lyrics and cover, and of the same class: the case where a kNN is most convincing.
 
 **Wrong: Smokey Robinson, "My Girl" (Q4, predicted Q1).** Its nearest is Van Morrison,
-"Call My Name", Q1, at 4.08, farther than most new songs: there was no close neighbour
-to copy. The error is on the arousal axis only. Q4 and Q1 share positive valence, and a
+"Call My Name", Q1, at 4.08, the farthest of the four: there was no close neighbour to
+copy. The error is on the arousal axis only. Q4 and Q1 share positive valence, and a
 warm mid-tempo love song can sit near the arousal boundary. The model kept the valence
 and took the more energetic side.
 
@@ -472,8 +475,9 @@ decided otherwise.
 
 None of the four neighbours is by the same artist. The two errors come from songs with no
 close neighbour (distances 4.08 and 3.41), and the most convincing hit from the closest
-pair (0.233). Distance is a warning of its own, and it is the reason the application
-reports a confidence read from the neighbourhood (16.1).
+pair (0.233). The Elvis Presley song is right at a similar distance (3.20), so a far
+neighbour is a warning, not a verdict. That is why the application reports a confidence
+read from the neighbourhood (16.1) rather than the distance alone.
 """
 
 ANSWERS["15.3"] = """

@@ -79,4 +79,6 @@ configuration and hyperparameters and, under the key `card` (Lecture 13, slide 2
 the library versions it was fitted with and a hash of the code, hashes of its training
 data, its input schema with the training range of every column, its decision rule and
 the record of its evaluation. The cell of 16.1 prints it. Load it with the versions
-pinned in `requirements.txt`, and fit nothing at serving.
+pinned in `requirements.txt`, and fit nothing at serving. The training range of every
+column is stored but not checked: `predict` does not warn when a song falls outside it,
+which a deployed service would monitor (Lecture 13, slide 40).

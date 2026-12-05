@@ -9,7 +9,7 @@ ANSWERS: dict[str, str] = {}
 
 ANSWERS["7.4"] = """
 The table at the end of this notebook records the k chosen in each outer fold by every
-condition. k moves a lot between conditions:
+condition of this notebook. k moves a lot between conditions:
 
 - metadata as read: k = 1 in most folds;
 - the cleaned metadata: anything from 1 to 15;

@@ -169,16 +169,17 @@ negative control we expected.
 
 ANSWERS["3.4"] = """
 All seven columns that score above 0.30 alone were on the list written from the
-documentation: 7 of 7, so all of the strong signal could be found by reading. One
-sentence of the documentation, that the labels came from AllMusic emotion tags, was
-enough to point at the leak. The measurement added its size (0.909 for `MoodsAll`) and
-the order within the family.
+documentation: 7 of 7, so no column that predicts the quadrant on its own escaped the
+list. For six of them the list also gave the reason. One sentence of the documentation,
+that the labels came from AllMusic emotion tags, was enough to point at the tag columns,
+and the artist was listed because one artist's songs can share a quadrant. The
+measurement added the size of each leak (0.909 for `MoodsAll`) and the order within the
+family.
 
-One of the seven was on the list for another reason. `Relevance` was listed because it
-is a score of the catalogue search, not a measurement of the music, and a song outside
-the catalogue would not have it; nothing in the documentation said that it predicts the
-quadrant. The measurement shows that it does (0.427), so the list kept out a leak it had
-not named.
+The seventh, `Relevance`, was listed for another reason: it is a score of the catalogue
+search, not a measurement of the music, and a song outside the catalogue would not have
+it. Nothing in the documentation said that it predicts the quadrant. The measurement
+shows that it does (0.427), so the list kept out a leak it had not named.
 
 The list is also wider than the evidence: 15 listed columns are not strong alone. Most
 were listed because they identify the song or would not exist for a new one
@@ -196,9 +197,11 @@ written in more than one way, for instance `ABC` and `ABC ` (trailing space), or
 `Backstreet Boys` and `backstreet boys`.
 
 223 of the 409 test songs (54.5 %) have an artist that also appears among the training
-songs. For those 223, the artist's most frequent quadrant in training is the right
-answer 70.9 % of the time. A model that recognises the artist will therefore score
-better on this test partition than on new artists. Section 8 measures by how much.
+songs. What knowing the artist is worth is measured on the training songs, since the
+test labels are not read before 14: for the 452 training songs whose artist has other
+training songs, the most frequent quadrant of those other songs is the right answer
+81.6 % of the time. A model that recognises the artist will therefore score better on
+this test partition than on new artists. Section 8 measures by how much.
 """
 
 ANSWERS["4.1"] = """
@@ -487,7 +490,9 @@ than 20 words.
    or as a proportion, so no feature measures the number of pixels.
 
 The missing covers are a fact of the package, not an error. Their cover features are
-missing, imputed inside the fold, and the absence is kept as an indicator. The 4.78 s
+missing and imputed inside the fold. The engineered block also keeps the absence as an
+indicator (`has_cover`); the learned block has no such column, so for the final model a
+missing cover is only the training medians (16.5). The 4.78 s
 excerpt exists only among the restored songs used for the ceiling, and its features are
 computed on what is there.
 """

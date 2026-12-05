@@ -20,8 +20,10 @@ What changed from the prototype (brief, 16.2):
   the hyperparameters chosen by artist-disjoint cross-validation.
 - ``train`` fits on the 910 fitting songs of the notebooks (test partition held
   out, duplicates of Section 4.1 removed). It reads the precomputed feature
-  matrices of ``../features`` when they are there, and otherwise computes the
-  features from the media, which gives the same numbers and takes more than an hour.
+  matrices of ``../features`` when they are there. Otherwise it computes from the
+  media the blocks the model reads, which gives the same numbers (to the rounding
+  of the stored matrices) and takes about half an hour on a laptop CPU (1.82 s per
+  song for the three embeddings, 12.7).
 - ``train`` stores with the pipeline the record Lecture 13 (slide 26) asks of an
   artefact, under the key ``card``: library versions and a hash of the code, the
   version of the training data (hashes of the song ids, of the fitted matrix and of
