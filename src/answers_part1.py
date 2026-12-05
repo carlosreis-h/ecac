@@ -197,11 +197,11 @@ written in more than one way, for instance `ABC` and `ABC ` (trailing space), or
 `Backstreet Boys` and `backstreet boys`.
 
 223 of the 409 test songs (54.5 %) have an artist that also appears among the training
-songs. What knowing the artist is worth is measured on the training songs, since the
-test labels are not read before 14: for the 452 training songs whose artist has other
-training songs, the most frequent quadrant of those other songs is the right answer
-81.6 % of the time. A model that recognises the artist will therefore score better on
-this test partition than on new artists. Section 8 measures by how much.
+songs. What knowing the artist is worth is measured on the training songs, since no
+prediction is scored on the test labels before 14: for the 452 training songs whose
+artist has other training songs, the most frequent quadrant of those other songs is the
+right answer 81.6 % of the time. A model that recognises the artist will therefore score
+better on this test partition than on new artists. Section 8 measures by how much.
 """
 
 ANSWERS["4.1"] = """

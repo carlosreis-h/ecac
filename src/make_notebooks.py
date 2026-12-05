@@ -152,7 +152,8 @@ assert set(train["Audio_Song"]).isdisjoint(test_ids)
 ## 1. The dataset
 
 `merge_ecac/` holds the damaged tables, and all the work is done on them.
-`merge_original/` is used only for the ceiling of Section 13; `truth/` only in Section 6.
+`merge_original/` is read for the ceiling of Section 13 and, in 6.2, for the published
+duration of ten flagged records; `truth/` only in Section 6.
 """))
     add(code(r"""
 manifest = pd.read_csv(TABLES_OUT / "manifest.csv")
@@ -472,7 +473,7 @@ test_keys = test_rows["Artist"].map(cleaning.canonical_artist)
 shared = test_keys.isin(train_keys)
 print(f"\ntest songs whose artist also has training songs: {int(shared.sum())} of {len(test_rows)} ({shared.mean():.1%})")
 
-# What knowing the artist is worth, measured on the training songs only (the test labels wait for 14):
+# What knowing the artist is worth, measured on the training songs only (no prediction is scored on the test labels before 14):
 # each training song whose artist has other training songs, answered by their most frequent quadrant.
 right = []
 for _, quadrants in train.groupby(train["Artist"].map(cleaning.canonical_artist))["Quadrant"]:

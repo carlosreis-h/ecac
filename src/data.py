@@ -46,7 +46,9 @@ def fit_songs() -> pd.DataFrame:
 
 
 def test_songs() -> pd.DataFrame:
-    """The 409 songs of the test partition. Read only in Section 14 and after."""
+    """The 409 songs of the test partition. Nothing is fitted on them. Apart from checks.py
+    (the split), only 10.6 reads them before Section 14, to run two of them through the
+    frozen extractors; from 14.2 on they are predicted and scored."""
     clean = clean_table()
     rows = clean[clean["split"] == "test"].reset_index(drop=True)
     assert len(rows) == 409, len(rows)
